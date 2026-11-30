@@ -1,0 +1,19 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "batch_id": "one_shot_1000_predict_gain_v2_20261031",
+  "run_id": "one_shot_1000_predict_gain_v2_20261031",
+  "revision": 0,
+  "protocol_id": "PENDING_PROTOCOL",
+  "approved_protocols": [],
+  "protocol_specification": null,
+  "handoff_directory": "protocol_handoffs_v2/revision_0000",
+  "binding_at": "2026-11-01T02:10:55.089528+00:00",
+  "status": "PENDING_PROTOCOL",
+  "run_marker": "PARKED",
+  "model_calls_added": 0,
+  "measurement_submissions": 0,
+  "selected_candidate_csv": "data/latest_20261021/pending_candidates_1000_predict_gain_v2_20261031.csv",
+  "candidate_count": 1000,
+  "R_count": 100
+}

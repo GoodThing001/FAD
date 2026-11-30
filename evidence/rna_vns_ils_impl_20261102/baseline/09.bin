@@ -1,0 +1,10 @@
+{
+  "status": "awaiting_labels",
+  "stage": "candidates",
+  "measurement_submissions": 0,
+  "R_revealed": false,
+  "protocol_id": "PENDING_PROTOCOL",
+  "pending": 1000,
+  "generation_new_real_labels": 0,
+  "protocol_binding_state": "checkpoints/protocol_binding.json"
+}

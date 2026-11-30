@@ -1,0 +1,23 @@
+{
+  "completed_at": "2026-11-01T05:58:28.853636",
+  "return_code": 3,
+  "metrics_exists": true,
+  "metrics_rows": 1,
+  "expected_rows": null,
+  "acceptance_ok": true,
+  "parked": true,
+  "parked_detail": {
+    "status": "awaiting_labels",
+    "stage": "candidates",
+    "measurement_submissions": 0,
+    "R_revealed": false,
+    "protocol_id": "PENDING_PROTOCOL",
+    "pending": 1000,
+    "generation_new_real_labels": 0,
+    "protocol_binding_state": "checkpoints/protocol_binding.json"
+  },
+  "terminal_state_ok": true,
+  "checkpoint_status": "awaiting_labels",
+  "expected_marker": "PARKED",
+  "expected_exit_code": 3
+}

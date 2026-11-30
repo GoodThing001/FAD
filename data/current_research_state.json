@@ -560,5 +560,18 @@
       "A2_threshold": 0.51,
       "pass": true
     }
+  },
+  "strict_split_evaluation_20261130": {
+    "status": "COMPLETE_AUDITED",
+    "tag": "group5_strict_split_20261130",
+    "splits": 100,
+    "train_rows": 4020,
+    "validation_rows": 862,
+    "test_rows": 862,
+    "tuned_test_spearman": 0.5032953104561152,
+    "fixed_70_test_spearman": 0.5035333042547921,
+    "fixed_85_test_spearman": 0.5086001295211654,
+    "report": "reports/group5_strict_split_20261130/结果报告.md",
+    "handoff": "docs/项目记录/06_交接与决策/FMN代理模型项目完整交接_20261130.md"
   }
 }

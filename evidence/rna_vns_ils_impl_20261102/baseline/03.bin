@@ -1,0 +1,11 @@
+{
+  "batch_id": "one_shot_1000_predict_gain_v2_20261031",
+  "n_candidates": 1000,
+  "n_train_candidates": 900,
+  "R_count": 100,
+  "protocol_id": "PENDING_PROTOCOL",
+  "purpose": "PRIMARY_REVIEW_BATCH",
+  "family_hard_quota": 0,
+  "protocol_binding": "UNBOUND_V2_SEPARATE_IDENTITY",
+  "real_measurement_authorization": false
+}

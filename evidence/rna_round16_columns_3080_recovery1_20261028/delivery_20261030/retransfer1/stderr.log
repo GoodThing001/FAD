@@ -1,0 +1,16 @@
+D:\AA_Py\A_Anaconda\Lib\site-packages\paramiko\pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from this module in 48.0.0.
+  "cipher": algorithms.TripleDES,
+D:\AA_Py\A_Anaconda\Lib\site-packages\paramiko\transport.py:219: CryptographyDeprecationWarning: Blowfish has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.Blowfish and will be removed from this module in 45.0.0.
+  "class": algorithms.Blowfish,
+D:\AA_Py\A_Anaconda\Lib\site-packages\paramiko\transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from this module in 48.0.0.
+  "class": algorithms.TripleDES,
+Traceback (most recent call last):
+  File "D:\PyCharm_\FAD_clean\tools\fmn_round16_3080_retransfer_20261030.py", line 73, in main
+    sftp.getfo(remote, out, callback=progress, prefetch=True,
+TypeError: SFTPClient.getfo() got an unexpected keyword argument 'max_concurrent_prefetch_requests'
+Traceback (most recent call last):
+  File "D:\PyCharm_\FAD_clean\tools\fmn_round16_3080_retransfer_20261030.py", line 123, in <module>
+    main()
+  File "D:\PyCharm_\FAD_clean\tools\fmn_round16_3080_retransfer_20261030.py", line 73, in main
+    sftp.getfo(remote, out, callback=progress, prefetch=True,
+TypeError: SFTPClient.getfo() got an unexpected keyword argument 'max_concurrent_prefetch_requests'

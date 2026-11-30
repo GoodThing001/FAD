@@ -1,0 +1,27 @@
+{
+  "status": "AUTHORIZED",
+  "authorization": "授权此分块修订并继续",
+  "authorized_unix": 1793068283.6703615,
+  "original_deadline_unix": 1793073877.5516493,
+  "call_caps_changed": false,
+  "original_safety_factor": 0.8,
+  "fixed_safety_factor": 0.25,
+  "model_dtype_views_and_science_changed": false,
+  "resource_caps": {
+    "GPU_per_process_GiB": 28,
+    "host_combined_GiB": 48,
+    "GPU_processes": 2,
+    "CPU_auxiliary_workers_total": 2
+  },
+  "remaining_technical_plan": {
+    "P12_replay_D_contexts": 1,
+    "P12_replay_predicts": 1,
+    "full_canonical_D_contexts": 1,
+    "full_canonical_predicts": 1,
+    "P12_native_repeats": 2,
+    "max_AF_native": 1,
+    "deployment_D_contexts": 4,
+    "deployment_external_predicts": 8
+  },
+  "previous_attempts_preserved": true
+}

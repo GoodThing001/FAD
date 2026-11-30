@@ -1,0 +1,18 @@
+{
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "executable": "/home/hzeng/envs/FAD_env/bin/python",
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "xgboost": "3.2.0",
+    "catboost": "1.2.10",
+    "ptflops": "0.7.5"
+  },
+  "rna_fm_source_version": "0.2.2",
+  "torch_cuda": "13.0",
+  "precision": "float32; TF32 disabled",
+  "environment_modified": false
+}

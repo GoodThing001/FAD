@@ -1,0 +1,9 @@
+{
+  "frozen_plan": "configs/experiments/tabicl_fusion_round11_20261025/frozen_plan.json",
+  "formal_development_authorized": true,
+  "authorized_splits": 60,
+  "authorized_outputs": 420,
+  "confirmation_authorized": false,
+  "algorithm_stage_authorized": false,
+  "scheduled_monitoring": false
+}

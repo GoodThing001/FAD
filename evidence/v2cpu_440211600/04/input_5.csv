@@ -1,0 +1,2 @@
+﻿batch_id,candidate_id,sequence,gbsa,measurement_status,protocol_id,QC,failure_reason,job_id,conformation_id,calculation_seed,result_revision,supersedes_revision,revision_reason,R_external_holdout
+WRONG,PGV2_00014511,GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGAAAAACGGUUAGAGUCCGUGAGGUUGAGAGUAACG,-54.123,pass,CPU_V2_PROTOCOL,pass,,CPU_JOB,CPU_CONF,7,1,,,False

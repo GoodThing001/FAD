@@ -1,0 +1,12 @@
+{
+  "meaning": "logical equalities of frozen loop; no added or changed model allowance",
+  "one_training_forward_per_optimizer_update": true,
+  "one_backward_per_optimizer_update": true,
+  "valid_backward_upper": 8265000,
+  "replacement_backward_upper": 6930000,
+  "research_cumulative_backward_upper": 9207431,
+  "old_actual_backward_calls": 2277431,
+  "old_backward_basis": "source has one backward immediately before each recorded optimizer step; not a separately instrumented old counter",
+  "new_counter": "new_backward_calls",
+  "validation_forwards_in_fixed_epoch_temporary": 0
+}

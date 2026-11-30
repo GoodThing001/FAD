@@ -1,0 +1,9 @@
+{
+  "GPU": "NVIDIA GeForce RTX 5090",
+  "allocator_limit_bytes": 26843545600,
+  "initial_free_bytes": 32286638080,
+  "total_bytes": 33671348224,
+  "torch": "2.9.1+cu130",
+  "cuda": "13.0",
+  "BLAS_threads": 1
+}

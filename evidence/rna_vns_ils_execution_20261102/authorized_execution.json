@@ -1,0 +1,24 @@
+{
+  "user_instruction": "你直接连我的5090跑实验",
+  "authorized_scope": "frozen five-arm fixed-T inference, CPU search, 1000-candidate selection and saved-record independent audit",
+  "client_date": "2026-11-02",
+  "workspace": "/home/hzeng/project/FAD_VNS_ILS_20261102",
+  "GPU_uuid": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "runner_pid": 3329142,
+  "launched_unix": 1793615674.632983,
+  "budgets": {
+    "model_processes": 1,
+    "weight_load_attempts": 1,
+    "contexts": 1,
+    "prediction_attempts": 599,
+    "views": 4792,
+    "model_wall_hours": 6,
+    "task_calendar_hours": 24
+  },
+  "model_retry_authorized": false,
+  "measurement_submission_authorized": false,
+  "real_GBSA_MD_authorized": false,
+  "R_reveal_authorized": false,
+  "post_label_training_authorized": false,
+  "v2_preservation_required": true
+}

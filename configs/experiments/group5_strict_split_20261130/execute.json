@@ -1,0 +1,28 @@
+{
+  "name": "group5_strict_split_20261130",
+  "dataset_id": "fad_5744_group5_20261129",
+  "entrypoint": "tools/run_group5_strict_split_20261130.py",
+  "arguments": {
+    "baseline-splits": "reports/group5_final_20261129/shared_splits.json"
+  },
+  "protocol": {
+    "split_seeds": [112901001, 112901100],
+    "sizes": {"train": 4020, "validation": 862, "test": 862},
+    "test": "Reuse fixed all_sources test indices; source-stratified validation draw from the remainder with split seed + 106001",
+    "primary_metric": "Spearman of final output on test",
+    "selection": "For each split, maximize validation Spearman; choose the first grid entry on exact ties; select before computing test predictions",
+    "fitting": "All fitting and target-dependent preprocessing use only the training rows. No refit on validation.",
+    "base": "Frozen TabPFN 3.5 C12 + NUPACK M/J, 8 views, FP32; same as prior full-source evaluation",
+    "pfn_median_weights": [0, 0.25, 0.5, 0.75, 1],
+    "ridge_alpha": [1, 10, 100, 1000],
+    "ridge_weights": [0.15, 0.3, 0.5, 1],
+    "ridge_features": "C12 one-hot and all position-pair interactions, plus two NUPACK M/J columns standardized on train only",
+    "shortlist": "For tuned ranking report precision at 20 using its selected score. Also report the pre-existing native-median shortlist separately.",
+    "paired_intervals": "Percentile 95% paired split bootstrap with 20000 resamples; conditional on the fixed data"
+  },
+  "acceptance": {
+    "expected_rows": 100,
+    "expect_marker": "DONE",
+    "expect_exit_code": 0
+  }
+}

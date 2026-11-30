@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_AUDITED_3080_COLUMN_SUBSET_DELIVERED",
+  "report": "D:\\PyCharm_\\FAD_clean\\docs\\汇报\\第十六轮3080逐列子集完整审计与成本报告_20261030.md",
+  "README": "D:\\PyCharm_\\FAD_clean\\reports\\rna_round16_columns_3080_recovery1_20261028\\README.md",
+  "delivered_beijing_time": "2026-10-30T22:34:38.973296+08:00",
+  "outputs": 299700,
+  "seeds": 60,
+  "local_raw_recovery_complete": true,
+  "independent_array_review_complete": true,
+  "new_model_calls": 0,
+  "original_full_round_complete": false
+}

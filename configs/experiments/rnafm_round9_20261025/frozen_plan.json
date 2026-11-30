@@ -1,0 +1,206 @@
+{
+  "plan_id": "rnafm_round9_20261025",
+  "status": "FROZEN_FOR_REVIEW_NO_FORMAL_RUN",
+  "research_question": "Does a frozen public RNA-FM representation add transferable ranking information conditional on P12 under the same controlled regression head?",
+  "aspirational_spearman": 0.60,
+  "aspirational_target_is_established_reachable": false,
+  "dataset": {
+    "id": "fad_latest_20261021",
+    "active_pointer": "data/active_dataset.json",
+    "registry": "data/registry.csv",
+    "path": "data/latest_20261021/dataset.csv",
+    "sha256": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "rows": 2004,
+    "length": 149,
+    "target": "gbsa",
+    "target_direction": "minimize",
+    "target_processing": "raw; training-only intercept; no target scaling",
+    "positions_1_based": [115,116,117,118,119,133,134,135,136,137,138,139],
+    "fragment_groups": [[115,116,117,118,119],[133,134,135,136,137,138,139]]
+  },
+  "encoder": {
+    "name": "RNA-FM ncRNA rna_fm_t12",
+    "source_repository": "https://github.com/ml4bio/RNA-FM",
+    "source_commit": "348951516e0963d22bbb33b3c9fc18c89081d38e",
+    "public_weight_repository": "cuhkaih/rnafm",
+    "public_weight_revision": "43aa1f5f069e636e275159861fc35ce44b552d7a",
+    "public_weight_url": "https://huggingface.co/cuhkaih/rnafm/resolve/43aa1f5f069e636e275159861fc35ce44b552d7a/RNA-FM_pretrained.pth",
+    "public_weight_sha256": "5b5d7d87b37c291ef42c140ef9edf7aea29f255fa2a4fd435f776c52e93d5e99",
+    "source_path": "external/rnafm_round9_20261025/RNA-FM-348951516e0963d22bbb33b3c9fc18c89081d38e",
+    "weight_path": "external/rnafm_round9_20261025/RNA-FM_pretrained.pth",
+    "load_precondition": "verified local pinned weight exists; missing or wrong identity is FAILED, never use an unpinned hub fallback",
+    "layer": 12,
+    "hidden_dimension": 640,
+    "evaluation_mode": true,
+    "gradients": false,
+    "masking_or_augmentation": false,
+    "input": "complete 149nt sequence, official single-nucleotide alphabet, no truncation or fragment-only re-encoding",
+    "token_mapping": "official BOS at token 0; sequence position p (1-based) maps to token p; EOS at token 150; all pooled outputs exclude BOS/EOS/padding",
+    "precision": "float32, TF32 disabled, no autocast",
+    "random_control": {
+      "constructor": "fm.BioBertModel(verified_pretrained_model.args, same_alphabet)",
+      "seed": 20261025,
+      "weights_loaded": false,
+      "initialization": "official constructor defaults after torch.manual_seed; one initialization frozen for all splits",
+      "purpose": "same-architecture frozen random representation; not a bound over all random initializations"
+    },
+    "cache": {
+      "scope": "sequence-local frozen outputs only; no label or dataset-adapted normalization",
+      "dtype": "float32",
+      "save": "four matrices: pretrained/random x ordered/fragment_pool; canonical candidate ID and sequence order",
+      "reuse": "same immutable sequence-only cache may serve all outer splits; no full-data standardizer/PCA/cache of head predictions",
+      "full_table_extraction_in_this_planning_task": false
+    }
+  },
+  "representations": {
+    "P12": {"dimension":48,"definition":"12 design positions in fixed ascending order, each one-hot A/C/G/U"},
+    "ORDERED": {"dimension":7680,"definition":"concatenate final-layer 640-d contextual vectors at the 12 ordered design positions"},
+    "FRAGMENT_POOL": {"dimension":1280,"definition":"mean of final-layer vectors at 115-119, followed by mean at 133-139; concatenate two 640-d means"}
+  },
+  "head": {
+    "family": "Ridge regression, identical controlled pipeline for every representation arm",
+    "objective": "||y-b-Xw||_2^2/(2*n_train) + lambda*||w||_2^2/2; intercept unpenalized",
+    "solver": "sklearn.linear_model.Ridge(solver='svd', fit_intercept=True, alpha=n_train*lambda)",
+    "lambda_grid_in_order": [0.001,0.01,0.1,1.0],
+    "p12_preprocessing": "remove columns constant within current training portion at ptp<=1e-12; StandardScaler fit on current training; divide transformed block by sqrt(active_columns)",
+    "embedding_preprocessing": {
+      "constant_column_threshold": 1e-12,
+      "steps": ["training-only constant-column filter", "training-only StandardScaler", "training-only PCA(64)", "training-only StandardScaler on PCA scores", "divide block by sqrt(64)"],
+      "pca": {"n_components":64,"svd_solver":"randomized","n_oversamples":10,"iterated_power":4,"power_iteration_normalizer":"QR","whiten":false,"random_state":"outer_seed+500000+fold_index; inner fold_index=0,1,2, final refit=3"},
+      "insufficient_dimensions_or_nonfinite": "FAILED cell; no adaptive dimension reduction"
+    },
+    "concatenation": "concatenate independently transformed P12 and embedding blocks; no block-weight search",
+    "shared_work": "for a fixed training portion, reuse fitted feature transform across four lambda values and paired standalone/combined heads; retain per-arm complete cost and shared work accounting"
+  },
+  "controlled_arms": [
+    {"id":"H_P12","features":["P12"],"question":"head-matched sequence baseline","promotable":false},
+    {"id":"PT_ORDERED","features":["pretrained_ORDERED"],"question":"pretrained context without P12","promotable":false},
+    {"id":"PT_POOL","features":["pretrained_FRAGMENT_POOL"],"question":"pretrained pooled context without P12","promotable":false},
+    {"id":"P12_PT_ORDERED","features":["P12","pretrained_ORDERED"],"question":"conditional gain of ordered pretrained context","promotable":true},
+    {"id":"P12_PT_POOL","features":["P12","pretrained_FRAGMENT_POOL"],"question":"conditional gain of pooled pretrained context","promotable":true},
+    {"id":"RND_ORDERED","features":["random_ORDERED"],"question":"same-architecture random ordered control","promotable":false},
+    {"id":"RND_POOL","features":["random_FRAGMENT_POOL"],"question":"same-architecture random pooled control","promotable":false},
+    {"id":"P12_RND_ORDERED","features":["P12","random_ORDERED"],"question":"head-matched conditional random ordered control","promotable":false},
+    {"id":"P12_RND_POOL","features":["P12","random_FRAGMENT_POOL"],"question":"head-matched conditional random pooled control","promotable":false}
+  ],
+  "mainline_controls": {
+    "B_XGB": "fixed XGB+P12 raw squared-error; previous frozen make_model parameters",
+    "B_CAT": "fixed CatBoost+PE raw",
+    "B_RF": "fixed RF+PKE raw",
+    "B_FUSION": "within-test normalized prediction ranks from B_XGB/B_CAT/B_RF, equal arithmetic mean; sorting score only",
+    "source": "scripts/reproduction/refresh_benchmark_20261021.py:make_model",
+    "member_source": "evidence/refresh_20261021/reports/frozen_recipes.json:first_three_recipes",
+    "refit": "fit all three members on each current outer training split; share their predictions with single-member controls and fusion; no prior-round prediction reuse"
+  },
+  "splits": {
+    "development_random": {"seed_start":101001,"seed_count":30,"method":"train_test_split(test_size=0.2, random_state=seed)","test_rows":401},
+    "development_motif": {"seed_start":103001,"seed_count":30,"method":"GroupShuffleSplit(n_splits=1,test_size=0.2,random_state=seed), group=Sequence[114:119]","test_rows":"determined by whole groups; not fixed to 401"},
+    "conditional_confirmation_random": {"seed_start":102001,"seed_count":100,"method":"same random split protocol; at most one promoted pretrained+P12 view"},
+    "inner_random": "KFold(n_splits=3,shuffle=True,random_state=outer_seed+400000) on outer training indices",
+    "inner_motif": "GroupKFold(n_splits=3) on first-fragment groups inside outer training; save exact fold assignment",
+    "shared_inner_and_outer_splits": true,
+    "selection": "select lambda independently within each arm by mean of three inner-validation Spearman scores; differences<=1e-12 choose first listed lambda; rebuild every transformation and refit selected lambda on all outer training rows",
+    "failure": "preserve each failed/nonconverged setting/fold as FAILED; if any frozen setting fails, the arm is incomplete and cannot be selected from a reduced grid or promoted; failures in required controls also block promotion"
+  },
+  "evaluation": {
+    "primary_endpoint": "paired random outer-test Spearman increase",
+    "primary_comparisons": [
+      ["P12_PT_ORDERED","H_P12"],["P12_PT_POOL","H_P12"],
+      ["P12_PT_ORDERED","P12_RND_ORDERED"],["P12_PT_POOL","P12_RND_POOL"],
+      ["P12_PT_ORDERED","B_FUSION"],["P12_PT_POOL","B_FUSION"]
+    ],
+    "multiplicity": {"family_size":6,"method":"Bonferroni simultaneous paired percentile-bootstrap intervals","two_sided_interval_level":0.9916666666666667,"resamples":20000,"rng_seed":20261025},
+    "secondary": "standalone pretrained vs random; all arms vs H_P12/B_XGB; motif and distance-stratum profiles; no post-hoc promotion of standalone or random arms",
+    "spearman": "rankdata+pearsonr on unrounded predictions and original truth; constant prediction Spearman=0",
+    "top_ties": "round scores to 12 decimals then canonical_index ascending; lower score is better; preserve original truth values",
+    "top10_recall": "intersection of lowest ceil(0.1*n_test) predicted and true candidates divided by ceil(0.1*n_test)",
+    "best10_regret": "min true gbsa among 10 lowest predicted candidates minus minimum true gbsa of current test fold",
+    "energy_metrics": "MAE and RMSE for energy heads and fixed energy controls; none for rank fusion",
+    "distance": "nearest 12-site Hamming distance to current outer training; strata 1,2,>=3; report only if >=20 test candidates in the stratum, otherwise missing not zero",
+    "paired_reporting": "mean, median, adjusted interval, wins/ties/losses; per-seed values retained; ties abs(delta)<=1e-12"
+  },
+  "development_promotion_gate": {
+    "eligible_arms": ["P12_PT_ORDERED","P12_PT_POOL"],
+    "all_required_arms_complete_and_audited": true,
+    "random_mean_delta_vs_each_of_H_P12_matched_random_and_fusion_at_least":0.005,
+    "each_of_three_primary_adjusted_ci_lower_above":0.0,
+    "random_win_fraction_vs_fusion_at_least":0.60,
+    "random_mean_delta_vs_B_XGB_at_least":0.0,
+    "random_top10_delta_vs_H_P12_and_fusion_at_least":-0.01,
+    "random_regret_increase_vs_H_P12_and_fusion_at_most":0.5,
+    "motif_spearman_delta_vs_fusion_at_least":-0.01,
+    "motif_top10_delta_vs_fusion_at_least":-0.02,
+    "motif_regret_increase_vs_fusion_at_most":1.0,
+    "median_seedwise_amortized_total_cost_ratio_vs_fusion_at_most":4.0,
+    "median_new_401_candidate_warm_end_to_end_seconds_at_most":10.0,
+    "winner": "among fully passing eligible arms choose largest random mean delta vs B_FUSION; ties<=1e-12 choose smaller seedwise median amortized cost ratio, then ORDERED before POOL"
+  },
+  "confirmation": {
+    "run_only_after_full_development_pass": true,
+    "arms": "winning P12+pretrained arm, H_P12, matched P12+random arm, B_XGB/B_CAT/B_RF and B_FUSION; 7 outputs per seed",
+    "repeat_complete_training_inner_selection": true,
+    "multiplicity": "three predeclared winner-minus-H_P12/matched-random/fusion comparisons, Bonferroni two-sided 98.333333% paired bootstrap intervals; 20000 resamples RNG 20261025",
+    "adopt": "same three mean gains>=0.005 and all adjusted CI lower>0, random win/top/regret and cost gates unchanged; no new motif confirmation or parameter choice using outer test means",
+    "gates": {
+      "all_required_arms_complete_and_audited":true,
+      "mean_delta_vs_each_of_H_P12_matched_random_and_fusion_at_least":0.005,
+      "each_adjusted_ci_lower_above":0.0,
+      "win_fraction_vs_fusion_at_least":0.60,
+      "mean_delta_vs_B_XGB_at_least":0.0,
+      "top10_delta_vs_H_P12_and_fusion_at_least":-0.01,
+      "regret_increase_vs_H_P12_and_fusion_at_most":0.5,
+      "median_seedwise_amortized_cost_ratio_vs_fusion_at_most":4.0,
+      "median_new_401_candidate_warm_end_to_end_seconds_at_most":10.0
+    },
+    "failure_or_no_development_promotion": "stop and keep fixed XGB+P12 and original equal fusion; no wider layers, pooling, head or encoder search"
+  },
+  "cost": {
+    "one_time": "official download/load and full 2004-sequence representation extraction separately for pretrained and random encoders; both views share a single forward per encoder/sequence; report GPU seconds, wall seconds, peak VRAM and cache bytes",
+    "fold_dependent": "feature filtering, scalers and PCA fits; all four inner head fits/predictions; final transform and selected head fit; outer predictions separately; report complete per-arm cost even if intermediate work is shared",
+    "training_cost_gate": "for each random seed i use (candidate fold search+final transform/refit+outer prediction seconds + pretrained full-table extraction seconds/stage_outer_split_count) / same-split fixed-fusion total seconds, then take median over paired random seeds; stage_outer_split_count=60 in development and 100 in confirmation; charge the measured extraction cost even when confirmation reuses the cache; random-control extraction is experiment cost, not deployment cost; also report unamortized and warm cached costs",
+    "new_candidate_end_to_end": "warm encoder tokenize+full149nt forward+view assembly+current-fold scaler/PCA+head prediction, with CUDA synchronization; cache misses, 401 unseen-to-cache candidates, batch size 4; include transfer; report single-candidate and 401-batch median/p95 plus cold model load separately",
+    "timing_data": "use outer-test sequences with labels inaccessible to timing routine; timing never affects predictions or model selection"
+  },
+  "budget": {
+    "controlled_head_arms":9,
+    "lambda_candidates_per_arm":4,
+    "development_outer_splits":60,
+    "development_inner_ridge_fits_max":6480,
+    "development_final_ridge_fits_max":540,
+    "development_fixed_member_fits_max":180,
+    "development_output_cells":780,
+    "development_pca_fits_max":960,
+    "confirmation_inner_ridge_fits_max":3600,
+    "confirmation_final_ridge_fits_max":300,
+    "confirmation_fixed_member_fits_max":300,
+    "confirmation_output_cells_max":700,
+    "training_workers_max":7,
+    "planned_cpu_workers":6,
+    "threads_per_worker":1,
+    "gpu_extractors":1,
+    "extraction_batch_size":4,
+    "gpu_extraction_hours_max_per_encoder":1,
+    "development_wall_hours_max":8,
+    "confirmation_wall_hours_max":8,
+    "peak_vram_gib_max":24,
+    "peak_ram_gib_per_cpu_worker_max":16,
+    "representation_cache_gib_max":2,
+    "resource_stop": "if complete frozen workload cannot fit these limits, preserve evidence and stop; do not prune candidates or change precision based on outcomes"
+  },
+  "implementation_and_audit": {
+    "future_runner": "scripts/run_experiment.py",
+    "future_source_namespace": "scripts/reproduction/rnafm_round9_20261025/",
+    "future_run_prefix": "rnafm_round9_20261025_",
+    "evidence_directory": "evidence/rnafm_round9_20261025/",
+    "report_directory": "reports/rnafm_round9_20261025/",
+    "linux": "load check before launch; nohup; per-arm/per-seed checkpoint; no scheduled monitoring",
+    "targeted_checks": ["official weight identity and load", "BOS offset and design-position mapping", "ordered/pooled dimensions and exclusion of special tokens", "eval repeat and single/batch consistency", "holdout-label perturbation does not change transforms/selection/predictions", "all inner transformations fitted only on inner training rows", "shared outer/inner folds and motif group disjointness", "failed candidate retained and blocks complete-flow selection", "member prediction alignment and rank-fusion reconstruction", "new-candidate timing includes uncached encoder inference"],
+    "independent_audit": "verify source/weight/environment identity, cached candidate alignment and deterministic view construction, exact outer and saved shared inner folds, original truth, all inner predictions/selected lambda, every outer prediction/metric and timing ledger; no promotion with incomplete records"
+  },
+  "scope": {
+    "this_delivery": "reviewable frozen protocol, machine-readable configurations, official assets and label-free resource feasibility only",
+    "formal_development_started":false,
+    "excluded": ["old141nt checkpoint/features", "full-table domain continued pretraining", "encoder fine tuning", "layer/position/pooling search using outer results", "new ensemble weighting", "dock or label-derived inputs", "real GBSA", "MD", "wet lab", "scheduled monitoring"],
+    "evidence_boundary": "same-table repeated random and fragment-group splits; no independent external validation; pretraining corpus homology overlap not audited; no measured label-repeatability ceiling"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE_RECOVERED_PAYLOAD",
+  "files": 100241,
+  "source_bytes": 1544585165,
+  "archive_bytes": 797292459,
+  "derived_remote_only": [],
+  "raw_model_arrays_complete": true,
+  "new_model_calls": 0,
+  "recovered_directory": "D:\\PyCharm_\\FAD_clean\\evidence\\one_shot_1000_predict_gain_v2_20261031\\recovered"
+}

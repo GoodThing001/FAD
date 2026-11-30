@@ -1,0 +1,10 @@
+{
+  "contexts_attempted": 3,
+  "contexts_completed": 3,
+  "predicts_attempted": 5,
+  "predicts_completed": 3,
+  "logical_views_charged": 40,
+  "logical_views_completed": 24,
+  "GPU_seconds": 51.047542095184326,
+  "active_action": "synthetic_P"
+}

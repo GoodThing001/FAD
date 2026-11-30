@@ -1,0 +1,7 @@
+{
+  "applies_to": "feature_round3 rank-fusion top10_recall and best10_regret",
+  "reason": "normalized rank sums can place multiple candidates at the same selection boundary",
+  "ordering": "ascending rank score rounded to 12 decimal places, then ascending canonical_index",
+  "spearman": "unrounded rank score",
+  "treatment_of_existing_runs": "retain original metrics; derive canonical decision metrics independently from audited candidate scores"
+}

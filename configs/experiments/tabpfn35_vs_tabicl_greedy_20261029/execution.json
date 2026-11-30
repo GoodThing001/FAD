@@ -1,0 +1,10 @@
+{
+  "name": "tabpfn35_vs_tabicl_greedy_20261029",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/tabpfn35_vs_tabicl_greedy_20261029/launch.py",
+  "supports_log_dir": true,
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 60
+  }
+}

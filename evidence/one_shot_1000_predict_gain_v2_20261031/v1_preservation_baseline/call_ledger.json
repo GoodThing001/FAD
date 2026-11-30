@@ -1,0 +1,11 @@
+{
+  "model_loads_attempted": 1,
+  "model_loads_completed": 1,
+  "contexts_attempted": 1,
+  "contexts_completed": 1,
+  "predicts_attempted": 417,
+  "predicts_returned": 417,
+  "predicts_completed": 417,
+  "views_charged": 3336,
+  "views_completed": 3336
+}

@@ -1,0 +1,34 @@
+{
+  "selected_S": "E",
+  "comparisons_to_R": {
+    "D": {
+      "random": 0.0003180861062802798,
+      "group": -0.00030834377158044937,
+      "group_post_spearman_mean": 0.4291062563837016
+    },
+    "G": {
+      "random": -0.0013051055773484754,
+      "group": -0.0010404084288746377,
+      "group_post_spearman_mean": 0.42837419172640734
+    },
+    "V": {
+      "random": 0.0005175571936044306,
+      "group": 0.0023034074414583754,
+      "group_post_spearman_mean": 0.4317180075967404
+    },
+    "E": {
+      "random": 0.0054118000461150706,
+      "group": 0.0035763940913106974,
+      "group_post_spearman_mean": 0.4329909942465927
+    }
+  },
+  "candidate_set": [
+    "V",
+    "E"
+  ],
+  "confirmation_methods": [
+    "E",
+    "R",
+    "G"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED",
+  "reason": "28GiB full-width resource attempt exceeded limit; official memory manager exposes execution batch safety_factor",
+  "inference_config": {
+    "COL_CONFIG": {
+      "safety_factor": 0.25
+    },
+    "ROW_CONFIG": {
+      "safety_factor": 0.25
+    },
+    "ICL_CONFIG": {
+      "safety_factor": 0.25
+    }
+  },
+  "original_safety_factor": 0.8,
+  "unchanged": [
+    "official model source and weight",
+    "FP32",
+    "8 views",
+    "none/power",
+    "latin",
+    "outlier=4",
+    "offload_mode=False",
+    "kv_cache=False",
+    "features",
+    "outer seeds",
+    "scientific gates"
+  ],
+  "GPU_memory_GiB_per_process": 28,
+  "combined_host_RSS_GiB": 48,
+  "targeted_checks": [
+    "same saved P12 inputs/synthetic targets prediction agrees atol=rtol=1e-5",
+    "canonical ALL 4994 columns full prediction under resource caps"
+  ],
+  "call_budget": "inherit all attempts; use remaining D_contexts/external_predicts/logical_prediction_views; no reset or increase",
+  "native_attempts_remaining": 4
+}

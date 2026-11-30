@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,subprocess,time,psutil
+root=Path('/home/hzeng/project/FAD_REFRESH_20261021');tag='tabpfn35_vs_tabicl_greedy_20261029'
+result={'time_unix':time.time(),'runs':[p.name for p in (root/'runs').glob(tag+'*')],'existing_execution_markers':[str(p.relative_to(root)) for p in (root/'reports'/tag).glob('*') if p.name in ['call_ledger.json','progress.json','launch_receipt.json','FAILED.json','COMPLETE.json']],'GPU_csv':subprocess.check_output(['nvidia-smi','--query-gpu=index,uuid,name,memory.total,memory.free,utilization.gpu','--format=csv,noheader,nounits'],text=True),'GPU_processes':subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,process_name,used_memory','--format=csv,noheader,nounits'],text=True),'RAM_available_GiB':psutil.virtual_memory().available/2**30,'disk_free_GiB':psutil.disk_usage(root).free/2**30,'host_logical_CPUs':psutil.cpu_count(),'model_calls':0}
+out=root/'reports'/tag/'execution_preparation';out.mkdir(parents=True,exist_ok=True);p=out/'inventory.json';assert not p.exists();p.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result))

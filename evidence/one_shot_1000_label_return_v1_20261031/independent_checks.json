@@ -1,0 +1,210 @@
+[
+  {
+    "check": "original_1000_candidate_and_R_identity",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_all_predictions.csv",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_anchors.json",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_call_ledger.json",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_candidates_1000.csv",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_candidates_1000.fasta",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_coverage_families.csv",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_predictions.json",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_R100_frozen.json",
+    "pass": true
+  },
+  {
+    "check": "original_bytes_preserved_selection.json",
+    "pass": true
+  },
+  {
+    "check": "actual_binding_remains_pending_revision0",
+    "pass": true
+  },
+  {
+    "check": "original_parked_state_run_PARKED",
+    "pass": true
+  },
+  {
+    "check": "original_parked_state_checkpoint_PARKED",
+    "pass": true
+  },
+  {
+    "check": "original_parked_state_state.json",
+    "pass": true
+  },
+  {
+    "check": "old_template_has_no_new_columns",
+    "pass": true
+  },
+  {
+    "check": "new_template_fields_and_1000_frozen_rows",
+    "pass": true
+  },
+  {
+    "check": "blank_true_labels_failure_reasons_and_revisions",
+    "pass": true
+  },
+  {
+    "check": "versioned_template_metadata_refers_to_active_handoff",
+    "pass": true
+  },
+  {
+    "check": "team_protocol_and_units_not_invented",
+    "pass": true
+  },
+  {
+    "check": "model_record_templates_are_not_real_frozen_records",
+    "pass": true
+  },
+  {
+    "check": "documented_commands_match_explicit_interfaces",
+    "pass": true
+  },
+  {
+    "check": "binding_checks_new_label_return_store",
+    "pass": true
+  },
+  {
+    "check": "no_actual_labels_or_R_reveal_or_model_freeze",
+    "pass": true
+  },
+  {
+    "check": "existing_478_scientific_audit_reused",
+    "pass": true
+  },
+  {
+    "check": "latest_15_CPU_contracts_passed_no_model_import",
+    "pass": true
+  },
+  {
+    "check": "test_partial_returns_sealed_and_exported_by_frozen_R_nonR_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_partial_returns_sealed_and_exported_by_frozen_R_sealed_R_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_partial_returns_sealed_and_exported_by_frozen_R_no_R_truth_or_failure_text_in_public_records",
+    "pass": true
+  },
+  {
+    "check": "test_failed_row_kept_and_pending_does_not_erase_it_nonR_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_failed_row_kept_and_pending_does_not_erase_it_sealed_R_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_failed_row_kept_and_pending_does_not_erase_it_no_R_truth_or_failure_text_in_public_records",
+    "pass": true
+  },
+  {
+    "check": "test_result_revision_preserves_previous_failure_and_requires_reason_nonR_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_result_revision_preserves_previous_failure_and_requires_reason_sealed_R_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_result_revision_preserves_previous_failure_and_requires_reason_no_R_truth_or_failure_text_in_public_records",
+    "pass": true
+  },
+  {
+    "check": "test_R_only_return_locks_protocol_and_no_truth_in_errors_nonR_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_R_only_return_locks_protocol_and_no_truth_in_errors_sealed_R_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_R_only_return_locks_protocol_and_no_truth_in_errors_no_R_truth_or_failure_text_in_public_records",
+    "pass": true
+  },
+  {
+    "check": "test_explicit_reveal_in_fixture_after_both_models_frozen_nonR_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_explicit_reveal_in_fixture_after_both_models_frozen_sealed_R_identity_status_revision_chain",
+    "pass": true
+  },
+  {
+    "check": "test_explicit_reveal_in_fixture_after_both_models_frozen_no_R_truth_or_failure_text_in_public_records",
+    "pass": true
+  },
+  {
+    "check": "nonR_export_has_no_R_and_no_R_truth",
+    "pass": true
+  },
+  {
+    "check": "failed_then_recalculated_candidate_keeps_original_failure",
+    "pass": true
+  },
+  {
+    "check": "invalid_batch_no_partial_commit",
+    "pass": true
+  },
+  {
+    "check": "controlled_fixture_reveal_only_after_immutable_pair_gate",
+    "pass": true
+  },
+  {
+    "check": "old_frozen_R_prediction_identity",
+    "pass": true
+  },
+  {
+    "check": "new_frozen_R_prediction_identity",
+    "pass": true
+  },
+  {
+    "check": "nonR_export_and_freeze_succeed_without_reading_R_store",
+    "pass": true
+  },
+  {
+    "check": "stale_training_gate_not_revealed",
+    "pass": true
+  },
+  {
+    "check": "no_model_import_storage.py",
+    "pass": true
+  },
+  {
+    "check": "no_model_import_intake.py",
+    "pass": true
+  },
+  {
+    "check": "no_model_import_evaluation.py",
+    "pass": true
+  },
+  {
+    "check": "no_model_import_cli.py",
+    "pass": true
+  }
+]

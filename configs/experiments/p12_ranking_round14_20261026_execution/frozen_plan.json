@@ -1,0 +1,461 @@
+{
+  "status": "FROZEN_AUTHORIZED_DEVELOPMENT",
+  "plan_id": "p12_ranking_round14_20261026",
+  "authorization": {
+    "formal_run": true,
+    "feasibility_model_calls": false,
+    "confirmation": false,
+    "monitoring": false
+  },
+  "dataset": {
+    "id": "fad_latest_20261021",
+    "active_pointer": "data/active_dataset.json",
+    "registry": "data/registry.csv",
+    "path": "data/latest_20261021/dataset.csv",
+    "rows": 2004,
+    "length": 149,
+    "target": "gbsa",
+    "direction": "minimize",
+    "positions_1_based": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "P12_columns": 48,
+    "alphabet_order": "ACGU",
+    "column_order": "ascending position, then ACGU",
+    "identity_check": "Active pointer and registry agree; formal execution must verify the registered data identity.",
+    "forbidden_inputs": [
+      "dock",
+      "gbsa_as_feature",
+      "target_derived_fields",
+      "old_scaffold_features"
+    ]
+  },
+  "flows": {
+    "M": {
+      "input": "P12",
+      "predictor": "MLP_48_128_64_1",
+      "objective": "mean_squared_error",
+      "promotion_candidate": false,
+      "target_processing": "z=(gbsa-mean(current_training))/population_std(current_training); inverse for energy errors"
+    },
+    "R": {
+      "input": "P12",
+      "predictor": "MLP_48_128_64_1",
+      "objective": "pairwise_logistic",
+      "promotion_candidate": true,
+      "target_processing": "raw float64 exact label comparisons only",
+      "output_unit": "ranking score only, lower is better"
+    },
+    "T": {
+      "input": "P12",
+      "predictor": "frozen_TabICLv2",
+      "identity": "research strong control; not a 100-seed-confirmed formal mainline"
+    },
+    "XGB": {
+      "input": "P12",
+      "recipe": "fixed first-round XGB parameters"
+    },
+    "CatBoost": {
+      "input": "PE",
+      "recipe": "fixed first-round CatBoost parameters"
+    },
+    "RF": {
+      "input": "PKE",
+      "recipe": "fixed first-round RF parameters"
+    },
+    "F_EQ": {
+      "members": [
+        "XGB",
+        "CatBoost",
+        "RF"
+      ],
+      "formula": "mean of member average ranks, lower is better",
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    }
+  },
+  "retained_formal_mainline": [
+    "fixed XGB+P12",
+    "original equal-rank three-member fusion"
+  ],
+  "architecture": {
+    "widths": [
+      48,
+      128,
+      64,
+      1
+    ],
+    "activation": "GELU",
+    "dropout_after_first_hidden": 0.1,
+    "parameters": 14593,
+    "capacity_search": false,
+    "source_reference": "scripts/reproduction/refresh_gpu_20261021.py:28",
+    "reuse": "graph only; single head, no historical training loader or ensemble"
+  },
+  "training": {
+    "input_processing": "StandardScaler fitted only on current fit portion; retain all 48 columns, constant scale=1",
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "gradient_clip_global_norm": 5.0,
+    "grid": [
+      {
+        "id": "C0",
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      {
+        "id": "C1",
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      },
+      {
+        "id": "C2",
+        "lr": 0.001,
+        "weight_decay": 0.0001
+      },
+      {
+        "id": "C3",
+        "lr": 0.0003,
+        "weight_decay": 0.0001
+      }
+    ],
+    "settings_per_objective": 4,
+    "objective_setting_cells": 8,
+    "batch_size": 128,
+    "batch_sampling": "uniform distinct training rows without replacement within each batch; independent across updates",
+    "updates_per_fit": 1200,
+    "early_stopping": false,
+    "scheduler": null,
+    "precision": "FP32; AMP/TF32 off",
+    "init_batch_dropout_pairing": "same outer/fold fit seed across M/R and all four settings",
+    "fit_seed": "outer_seed*10 + (0 for outer refit, inner_fold+1 for inner folds 0..2)",
+    "batch_rng": "numpy.default_rng(fit_seed+10000000)",
+    "initialization_rng": "torch.manual_seed(fit_seed)",
+    "dropout_rng": "torch.manual_seed(fit_seed+20000000) after network initialization",
+    "thread_initialization": "Once at process startup, before worker/model operations; no per-fit interop reset",
+    "numerical_failure": "stop, preserve failed cell and logs, no silent dropping or automatic retry",
+    "constant_training_target": "invalid procedure; no selection/promotion"
+  },
+  "pairwise": {
+    "score_direction": "lower is better",
+    "temperature": 1.0,
+    "direction": "t_ij=sign(y_j-y_i)",
+    "loss": "mean_valid_pairs softplus(-t_ij*(s_j-s_i))",
+    "pairs": "all i<j within each 128-original-sequence batch, labels unequal in raw float64",
+    "query_grouping": null,
+    "hard_mining": false,
+    "pair_weights": null,
+    "label_distance_threshold": null,
+    "tie_rule": "exclude exact training-label ties; no tolerance or quantization",
+    "all_tie_batch": "differentiable zero data loss; still take scheduled AdamW update and record zero informative pairs",
+    "network_forward_per_update": 1,
+    "max_pair_presentations_per_update": 8128,
+    "max_pair_presentations_per_fit": 9753600,
+    "sequence_exposures_per_fit": 153600,
+    "record": [
+      "valid pair presentations",
+      "distinct valid training pairs",
+      "zero-pair updates",
+      "local batch row schedules"
+    ],
+    "independence": "Pair relations are not new independent measured labels"
+  },
+  "splits": {
+    "status": "reserved only; no indices generated",
+    "random": {
+      "seed_start": 151001,
+      "seed_count": 30,
+      "train": 1603,
+      "test": 401
+    },
+    "group": {
+      "seed_start": 153001,
+      "seed_count": 30,
+      "group": "first fragment Sequence[114:119]",
+      "split": "GroupShuffleSplit(test_size=0.2); test count variable"
+    },
+    "inner_random": "KFold(3, shuffle=True, random_state=outer_seed+400000)",
+    "inner_group": "GroupKFold(3) by the same first fragment, within outer training only",
+    "shared_indices": "all seven outer outputs and M/R inner selection share exact appropriate indices",
+    "conditional_confirmation": {
+      "seed_start": 155001,
+      "seed_count": 100,
+      "phase": "random",
+      "authorized": false
+    }
+  },
+  "selection": {
+    "criterion": "highest arithmetic mean of 3 inner validation Spearman values",
+    "ties": "within 1e-12 of maximum: earliest C0,C1,C2,C3",
+    "separate_by_objective": true,
+    "required_complete_folds": 12,
+    "final_refit_updates": 1200,
+    "failure": "any setting/fold incomplete invalidates selection for that procedure; no dropping failed settings",
+    "confirmation": "repeat full fixed grid, folds, preprocessing and selection separately on each new outer seed"
+  },
+  "metrics": {
+    "primary": "Spearman=pearsonr(rankdata(raw_truth),rankdata(prediction))",
+    "constant_prediction": "Spearman=0, explicitly flagged",
+    "constant_truth": "undefined; no zero imputation; incomplete acceptance",
+    "top10_percent": "k=ceil(n_test/10), overlap/k; order by round(score,12), then canonical row index",
+    "best10_regret": "min(raw_truth at 10 predicted-best indices) - min(raw_test_truth)",
+    "energy_errors": [
+      "M",
+      "T",
+      "XGB",
+      "CatBoost",
+      "RF"
+    ],
+    "no_energy_errors": [
+      "R",
+      "F_EQ"
+    ],
+    "distance": "minimum 12-site Hamming to outer training; strata 1,2,>=3, and 0 if present; n<20 undefined",
+    "subgroup_selection": false
+  },
+  "comparisons": {
+    "primary_family": [
+      "R-T",
+      "R-M"
+    ],
+    "endpoint": "paired random test Spearman difference",
+    "correction": "Bonferroni over 2 predeclared comparisons; two-sided 97.5% percentile-bootstrap interval each",
+    "bootstrap_resamples": 20000,
+    "bootstrap_rng": 2026102614,
+    "shared_seed_resampling": true,
+    "paired_summary": [
+      "mean",
+      "median",
+      "corrected interval",
+      "wins/ties/losses; abs(delta)<=1e-12 tie"
+    ],
+    "attribution": "R-M is an objective-adaptation workflow comparison with independent inner optimizer selection, not isolated loss-formula causation",
+    "mechanism_required_for_confirmation": false,
+    "repeated_split_caveat": "same-table dependent repeated partitions, not external replication"
+  },
+  "gates": {
+    "overall_candidate": "R",
+    "baseline": "T",
+    "random_mean_delta_spearman_min": 0.005,
+    "random_corrected_CI_low_strictly_positive": true,
+    "random_win_fraction_min": 0.6,
+    "random_top10_recall_delta_min": -0.01,
+    "random_best10_regret_increase_max": 0.5,
+    "group_mean_delta_spearman_min": -0.01,
+    "group_top10_recall_delta_min": -0.02,
+    "group_best10_regret_increase_max": 1.0,
+    "all_predictions_states_selection_and_independent_audit_complete": true,
+    "median_seedwise_full_cold_R_over_T_max": 50,
+    "cost_ratio_population": "all 60 development splits, each R includes its own 12 inner fits plus refit; M cost separate",
+    "single_new_sequence_e2e_seconds_max": 60,
+    "new401_e2e_seconds_max": 60,
+    "timing_seed_aggregation": "maximum of 151001,151015,151030 for each query size",
+    "ranking_gain_support": "random delta, corrected interval and win gates; report separately from full workflow eligibility",
+    "objective_adaptation_support": "R-M delta>=0.005, corrected lower>0, wins>=0.60; not an eligibility gate",
+    "confirmation_entry_random_arithmetic_mean_spearman_min": 0.6,
+    "confirmation_requires_all_overall_gates": true,
+    "formal_release": "not changed by development or confirmation eligibility; requires separately authorized 100-seed acceptance and decision"
+  },
+  "budgets": {
+    "development": {
+      "status": "DRAFT_FOR_REVIEW_NO_RUN",
+      "outer_splits": 60,
+      "formal_output_predictions": 420,
+      "mlp_inner_fits": 1440,
+      "mlp_final_fits": 120,
+      "mlp_independent_repeat_fits": 156,
+      "mlp_total_fits": 1716,
+      "mlp_predict_calls": 1728,
+      "mlp_optimizer_updates": 2059200,
+      "mlp_training_forward_calls": 2059200,
+      "mlp_training_row_exposures": 263577600,
+      "tabicl_contexts": 66,
+      "tabicl_predict_calls": 72,
+      "tabicl_logical_views": 576,
+      "tree_fits": 180,
+      "tree_predict_calls": 378,
+      "tree_audit_mode": "saved-state replay of all three members on all outer splits",
+      "timing_fits": 0
+    },
+    "conditional_confirmation_not_authorized": {
+      "status": "DRAFT_FOR_REVIEW_NO_RUN",
+      "outer_splits": 100,
+      "formal_output_predictions": 700,
+      "mlp_inner_fits": 2400,
+      "mlp_final_fits": 200,
+      "mlp_independent_repeat_fits": 78,
+      "mlp_total_fits": 2678,
+      "mlp_predict_calls": 2690,
+      "mlp_optimizer_updates": 3213600,
+      "mlp_training_forward_calls": 3213600,
+      "mlp_training_row_exposures": 411340800,
+      "tabicl_contexts": 103,
+      "tabicl_predict_calls": 109,
+      "tabicl_logical_views": 872,
+      "tree_fits": 300,
+      "tree_predict_calls": 618,
+      "tree_audit_mode": "saved-state replay of all three members on all outer splits",
+      "timing_fits": 0
+    },
+    "development_independent_repeat_seeds": [
+      151001,
+      151015,
+      151030,
+      153001,
+      153015,
+      153030
+    ],
+    "development_timing_seeds": [
+      151001,
+      151015,
+      151030
+    ],
+    "confirmation_independent_repeat_and_timing_seeds": [
+      155001,
+      155050,
+      155100
+    ],
+    "repeat_scope": "full M/R inner search and refit; fresh T context; all tree saved-state predictions replayed without refit",
+    "counts_include_failed_attempts": true,
+    "automatic_retries": 0
+  },
+  "costs": {
+    "timing": "cold runtime/import, P12 and training statistics, all inner search/validation, selection, refit, state persistence, prediction and required communication; no per-seed amortization",
+    "e2e": "new process/runtime, state load, P12, scaler transform, prediction and output/communication; no refit; record resident path separately",
+    "query401": "exact 401-index random test batch; single query is its first stored test index, never chosen by label",
+    "charge_R": "own search plus final fit; M and other references separately; all actual batch expenditure also reported",
+    "measurements": [
+      "wall seconds",
+      "CPU seconds",
+      "CUDA event time if applicable",
+      "peak allocated/reserved VRAM",
+      "host RSS",
+      "startup and state IO"
+    ],
+    "unknown_values": null,
+    "GPU_wall_and_peak_memory": "pending separately authorized synthetic feasibility; no ERNIE cost transfer"
+  },
+  "resources": {
+    "prospective_single_gpu_model_process": 1,
+    "prospective_CPU_aux_workers_max": 2,
+    "total_training_workers_max": 7,
+    "formal_wall_limit_seconds": 64800,
+    "formal_memory_limit_GiB": 16,
+    "execution_admission": "Bound wall/memory caps from synthetic feasibility before separately approving executable config; no actual resource probe in this task",
+    "Linux_execution": "future scripts/run_experiment.py, nohup, per-unit checkpoint and cumulative attempt ledger; no scheduler",
+    "GPU_stage_limit_seconds": 57600,
+    "VRAM_limit_GiB": 8,
+    "single_GPU_process": 1,
+    "CPU_aux_workers_max": 2
+  },
+  "stopping": {
+    "scientific": "No R promotion if any overall gate fails; retain fixed formal mainline; no grid/step/seed/loss expansion",
+    "implementation": "Incomplete or nonfinite unit stops and preserves evidence; no silent selection from surviving grid cells",
+    "execution": "Budget/cost admission incomplete means no formal launch; no automatic confirmation"
+  },
+  "current_decision": {
+    "status": "DRAFT_FOR_REVIEW_NO_RUN",
+    "ranking_gain_supported": null,
+    "objective_adaptation_supported": null,
+    "overall_gates_pass": null,
+    "confirmation_eligible": null,
+    "confirmation_authorized": false,
+    "formal_mainline_changed": false
+  },
+  "reuse": {
+    "p12_and_split_metrics": "scripts/reproduction/tabicl_round10_20261025/common.py and scripts/reproduction/rnafm_round9_20261025/common.py, guard undefined truth",
+    "TabICL_runtime": "scripts/reproduction/tabicl_round10_20261025/model.py: Runtime, Recorder, fitted_state",
+    "TabICL_public_model": {
+      "family": "TabICLv2 regressor",
+      "python_class": "tabicl.TabICLRegressor",
+      "wrapper_version": "2.2.0",
+      "source_repository": "https://github.com/soda-inria/tabicl",
+      "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+      "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+      "weight_repository": "jingang/TabICL",
+      "weight_revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+      "weight_url": "https://huggingface.co/jingang/TabICL/resolve/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-regressor-v2-20260212.ckpt",
+      "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+      "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "weight_bytes": 114324594,
+      "checkpoints": 1,
+      "weight_updates": false,
+      "finetuning": false,
+      "model_parameters": 28544991,
+      "model_kwargs": {
+        "n_estimators": 8,
+        "norm_methods": [
+          "none",
+          "power"
+        ],
+        "feat_shuffle_method": "latin",
+        "outlier_threshold": 4.0,
+        "batch_size": 1,
+        "kv_cache": false,
+        "allow_auto_download": false,
+        "checkpoint_version": "tabicl-regressor-v2-20260212.ckpt",
+        "device": "cuda:0",
+        "use_amp": false,
+        "use_fa3": false,
+        "offload_mode": false,
+        "disk_offload_dir": null,
+        "n_jobs": 1,
+        "verbose": false,
+        "inference_config": null,
+        "model_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+        "random_state": "outer_seed"
+      },
+      "runtime_bindings": {
+        "random_state": "integer outer_seed, never the literal string",
+        "model_path": "resolve the recorded relative path against the project root"
+      },
+      "predict_kwargs": {
+        "output_type": "mean"
+      },
+      "precision": "float32, TF32 disabled; no AMP or FA3",
+      "runtime_environment": {
+        "PYTHONHASHSEED": "0",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "ensemble_definition": "8 logical views: four feature permutations each under none and power normalization, generated by pinned official code with outer_seed; arithmetic mean of inverse-scaled point means",
+      "batch_size_definition": "ensemble-member batch size 1; primary query batch is the complete outer test set, not one query at a time",
+      "context": "complete current outer training set only; no cross-fold fitted preprocessing or label context reuse; kv_cache disabled"
+    },
+    "tree_factory": "scripts/reproduction/refresh_benchmark_20261021.py:make_model",
+    "tree_features": "scripts/reproduction/refresh_features_20261021.py:sequence_blocks; retain PE and PKE",
+    "legacy_reference_only": [
+      "scripts/reproduction/rank_objective.py",
+      "scripts/reproduction/eval_rank_objectives2.py"
+    ]
+  },
+  "batch_start_unix": 1792996939.0,
+  "batch_deadline_unix": 1793061739.0,
+  "execution_notes": {
+    "failure_stop_no_retries": true,
+    "synthetic_calls_added": 0,
+    "historical_missing_measurements": "preserved; new formal process accounting replaces the measurement gap prospectively",
+    "CPU_accounting": "os.wait4 child rusage includes interpreter startup and all imports",
+    "GPU_memory_accounting": "NVML compute-process usedGpuMemory by exact PID, sampled every20ms during synchronous action execution; includes CUDA context; sampling interval and maximum gap recorded",
+    "no_monitor_service_or_scheduler": true
+  }
+}

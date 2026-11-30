@@ -1,0 +1,23 @@
+{
+  "status": "PASS_FINAL_DELIVERY_RECORDS_REPORT_AND_COST_REVIEW",
+  "beijing_time": "2026-10-30T22:40:03.587526+08:00",
+  "source_files": 369,
+  "source_bytes": 4149384262,
+  "archive_bytes": 3178868657,
+  "report": "D:\\PyCharm_\\FAD_clean\\docs\\汇报\\第十六轮3080逐列子集完整审计与成本报告_20261030.md",
+  "report_links_checked": 10,
+  "cost_rows": 299700,
+  "measured_cost_rows": 249131,
+  "cost_totals": {
+    "context_seconds": 50221.99716117419,
+    "predict_seconds": 356137.6616500532,
+    "total_seconds": 407731.19741189945,
+    "CPU_seconds": 388152.203125,
+    "CUDA_predict_ms": 354944149.54260254
+  },
+  "independent_saved_array_review": "PASS_PREVIOUSLY_COMPLETED_NOT_RERUN",
+  "scope": "3080_COLUMN_SUBSET_ONLY",
+  "full_cold_cost_determinable": false,
+  "original_full_round_complete": false,
+  "new_model_calls": 0
+}

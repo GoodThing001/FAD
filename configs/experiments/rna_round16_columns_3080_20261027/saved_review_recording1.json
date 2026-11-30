@@ -1,0 +1,11 @@
+{
+  "name": "rna_round16_columns_3080_20261027_saved_review_recording1",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/review_saved.py",
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 1
+  },
+  "scope": "no extra technical model calls; inherited4 contexts and32views; recursive Windows resource accounting"
+}

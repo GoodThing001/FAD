@@ -1,0 +1,43 @@
+{
+  "plan_id": "surrogate_round6_20261024",
+  "data": "data/latest_20261021/dataset.csv",
+  "target": "gbsa",
+  "direction": "minimize",
+  "design_positions_1based": [115,116,117,118,119,133,134,135,136,137,138,139],
+  "models": {
+    "XGB_P12": "fixed first-round XGB, P12, raw squarederror",
+    "RF_P": "fixed first-round RF, full-length one-hot P",
+    "CatBoost_PE": "fixed first-round CatBoost, P+E",
+    "RF_PKE": "fixed first-round RF, P+K+E",
+    "F_EQ": "equal normalized rank of XGB_P12, CatBoost_PE, RF_PKE on the same holdout; unitless"
+  },
+  "split": "train_test_split of 2004 canonical indices, integer test_size=401, random_state=seed; train permutation uses numpy default_rng(seed+600000), independent of labels",
+  "learning_sizes": [100,200,400,800,1603],
+  "replay_initial_known": 200,
+  "replay_initial_pool": 1403,
+  "replay_batches": 5,
+  "replay_batch_size": 20,
+  "strategies": ["random","greedy","greedy_diverse"],
+  "random_policy": "default_rng(seed+900000) uniform choice without replacement at each batch",
+  "greedy_policy": "lowest predicted gbsa; scores rounded to 12 decimals and canonical index ascending break ties",
+  "greedy_diverse_policy": "take current model's lowest predicted 100 candidates using the same tie rule; iteratively maximize minimum 12-site Hamming distance to current known training sequences and already chosen batch members, tie by lower predicted score then canonical index",
+  "top_tie_rule": "scores rounded to 12 decimals then canonical index ascending; Spearman unrounded",
+  "pool_top_count": "ceil(0.10*actual initial P0 size)=141; oracle labels evaluator only",
+  "primary_endpoint": "min returned gbsa among 100 newly queried P0 candidates minus min true gbsa in P0; lower better; initial 200 excluded",
+  "main_comparisons": ["greedy_vs_random","greedy_diverse_vs_random"],
+  "secondary_comparison": "greedy_diverse_vs_greedy",
+  "multiplicity": "two-sided paired bootstrap 97.5% intervals for each primary comparison, Bonferroni FWER 0.05; 10000 seed-unit resamples with RNG 20261024; report 95% interval for secondary; 1e-12 win/tie/loss tolerance",
+  "promotion_gate": {
+    "mean_regret_benefit_at_least": 0.5,
+    "adjusted_ci_lower_above": 0.0,
+    "top10_recall_delta_at_least": 0.02,
+    "holdout_spearman_delta_at_least": -0.02,
+    "median_total_cost_ratio_at_most": 4.0,
+    "wins_greater_than_losses": true
+  },
+  "promotion_order": "Among passing policies choose greater mean regret benefit; ties within 1e-12 choose greater pool top10 recall delta; remaining tie choose lower median total seconds; remaining tie choose greedy. At most one strategy enters 100 new seeds. If neither passes stop.",
+  "confirmation_adoption": "100-seed mean regret benefit >=0.5, paired 95% bootstrap CI lower >0, pool top10 recall delta >=0.02, holdout Spearman delta >=-0.02, median cost ratio <=4, and wins>losses; otherwise retain random as finite-pool reference and do not claim a better policy",
+  "seeds": {"development":{"start":71001,"count":30},"conditional_confirmation":{"start":72001,"count":100},"smoke":{"start":79999,"count":1}},
+  "max_training_workers": 7,
+  "stop_rule": "No post-hoc changes to batch size, rounds, policy parameters, model hyperparameters, or candidate set. If neither policy promotes, keep all development data and stop without confirmation."
+}

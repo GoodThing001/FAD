@@ -1,0 +1,22 @@
+[run] rna_vns_ils_1000_20261102
+[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634
+[output] /home/hzeng/project/FAD_VNS_ILS_20261102/runs/rna_vns_ils_1000_20261102
+Traceback (most recent call last):
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/entrypoint.py", line 97, in <module>
+    raise SystemExit(main())
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/entrypoint.py", line 93, in main
+    return generate(output, args.identity_root)
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/entrypoint.py", line 47, in generate
+    receipt = audit_packet(task, ROOT, fixture=False)
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/independent_audit.py", line 268, in audit_packet
+    current.setdefault(cell(k, anchors), []).append(k)
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/independent_audit.py", line 35, in cell
+    d, region = min((dist(value, a), i) for i, a in enumerate(anchors))
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/independent_audit.py", line 35, in <genexpr>
+    d, region = min((dist(value, a), i) for i, a in enumerate(anchors))
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/independent_audit.py", line 31, in dist
+    return sum(x != y for x, y in zip(word(a), word(b)))
+  File "/home/hzeng/project/FAD_VNS_ILS_20261102/scripts/reproduction/rna_vns_ils_20261102/independent_audit.py", line 23, in word
+    return ''.join('ACGU'[(int(value) // 4**i) % 4] for i in range(11, -1, -1))
+KeyboardInterrupt
+[FAILED] return_code=-2

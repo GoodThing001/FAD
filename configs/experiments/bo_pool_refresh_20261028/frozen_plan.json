@@ -1,0 +1,202 @@
+{
+  "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+  "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "inference_kwargs": {
+    "use_amp": false,
+    "use_fa3": false,
+    "kv_cache": false,
+    "batch_size": 1,
+    "offload_mode": false,
+    "n_jobs": 1,
+    "inference_config": {
+      "COL_CONFIG": {
+        "safety_factor": 0.25
+      },
+      "ROW_CONFIG": {
+        "safety_factor": 0.25
+      },
+      "ICL_CONFIG": {
+        "safety_factor": 0.25
+      }
+    }
+  },
+  "numeric_environment": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  },
+  "tag": "bo_pool_refresh_20261028",
+  "status": "FROZEN_AUTHORIZED_EXECUTION",
+  "dataset_id": "fad_latest_20261021",
+  "data_path": "data/latest_20261021/dataset.csv",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "target": "gbsa",
+  "direction": "minimize",
+  "positions": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "bases": "ACGU",
+  "seeds": [
+    170001,
+    170002,
+    170003,
+    170004,
+    170005,
+    170006,
+    170007,
+    170008,
+    170009,
+    170010,
+    170011,
+    170012,
+    170013,
+    170014,
+    170015,
+    170016,
+    170017,
+    170018,
+    170019,
+    170020,
+    170021,
+    170022,
+    170023,
+    170024,
+    170025,
+    170026,
+    170027,
+    170028,
+    170029,
+    170030
+  ],
+  "precheck_seeds": [
+    170001,
+    170002
+  ],
+  "holdout": 401,
+  "initial": 200,
+  "pool": 1403,
+  "batches": 5,
+  "batch_size": 20,
+  "arms": [
+    "R",
+    "T",
+    "E",
+    "L",
+    "K"
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026102817,
+  "gpu_wall_seconds": 86400,
+  "resource_caps": {
+    "gpu_processes": 1,
+    "GPU_index": 0,
+    "GPU_process_GiB": 28,
+    "host_RSS_GiB": 24,
+    "CPU_threads": 2,
+    "CPU_train_workers": 1
+  },
+  "call_caps": {
+    "ensemble_fits_attempted": 3330,
+    "member_fits_attempted": 33300,
+    "ensemble_predictions_attempted": 3270,
+    "member_predictions_attempted": 16350,
+    "tabicl_contexts_attempted": 300,
+    "tabicl_predictions_attempted": 300,
+    "tabicl_views_charged": 2400
+  },
+  "per_seed_physical_calls": {
+    "ensemble_fit_states": 111,
+    "KB_temporary_updates": 95,
+    "member_fits": 555,
+    "member_fit_phases_selection_plus_refit": 1110,
+    "ensemble_predictions": 109,
+    "member_predictions": 545,
+    "TabICL_contexts": 10,
+    "TabICL_predicts": 10,
+    "TabICL_views": 80
+  },
+  "primary_comparisons": [
+    "K_vs_E",
+    "K_vs_T"
+  ],
+  "benefit": "comparator_final_discovery_regret - K_final_discovery_regret",
+  "confidence": 0.975,
+  "gates": {
+    "mean_benefit_each_min": 0.5,
+    "CI_low_each_above": 0.0,
+    "pool_top10_K_minus_T_min": -0.02,
+    "holdout_T_evaluator_spearman_K_minus_T_min": -0.01
+  },
+  "seed_streams": {
+    "algorithm": "uint32 SeedSequence([20261028,outer_seed,stream,member])",
+    "split_stream": 1,
+    "real_validation_stream": 2,
+    "random_sampling_stream": 3,
+    "member_initialization_stream": 10,
+    "member_selection_shuffle_stream": 11,
+    "member_refit_shuffle_stream": 12,
+    "TabICL_random_state": "seed32(outer_seed,20)"
+  },
+  "deep_model": {
+    "widths": [
+      48,
+      128,
+      64,
+      1
+    ],
+    "activation": "ReLU",
+    "dropout": 0,
+    "parameters": 14593,
+    "members": 5,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 10,
+    "earlystop_min_delta": 0,
+    "epoch_ties": "first",
+    "target_scaling": "selection real F only; refit all real known; pseudo excluded from statistics; ddof0; constant scale1",
+    "validation": "ceil(.2*n_real), label-independent positions; pseudo never validation",
+    "refit": "new model same member initialization; all real known plus pseudo for selected epoch"
+  },
+  "acquisition": {
+    "E": "mean",
+    "L": "quantile0.10 linear interpolation",
+    "K": "quantile0.10; append selected mean temporarily; 19 refits per batch, none after item20",
+    "tie": "exact score ascending then candidate_id ascending"
+  },
+  "shared_computation": {
+    "initial_ensemble": "one fit and one P0 prediction shared E/L/K; initial holdout diagnosis once; standalone arm costs include dependency once",
+    "T_final_context": "sixth context after batch5 reused for T common holdout evaluation"
+  },
+  "stops": [
+    "precheck 1.25*30*slower_complete_seed_seconds plus startup exceeds86400",
+    "model failure or resource cap",
+    "GPU cumulative wall86400",
+    "systematic data or metric failure"
+  ],
+  "automatic_confirmation": false,
+  "monitor": false
+}

@@ -1,0 +1,27 @@
+﻿figure,title,source,document_number
+01_tree_confirmation,树模型100种子确认,docs/汇报/01_新数据基础结果/新数据集重跑最终报告_20261024.md,1
+02_dataset_positions,新旧数据坐标,docs/项目记录/02_数据与参考/新旧数据突变位点核对_20261021.md,2
+13_reference_sequences,新旧参考逐碱基展示,scripts/reproduction/new_features.py; data/latest_20261021/reference.json,3
+14_mutation_base_frequency,变化位点碱基频率,data/archive/retired_20261021/proxy2000_v2/fad_proxy2000_v2_full.csv; data/latest_20261021/dataset.csv,4
+16_label_distributions,新旧标签分布,data/archive/retired_20261021/proxy2000_v2/fad_proxy2000_v2_full.csv; data/latest_20261021/dataset.csv,5
+17_fragment_support,片段类型覆盖与新第一片段频数,data/archive/retired_20261021/proxy2000_v2/fad_proxy2000_v2_full.csv; data/latest_20261021/dataset.csv,6
+15_sequence_distances,新旧序列内部差异分布,data/archive/retired_20261021/proxy2000_v2/fad_proxy2000_v2_full.csv; data/latest_20261021/dataset.csv,7
+18_search_space,探索空间分层,tables/28_探索空间分层与计算条件.csv,8
+20_nested_evaluation,训练内选择与外层评价,第十六轮formal_plan与冻结方案,9
+12_encoding_replay,表示成本与有限池发现,docs/汇报/02_各轮实验/第二轮/第二轮特征表示与条件收益实验报告_20261024.md; docs/汇报/02_各轮实验/第六轮/第六轮低标签学习曲线与有限池回放实验报告_20261024.md,10
+03_learning_curve,树模型学习曲线,reports/surrogate_round6_20261024/learning_curve_summary.csv,11
+04_tabicl_controls,TabICL与树模型同轮比较,reports/tabicl_round10_20261025/execution/summary.csv; 第十一、十四轮报告,12
+05_tabicl_paired,TabICL配对收益,docs/汇报/02_各轮实验/第十轮/第十轮TabICLv2回归实验报告_20261025.md,13
+19_tree_tabicl_mechanism,树模型与TabICL机制示意,第十轮配置、主文Mermaid源,14
+06_ranknet,RankNet匹配比较,docs/汇报/02_各轮实验/第十四轮/第十四轮P12排序目标适配实验报告_20261026.md,15
+07_r16_all_groups,第十六轮63组全部结果,reports/rna_round16_24h_r1_20261027/group_increment_summary.csv,16
+10_r16_pools,完整motif与结构池比较,reports/rna_round16_24h_r1_20261027/all_metrics_per_seed.csv,17
+09_site_deletion,12位点整组删除,reports/rna_round16_24h_r1_20261027/all_metrics_per_seed.csv,18
+08_r16_workflows,第十六轮三臂与成本,stage_decision.json; three_arm_per_seed.csv,19
+21_three_arm_design,T0、TF、A0三臂结构,第十六轮formal_plan及three_arm_per_seed.csv,20
+22_r16_paired_seeds,第十六轮逐种子三臂比较,reports/rna_round16_24h_r1_20261027/three_arm_per_seed.csv,21
+11_distance,三臂距离分层,reports/rna_round16_24h_r1_20261027/distance_summary.csv,22
+25_fixed_tabicl_learning,固定TabICL标签量学习曲线,docs/汇报/03_专项比较/选样与标签量/固定TabICL标签量与覆盖学习曲线报告_20261027.md,23
+26_fixed_tabicl_coverage,固定TabICL覆盖与邻域响应,docs/汇报/03_专项比较/选样与标签量/固定TabICL标签量与覆盖学习曲线报告_20261027.md,24
+23_method_paired_effects,主要方法配对增益,原第四、八、十、十三、十四、十六轮报告,25
+24_metric_tradeoffs,排序与顶部发现取舍,第十六轮paired_summary.csv,26

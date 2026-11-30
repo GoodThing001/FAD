@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-11-09T13:36:03.259707",
+  "return_code": 0,
+  "metrics_exists": true,
+  "metrics_rows": 1,
+  "expected_rows": null,
+  "acceptance_ok": false,
+  "parked": false,
+  "parked_detail": null,
+  "terminal_state_ok": false,
+  "checkpoint_status": null,
+  "expected_marker": "DONE",
+  "expected_exit_code": 0
+}

@@ -1,0 +1,4 @@
+{
+  "test": "test_nonR_revision_invalidates_old_freeze",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

@@ -114,8 +114,12 @@ def git_dirty() -> bool | None:
         return None
 
 
-def registry_hash(dataset_id: str = "proxy2000_v2_full") -> str | None:
+def registry_hash(dataset_id: str | None = None) -> str | None:
     """Expected canonical SHA256 from data/registry.csv (None when unavailable)."""
+    if dataset_id is None:
+        active = PROJECT_ROOT / "data/active_dataset.json"
+        dataset_id = (json.loads(active.read_text(encoding="utf-8"))["dataset_id"]
+                      if active.is_file() else "proxy2000_v2_full")
     path = PROJECT_ROOT / "data/registry.csv"
     if not path.is_file():
         return None
@@ -124,6 +128,29 @@ def registry_hash(dataset_id: str = "proxy2000_v2_full") -> str | None:
             if row.get("dataset_id") == dataset_id:
                 return (row.get("sha256") or "").strip().upper() or None
     return None
+
+
+def resolve_dataset(config: dict) -> tuple[Path, str]:
+    """Use the active registry, and require explicit opt-in for retired replay."""
+    active = PROJECT_ROOT / "data/active_dataset.json"
+    default = (json.loads(active.read_text(encoding="utf-8"))["dataset_id"]
+               if active.is_file() else "proxy2000_v2_full")
+    dataset_id = config.get("dataset_id", default)
+    with (PROJECT_ROOT / "data/registry.csv").open(encoding="utf-8-sig", newline="") as handle:
+        matches = [r for r in csv.DictReader(handle) if r["dataset_id"] == dataset_id]
+    if len(matches) != 1:
+        raise ValueError(f"dataset must have exactly one registry entry: {dataset_id}")
+    row = matches[0]
+    if row['status'].startswith('retired') and not config.get('allow_retired_dataset', False):
+        raise ValueError('Retired dataset requires allow_retired_dataset=true for historical replay')
+    path = (PROJECT_ROOT / row['source_path']).resolve()
+    if PROJECT_ROOT.resolve() not in path.parents or not path.is_file():
+        raise ValueError(f"Registered dataset is missing or outside project: {path}")
+    if config.get('dataset_id') and config.get('arguments', {}).get('data'):
+        declared = (PROJECT_ROOT / config['arguments']['data']).resolve()
+        if declared != path:
+            raise ValueError('arguments.data differs from registered dataset')
+    return path, dataset_id
 
 
 def source_manifest(entrypoint: Path) -> dict:
@@ -148,7 +175,7 @@ def require_registry_hash(config: dict) -> str | None:
     A missing registry entry used to be reported as `registry_match: true`, which
     made an unregistered dataset look verified.
     """
-    expected = registry_hash()
+    expected = registry_hash(config['dataset_id']) if config.get('dataset_id') else registry_hash()
     if expected is None and not config.get("allow_missing_registry", False):
         raise ValueError(
             "canonical data is not registered in data/registry.csv (no entry for "
@@ -180,12 +207,14 @@ def main() -> int:
         config_path = PROJECT_ROOT / config_path
     config_path = config_path.resolve()
     config = load_config(config_path)
+    if (PROJECT_ROOT / 'data/active_dataset.json').exists() and not config.get('dataset_id'):
+        raise ValueError('This experiment predates the dataset reset. Bind dataset_id explicitly; '
+                         'old coordinates/configs cannot silently run against the new data.')
 
     entrypoint = (PROJECT_ROOT / config["entrypoint"]).resolve()
     if PROJECT_ROOT.resolve() not in entrypoint.parents or not entrypoint.is_file():
         raise FileNotFoundError(f"entrypoint is missing or outside project: {entrypoint}")
-    if not CANONICAL_DATA.is_file():
-        raise FileNotFoundError(f"canonical data is missing: {CANONICAL_DATA}")
+    canonical_data, dataset_id = resolve_dataset(config)
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     run_id = safe_name(args.run_id or f"{stamp}_{config['name']}")
@@ -200,7 +229,7 @@ def main() -> int:
     resolved_config["arguments"] = resolved_arguments
 
     command = [sys.executable, str(entrypoint), *command_args(resolved_arguments)]
-    canonical_hash = sha256(CANONICAL_DATA)
+    canonical_hash = sha256(canonical_data)
     expected_hash = require_registry_hash(config)
     if expected_hash and canonical_hash.upper() != expected_hash:
         raise ValueError(
@@ -215,8 +244,9 @@ def main() -> int:
         "git_dirty": git_dirty(),
         "source_manifest": source_manifest(entrypoint),
         "canonical_data": {
-            "path": str(CANONICAL_DATA.relative_to(PROJECT_ROOT)),
-            "size_bytes": CANONICAL_DATA.stat().st_size,
+            "dataset_id": dataset_id,
+            "path": str(canonical_data.relative_to(PROJECT_ROOT)),
+            "size_bytes": canonical_data.stat().st_size,
             "sha256": canonical_hash,
             "registry_sha256": expected_hash,
             "registry_match": (expected_hash is not None
@@ -394,6 +424,19 @@ def pin_protocol(run_dir: Path, new_protocol: str) -> dict:
 
     config_path = run_dir / "config.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
+    if config.get("entrypoint") == "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py":
+        raise ValueError("VNS_BATCH_LABEL_INTERFACE_NOT_ENABLED; protocol and label intake require a separate implementation")
+    if (config.get("name") == "one_shot_1000_predict_gain_v2_20261031"
+            and config.get("entrypoint") ==
+            "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py"):
+        raise ValueError("USE_V2_DEDICATED_BIND_PROTOCOL_CLI_WITH_APPROVED_SPECIFICATION")
+    if (config.get("name") == "one_shot_1000_design_v1_20261030"
+            and config.get("entrypoint") ==
+            "scripts/reproduction/one_shot_1000_design_v1_20261030/entrypoint.py"):
+        if str(PROJECT_ROOT) not in sys.path:
+            sys.path.insert(0, str(PROJECT_ROOT))
+        from scripts.reproduction.one_shot_1000_design_v1_20261030.protocol_binding import bind_protocol
+        return bind_protocol(PROJECT_ROOT, run_dir.name, new_protocol)
     arguments = dict(config.get("arguments", {}) or {})
     old_protocol = arguments.get("protocol-id", "unassigned")
     old_approved = arguments.get("approved-protocols", "")
@@ -494,6 +537,34 @@ def resume_run(run_id: str, ingest: str | None, pin: str | None = None) -> int:
     if not config_path.is_file():
         raise FileNotFoundError(f"{run_dir} has no config.json; cannot resume safely")
     config = json.loads(config_path.read_text(encoding="utf-8"))
+    if config.get("entrypoint") == "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py":
+        if ingest or pin:
+            print(json.dumps({"status": "REJECTED", "error": "VNS_BATCH_LABEL_INTERFACE_NOT_ENABLED"}))
+            return 2
+        parked = run_dir / "checkpoints/PARKED"
+        print(json.dumps({"status": "PARKED" if parked.exists() else "STOPPED_NO_AUTOMATIC_RETRY",
+                          "model_calls_added": 0, "regeneration": False}))
+        return 3 if parked.exists() else 2
+    if (config.get("name") == "one_shot_1000_predict_gain_v2_20261031"
+            and config.get("entrypoint") ==
+            "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py"):
+        if str(PROJECT_ROOT) not in sys.path:
+            sys.path.insert(0, str(PROJECT_ROOT))
+        from scripts.reproduction.one_shot_1000_v2_handoff_20261101.binding import resume_metadata
+        from scripts.reproduction.one_shot_1000_v2_handoff_20261101.records import ReturnError
+        try:
+            return resume_metadata(PROJECT_ROOT, run_id, pin, ingest)
+        except ReturnError as exc:
+            print(json.dumps({"status": "REJECTED", "error_code": exc.code,
+                  "dedicated_cli": "python -m scripts.reproduction.one_shot_1000_v2_handoff_20261101.cli"}))
+            return 2
+    if (config.get("name") == "one_shot_1000_design_v1_20261030"
+            and config.get("entrypoint") ==
+            "scripts/reproduction/one_shot_1000_design_v1_20261030/entrypoint.py"):
+        if str(PROJECT_ROOT) not in sys.path:
+            sys.path.insert(0, str(PROJECT_ROOT))
+        from scripts.reproduction.one_shot_1000_design_v1_20261030.protocol_binding import resume_metadata
+        return resume_metadata(PROJECT_ROOT, run_id, pin, ingest)
     entrypoint = (PROJECT_ROOT / config["entrypoint"]).resolve()
     if not entrypoint.is_file():
         raise FileNotFoundError(f"entrypoint is missing: {entrypoint}")
@@ -501,6 +572,13 @@ def resume_run(run_id: str, ingest: str | None, pin: str | None = None) -> int:
         raise FileNotFoundError(
             f"{run_dir}/checkpoints/state.json is missing; nothing to resume "
             "(expected a checkpointed run)")
+
+    if (PROJECT_ROOT / 'data/active_dataset.json').exists() and not config.get('dataset_id'):
+        raise ValueError('Retired pre-reset run cannot resume against the current dataset')
+    canonical_data, _ = resolve_dataset(config)
+    expected_hash = require_registry_hash(config)
+    if expected_hash and sha256(canonical_data).upper() != expected_hash:
+        raise ValueError('Dataset SHA256 mismatch before resume')
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     if pin:
@@ -533,7 +611,7 @@ def resume_run(run_id: str, ingest: str | None, pin: str | None = None) -> int:
     return_code = run_child(command, run_dir / f"stdout.resume_{stamp}.log")
 
     # Data hash and source hashes are re-checked on every resume.
-    canonical_hash = sha256(CANONICAL_DATA)
+    canonical_hash = sha256(canonical_data)
     expected_hash = require_registry_hash(config)
     if expected_hash and canonical_hash.upper() != expected_hash:
         raise ValueError("canonical data SHA256 no longer matches data/registry.csv")

@@ -1,0 +1,9 @@
+{
+  "name": "surrogate_round6_development_learning",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/surrogate_round6_replay_20261024.py",
+  "supports_log_dir": true,
+  "arguments": {"plan": "configs/experiments/surrogate_round6_20261024/frozen_plan.json", "data": "data/latest_20261021/dataset.csv", "mode": "learning", "seed-start": 71001, "seeds": 30, "workers": 6},
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0, "expected_rows": 750}
+}

@@ -1,0 +1,18 @@
+{
+  "dataset_id": "fad_2904_v2_20261109_prepared",
+  "status": "INACTIVE_AWAITING_EXPERIMENT_APPROVAL",
+  "rows": 2904,
+  "columns": [
+    "candidate_id",
+    "Sequence",
+    "gbsa",
+    "dock",
+    "length"
+  ],
+  "base_dataset": "data/latest_20261021/dataset.csv",
+  "new_nonR": "data/measurement_returns/v2_20261109/nonR/returned_900.csv",
+  "R_excluded": 100,
+  "training_allowed_now": false,
+  "target": "gbsa",
+  "source_receipt": "data/measurement_returns/v2_20261109/manifest.json"
+}

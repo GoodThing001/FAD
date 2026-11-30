@@ -1,0 +1,8 @@
+{
+  "plan": "configs/experiments/feature_round2_20261024/frozen_plan.json",
+  "plan_sha256": "8282CD899D931E4710CAA3CBBABD12A898C0909B4DA2026C8380160B64731560",
+  "status": "frozen_before_training",
+  "development_seeds": "31001-31030",
+  "motif_seeds": "33001-33030",
+  "conditional_confirmation_seeds": "32001-32100"
+}

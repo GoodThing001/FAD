@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="928.8pt" height="396.311875pt" viewBox="0 0 928.8 396.311875" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-28T09:26:02.290342</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 396.311875 
+L 928.8 396.311875 
+L 928.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.488 253.138435 
+L 190.08 253.138435 
+Q 206.5392 253.138435 206.5392 246.559075 
+L 206.5392 162.489475 
+Q 206.5392 155.910115 190.08 155.910115 
+L 25.488 155.910115 
+Q 9.0288 155.910115 9.0288 162.489475 
+L 9.0288 246.559075 
+Q 9.0288 253.138435 25.488 253.138435 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #eaf3f8; stroke: #6c8190; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 263.232 147.137635 
+L 491.832 147.137635 
+Q 508.2912 147.137635 508.2912 140.558275 
+L 508.2912 67.454275 
+Q 508.2912 60.874915 491.832 60.874915 
+L 263.232 60.874915 
+Q 246.7728 60.874915 246.7728 67.454275 
+L 246.7728 140.558275 
+Q 246.7728 147.137635 263.232 147.137635 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #fff0df; stroke: #6c8190; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 263.232 355.484035 
+L 491.832 355.484035 
+Q 508.2912 355.484035 508.2912 348.904675 
+L 508.2912 264.835075 
+Q 508.2912 258.255715 491.832 258.255715 
+L 263.232 258.255715 
+Q 246.7728 258.255715 246.7728 264.835075 
+L 246.7728 348.904675 
+Q 246.7728 355.484035 263.232 355.484035 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #eaf3f8; stroke: #6c8190; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 574.128 154.448035 
+L 885.024 154.448035 
+Q 901.4832 154.448035 901.4832 147.868675 
+L 901.4832 63.799075 
+Q 901.4832 57.219715 885.024 57.219715 
+L 574.128 57.219715 
+Q 557.6688 57.219715 557.6688 63.799075 
+L 557.6688 147.868675 
+Q 557.6688 154.448035 574.128 154.448035 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #fff0df; stroke: #6c8190; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 574.128 359.139235 
+L 885.024 359.139235 
+Q 901.4832 359.139235 901.4832 352.559875 
+L 901.4832 257.524675 
+Q 901.4832 250.945315 885.024 250.945315 
+L 574.128 250.945315 
+Q 557.6688 250.945315 557.6688 257.524675 
+L 557.6688 352.559875 
+Q 557.6688 359.139235 574.128 359.139235 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #eaf3f8; stroke: #6c8190; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 191.394896 186.564736 
+Q 226.656856 146.040091 261.111521 106.443226 
+" clip-path="url(#pc4c9df8882)" style="fill: none; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 256.150145 108.488891 
+L 261.111521 106.443226 
+L 259.771227 111.639726 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #566573; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 191.493123 233.350471 
+Q 226.654324 268.4886 260.945613 302.757389 
+" clip-path="url(#pc4c9df8882)" style="fill: none; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 259.246886 297.666777 
+L 260.945613 302.757389 
+L 255.853888 301.062003 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #566573; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 493.833645 104.006275 
+Q 532.978613 104.006275 570.893744 104.006275 
+" clip-path="url(#pc4c9df8882)" style="fill: none; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 566.093744 101.606275 
+L 570.893744 104.006275 
+L 566.093744 106.406275 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #566573; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 493.833645 305.042275 
+Q 532.978613 305.042275 570.893744 305.042275 
+" clip-path="url(#pc4c9df8882)" style="fill: none; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 566.093744 302.642275 
+L 570.893744 305.042275 
+L 566.093744 307.442275 
+z
+" clip-path="url(#pc4c9df8882)" style="fill: #566573; stroke: #566573; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(72.564469 195.199744)">相同149 nt序列</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(76.919938 207.278181)">12个设计位点</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(62.784 219.356619)">同一外层训练／测试</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(322.532 94.681744)">树模型：当前训练集拟合</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(328.440594 106.760181)">XGB用P12、CAT用PE</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(357.628875 118.838619)">RF用PKE</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(351.896844 297.545344)">固定TabICL</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(337.532 309.623781)">载入同一公开权重</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(332.532 321.702219)">建立训练样本上下文</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(681.803344 102.548563)">XGB / CatBoost / RF</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(671.616625 114.627)">各输出预测 → 等权秩融合</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(681.643969 295.717744)">8个归一化／排列视图</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(666.316625 307.796181)">预测还原至GBSA尺度后平均</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(688.777563 319.874619)">固定T0不更新权重</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(530.128 206.110841)">同一测试行比较：</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(482.252219 219.898309)">Spearman、顶部召回、regret、成本</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="464.4" y="17.591875" transform="rotate(-0 464.4 17.591875)">树模型与固定TabICL：学习机制和输出规则的区别</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc4c9df8882">
+   <rect x="7.2" y="23.591875" width="914.4" height="365.52"/>
+  </clipPath>
+ </defs>
+</svg>

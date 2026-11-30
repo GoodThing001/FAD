@@ -1,0 +1,7 @@
+{
+  "status": "PASS_EARLY_SAVED_RECORD_IDENTITY_AUDIT",
+  "completed_cells_checked": 2,
+  "metric_values_disclosed": false,
+  "CPU_seconds": 0.11675765500000068,
+  "model_calls_added": 0
+}

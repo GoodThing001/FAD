@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/subprocess.py", line 69, in <module>
+    import msvcrt
+ModuleNotFoundError: No module named 'msvcrt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hzeng/project/FAD_ONE_SHOT_1000_PREDICT_GAIN_V2_20261031/scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/supervisor.py", line 8, in <module>
+    import subprocess
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/subprocess.py", line 76, in <module>
+    import selectors
+  File "/home/hzeng/project/FAD_ONE_SHOT_1000_PREDICT_GAIN_V2_20261031/scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/selectors.py", line 5, in <module>
+    from sklearn.model_selection import KFold
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/__init__.py", line 73, in <module>
+    from .base import clone  # noqa: E402
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/base.py", line 19, in <module>
+    from .utils._metadata_requests import _MetadataRequester, _routing_enabled
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/utils/__init__.py", line 9, in <module>
+    from ._chunking import gen_batches, gen_even_slices
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/utils/_chunking.py", line 11, in <module>
+    from ._param_validation import Interval, validate_params
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 17, in <module>
+    from .validation import _is_arraylike_not_scalar
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/sklearn/utils/validation.py", line 15, in <module>
+    import joblib
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/joblib/__init__.py", line 114, in <module>
+    from ._cloudpickle_wrapper import wrap_non_picklable_objects
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/joblib/_cloudpickle_wrapper.py", line 14, in <module>
+    from .externals.loky import wrap_non_picklable_objects
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/joblib/externals/loky/__init__.py", line 19, in <module>
+    from .backend.context import cpu_count
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/site-packages/joblib/externals/loky/backend/__init__.py", line 2, in <module>
+    from multiprocessing import synchronize
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/multiprocessing/synchronize.py", line 22, in <module>
+    from . import util
+  File "/home/hzeng/envs/FAD_env/lib/python3.10/multiprocessing/util.py", line 17, in <module>
+    from subprocess import _args_from_interpreter_flags
+ImportError: cannot import name '_args_from_interpreter_flags' from partially initialized module 'subprocess' (most likely due to a circular import) (/home/hzeng/envs/FAD_env/lib/python3.10/subprocess.py)

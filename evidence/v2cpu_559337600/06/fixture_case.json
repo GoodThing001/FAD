@@ -1,0 +1,4 @@
+{
+  "test": "test_extra_truth_columns_wrong_sequences_and_order_block_freeze",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

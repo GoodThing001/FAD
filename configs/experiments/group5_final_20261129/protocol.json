@@ -1,0 +1,88 @@
+{
+  "tag": "group5_final_20261129",
+  "date": "2026-11-29",
+  "dataset_id": "fad_5744_group5_20261129",
+  "data": "data/prepared/fad_5744_group5_20261129/dataset.csv",
+  "model_recipe": "reports/group5_release_20261124/recipe.json",
+  "model": "frozen TabPFN3.5 C12+NUPACK M/J, FP32, 8 views, model seed 20261030",
+  "optimisation": false,
+  "worker_count": 1,
+  "blas_threads": 1,
+  "tasks": {
+    "pooled_bridge": {
+      "seeds": [
+        112900001,
+        112900100
+      ],
+      "n_splits": 100,
+      "test": "same source-stratified old3383 70/15/15 test508; train+valid sorted2875",
+      "arms": [
+        "base_3383",
+        "plus_G5"
+      ],
+      "G5": "all2361 training-only"
+    },
+    "all_sources": {
+      "seeds": [
+        112901001,
+        112901100
+      ],
+      "n_splits": 100,
+      "test": "15 percent source-stratified holdout from5744, includingG5",
+      "arms": [
+        "full_train"
+      ],
+      "tuning": "none"
+    },
+    "old_same_budget": {
+      "seeds": [
+        171001,
+        171030
+      ],
+      "n_splits": 30,
+      "test": "exact D0 original split401, same order",
+      "base_train": 1603,
+      "donor_pool": "N900+S379+R100+G52361; 3740 disjoint sequences",
+      "budget": 900,
+      "arms": [
+        "D0_only",
+        "uniform_900",
+        "matched_900",
+        "all_extra"
+      ],
+      "match_rule": "A seen in D0_train first, then minimum site-Hamming to D0_train, RNG tie-break; never use query or donor labels"
+    }
+  },
+  "metrics": [
+    "spearman",
+    "pearson",
+    "kendall_tau",
+    "MAE",
+    "RMSE",
+    "R2",
+    "top10_recall",
+    "hits20",
+    "precision20",
+    "enrichment20",
+    "best10_regret",
+    "top20_true_gbsa_mean"
+  ],
+  "decision_rules": {
+    "ranking": "native mean",
+    "shortlist": "native median; also report mean shortlist"
+  },
+  "inference": "query whole task batch; no test labels passed to model or selection",
+  "statistics": {
+    "bootstrap_draws": 20000,
+    "intervals": "paired split bootstrap95%; fixed-table split variation",
+    "old_comparisons": "matched-uniform is the preregistered primary contrast; other comparisons descriptive"
+  },
+  "outputs": "all cell predictions and actual splits, per-source metrics, summary, reusable full5744 context and fitted model",
+  "fit_budget": 421,
+  "predict_budget": 420,
+  "limitations": [
+    "historical finite-pool replay; no blind external test",
+    "new seeds do not create new independent datasets",
+    "matched selection changes A composition and neighbourhood jointly; no causal attribution to a single factor"
+  ]
+}

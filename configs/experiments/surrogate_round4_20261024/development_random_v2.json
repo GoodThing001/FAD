@@ -1,0 +1,10 @@
+{
+  "name": "surrogate_round4_development_random",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/surrogate_round4_benchmark_20261024_v2.py",
+  "supports_log_dir": true,
+  "arguments": {"plan": "configs/experiments/surrogate_round4_20261024/frozen_plan.json", "data": "data/latest_20261021/dataset.csv", "phase": "random", "seed-start": 51001, "seeds": 30, "workers": 6},
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0, "expected_rows": 210}
+}
+

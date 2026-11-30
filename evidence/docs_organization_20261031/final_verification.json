@@ -1,0 +1,39 @@
+{
+  "candidate_csv_rows": 1000,
+  "unchanged_source_columns": true,
+  "dataset_style_prefix": [
+    "candidate_id",
+    "Sequence",
+    "gbsa",
+    "dock",
+    "length"
+  ],
+  "exclusive_layers": {
+    "R": 100,
+    "G": 400,
+    "M": 167,
+    "C": 333
+  },
+  "R_external_holdout_count": 100,
+  "gbsa_and_dock_empty": true,
+  "frozen_scientific_files_unchanged": 9,
+  "documents_moved": 116,
+  "retained_local_targets": 1650,
+  "new_broken_local_targets": 0,
+  "historical_missing_local_target_count": 13,
+  "protocol_id": "PENDING_PROTOCOL",
+  "marker": "PARKED",
+  "received_real_labels": 0,
+  "new_model_calls": 0,
+  "ledger": {
+    "model_loads_attempted": 1,
+    "model_loads_completed": 1,
+    "contexts_attempted": 1,
+    "contexts_completed": 1,
+    "predicts_attempted": 417,
+    "predicts_returned": 417,
+    "predicts_completed": 417,
+    "views_charged": 3336,
+    "views_completed": 3336
+  }
+}

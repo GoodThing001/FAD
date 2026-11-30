@@ -1,0 +1,57 @@
+{
+  "observed_unix": 1793460146.1220958,
+  "excluded_codes": [],
+  "ledger_inventory": [
+    {
+      "path": "runs\\local_prospective_park\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\local_smoke_loop\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\loop_search_group_handoff_20261005\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\loop_search_group_handoff_final_20261005\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\loop_search_park_review\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\one_shot_1000_design_v1_20261030\\checkpoints\\ledger.csv",
+      "current_domain_rows": 1000,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\verify_park_20260930\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\verify_park_v2_20260930\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\verify_smoke_20260930\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    },
+    {
+      "path": "runs\\verify_smoke_v2_20260930\\checkpoints\\ledger.csv",
+      "current_domain_rows": 0,
+      "actual_submitted_rows": 0
+    }
+  ],
+  "pending_v1_is_not_an_actual_submission": true
+}

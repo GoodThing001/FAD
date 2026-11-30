@@ -1,0 +1,23 @@
+{
+  "status": "ASSETS_AVAILABLE_IMPORT_VERIFIED",
+  "checked_at_utc": "2026-10-26T03:03:03Z",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "executable": "/home/hzeng/envs/ernie_round13_feasibility_20261026/bin/python",
+  "source_commit": "43bc06de1088ed03ffd7de918ad4b2c2a3346a43",
+  "weight_path": "external/ernie_round13_feasibility_20261026/ERNIE-RNA_pretrain.pt",
+  "weight_bytes": 1035221383,
+  "official_weight_id": "1CmNxJxgjDhRoBdlDODFFjDNNzJMHVzmO",
+  "weight_transfer": "official URL downloaded on workstation; SFTP to isolated server path",
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "1.26.4",
+    "fairseq": "0.12.2",
+    "hydra-core": "1.0.7",
+    "omegaconf": "2.0.6",
+    "torchaudio": "2.11.0",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3"
+  },
+  "independent_environment": "venv with read-only system site packages from FAD_env; local dependency overrides only",
+  "model_calls_in_inventory": 0
+}

@@ -1,0 +1,97 @@
+{
+  "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "package_version": "2.2.0",
+  "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+  "native_kwargs": {
+    "epochs": 3,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "amp": false,
+    "use_lr_scheduler": true,
+    "warmup_proportion": 0.1,
+    "n_estimators_finetune": 2,
+    "n_estimators_validation": 2,
+    "n_estimators_inference": 8,
+    "max_data_size": 10000,
+    "finetune_ctx_query_ratio": 0.2,
+    "validation_split_ratio": 0.1,
+    "early_stopping": true,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "save_interval": 1,
+    "norm_methods": [
+      "none",
+      "power"
+    ],
+    "feat_shuffle_method": "latin",
+    "outlier_threshold": 4.0,
+    "freeze_col": false,
+    "freeze_row": false,
+    "freeze_icl": false,
+    "wandb_kwargs": null,
+    "eval_metric": "mse",
+    "allow_auto_download": false,
+    "device": "cuda:0",
+    "random_state": 3607579034,
+    "verbose": false
+  },
+  "inference_kwargs": {
+    "use_amp": false,
+    "use_fa3": false,
+    "kv_cache": false,
+    "batch_size": 1,
+    "offload_mode": false,
+    "n_jobs": 1
+  },
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "physical_GPU_index": 1,
+  "tag": "rna_feature_adaptation_round16_20261027",
+  "status": "FROZEN_BOUNDED_TECHNICAL_NO_REAL_LABELS",
+  "GPU_stage_wall_seconds": 3600,
+  "whole_wall_seconds": 7200,
+  "gpu_memory_GiB": 28,
+  "host_memory_GiB": 48,
+  "CPU_auxiliary_workers": 2,
+  "GPU_processes": 2,
+  "synthetic": {
+    "sequence_seed": 202610271601,
+    "target_seed": 202610271602,
+    "split_seed": 202610271603,
+    "training_seed": 202610271604,
+    "rows": 2004,
+    "D": 1603,
+    "Q": 401,
+    "inner_validation_fraction": 0.1,
+    "changed_query_rule": "cyclic site0 one-hot"
+  },
+  "seed_mapping": {
+    "group_check": {
+      "logical_seed": 202610271603,
+      "derived_uint32": 2971933575,
+      "algorithm": "SeedSequence(logical).generate_state(1,uint32)[0]"
+    },
+    "training_deployment": {
+      "logical_seed": 202610271604,
+      "derived_uint32": 3607579034,
+      "algorithm": "SeedSequence(logical).generate_state(1,uint32)[0]"
+    }
+  },
+  "caps": {
+    "native_finetunes": 4,
+    "optimizer_updates": 12,
+    "internal_contexts": 16,
+    "internal_predicts": 16,
+    "wrapper_F_contexts": 4,
+    "D_contexts": 8,
+    "external_predicts": 16,
+    "width_contexts": 4,
+    "width_predicts": 4,
+    "logical_prediction_views": 192
+  },
+  "task_start_unix": 1793066677.551649,
+  "task_deadline_unix": 1793073877.5516493,
+  "resource_revision": "user authorized dual GPU 28GiB per process, 48GiB combined RSS; cumulative budgets unchanged"
+}

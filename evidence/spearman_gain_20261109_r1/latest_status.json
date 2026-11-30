@@ -1,0 +1,655 @@
+{
+  "sample_unix": 1794202623.056573,
+  "progress": {
+    "status": "PASS_INTERNAL_GAIN_CONFIRMATION",
+    "time_unix": 1794202563.1055012
+  },
+  "call_ledger": {
+    "total": {
+      "contexts_attempted": 2120,
+      "contexts_completed": 2120,
+      "predicts_attempted": 2119,
+      "views_charged": 16952,
+      "predicts_completed": 2119,
+      "views_completed": 16952
+    },
+    "by_phase": {
+      "preflight": {
+        "contexts_attempted": 9,
+        "contexts_completed": 9,
+        "predicts_attempted": 9,
+        "views_charged": 72,
+        "predicts_completed": 9,
+        "views_completed": 72
+      },
+      "bridge": {
+        "contexts_attempted": 120,
+        "contexts_completed": 120,
+        "predicts_attempted": 120,
+        "views_charged": 960,
+        "predicts_completed": 120,
+        "views_completed": 960
+      },
+      "development": {
+        "contexts_attempted": 1290,
+        "contexts_completed": 1290,
+        "predicts_attempted": 1290,
+        "views_charged": 10320,
+        "predicts_completed": 1290,
+        "views_completed": 10320
+      },
+      "confirmation": {
+        "contexts_attempted": 700,
+        "contexts_completed": 700,
+        "predicts_attempted": 700,
+        "views_charged": 5600,
+        "predicts_completed": 700,
+        "views_completed": 5600
+      },
+      "final": {
+        "contexts_attempted": 1,
+        "contexts_completed": 1
+      }
+    }
+  },
+  "feature_generation": {
+    "status": "COMPLETE",
+    "features": [
+      "pair118_135_GG",
+      "ref_target_probability",
+      "nupack_unpaired_68",
+      "nupack_pair_distance_94",
+      "TRI_118_136_138"
+    ],
+    "rows": 3283,
+    "D0_reused_rows": 2004,
+    "new_rows": 1279,
+    "wall_seconds": 25.80872204899788,
+    "CPU_seconds": 101.632117123,
+    "pairs": 1279,
+    "probability": 40,
+    "workers": 4,
+    "nupack_version": "4.0.0.27",
+    "material": "rna",
+    "celsius": 30,
+    "temperature_status": "provisional",
+    "reference_sequence": "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+    "reference_structure": "............((.((((.......)))).)).((((....(((((...)))))....))))..(..((((((((....))))))))..).....((((((.......(((.......))).......))))))..............",
+    "definitions": {
+      "pair118_135_GG": "118 and 135 both G",
+      "ref_target_probability": "probability of the fixed reference MFE structure; incompatible pairs give exact zero",
+      "nupack_unpaired_68": "NUPACK p_ii at position 68",
+      "nupack_pair_distance_94": "sum of p_94,j times |94-j| divided by max(1-p_94,94,1e-10)",
+      "TRI_118_136_138": "all 118,136,138 differ from the current reference"
+    },
+    "frozen_D0_cache": "/home/hzeng/project/FAD_REFRESH_20261021/reports/rna_feature_adaptation_round16_20261027/features_canonical.npz",
+    "reference_source": "/home/hzeng/project/FAD_REFRESH_20261021/evidence/refresh_20261021/runs/refresh20261021_reference_features/reference_validation.json"
+  },
+  "process_costs": [
+    {
+      "name": "CPU_rules",
+      "GPU_model_worker": false,
+      "start_unix": 1794197509.5175128,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.cpu_tests"
+      ],
+      "return_code": 0,
+      "wall_seconds": 2.0708250859752297,
+      "finish_unix": 1794197511.5888867
+    },
+    {
+      "name": "features",
+      "GPU_model_worker": false,
+      "start_unix": 1794197511.5896456,
+      "arguments": [
+        "/home/hzeng/envs/nupack_env_py39/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.feature_data"
+      ],
+      "return_code": 1,
+      "wall_seconds": 1.4187752017751336,
+      "finish_unix": 1794197513.0087333
+    },
+    {
+      "name": "preflight_ICL",
+      "GPU_model_worker": true,
+      "start_unix": 1794197513.058386,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "preflight",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/preflight_ICL.json"
+      ],
+      "return_code": 1,
+      "wall_seconds": 13.503711422905326,
+      "finish_unix": 1794197526.5624824
+    },
+    {
+      "name": "features",
+      "GPU_model_worker": false,
+      "start_unix": 1794197592.1030793,
+      "arguments": [
+        "/home/hzeng/envs/nupack_env_py39/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.feature_data"
+      ],
+      "return_code": 0,
+      "wall_seconds": 26.338425621856004,
+      "finish_unix": 1794197618.4416711
+    },
+    {
+      "name": "preflight_ICL",
+      "GPU_model_worker": true,
+      "start_unix": 1794197618.4681418,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "preflight",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/preflight_ICL.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 8.187880446203053,
+      "finish_unix": 1794197626.6563697
+    },
+    {
+      "name": "preflight_PFN",
+      "GPU_model_worker": true,
+      "start_unix": 1794197626.6770577,
+      "arguments": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "preflight",
+        "--family",
+        "PFN",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/preflight_PFN.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 26.039123183116317,
+      "finish_unix": 1794197652.716724
+    },
+    {
+      "name": "bridge_ICL",
+      "GPU_model_worker": true,
+      "start_unix": 1794197653.285022,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "bridge",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/bridge_ICL.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 109.78198577929288,
+      "finish_unix": 1794197763.0674052
+    },
+    {
+      "name": "development_controls",
+      "GPU_model_worker": true,
+      "start_unix": 1794197763.5485165,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "development",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/development_controls.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 142.76690684212372,
+      "finish_unix": 1794197906.3164482
+    },
+    {
+      "name": "development_PFN",
+      "GPU_model_worker": true,
+      "start_unix": 1794197906.5678573,
+      "arguments": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "development",
+        "--family",
+        "PFN",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/development_PFN.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 633.2728966758586,
+      "finish_unix": 1794198539.8412426
+    },
+    {
+      "name": "development_supplement",
+      "GPU_model_worker": true,
+      "start_unix": 1794198544.677956,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "development",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/development_supplement.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 675.3093692478724,
+      "finish_unix": 1794199219.9876652
+    },
+    {
+      "name": "development_features",
+      "GPU_model_worker": true,
+      "start_unix": 1794199227.7458103,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "development",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/development_features.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 567.0569271398708,
+      "finish_unix": 1794199794.8033226
+    },
+    {
+      "name": "confirmation_ICL",
+      "GPU_model_worker": true,
+      "start_unix": 1794199809.9757798,
+      "arguments": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "confirmation",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/confirmation_ICL.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 452.2089564409107,
+      "finish_unix": 1794200262.1851056
+    },
+    {
+      "name": "confirmation_PFN",
+      "GPU_model_worker": true,
+      "start_unix": 1794200263.1351411,
+      "arguments": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "confirmation",
+        "--family",
+        "PFN",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/confirmation_PFN.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 2242.841190500185,
+      "finish_unix": 1794202505.9767106
+    },
+    {
+      "name": "final_PFN",
+      "GPU_model_worker": true,
+      "start_unix": 1794202510.9972775,
+      "arguments": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-B",
+        "-m",
+        "scripts.reproduction.spearman_gain_20261109_r1.worker",
+        "--phase",
+        "final",
+        "--family",
+        "PFN",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/reports/spearman_gain_20261109_r1/schedules/final_PFN.json"
+      ],
+      "return_code": 0,
+      "wall_seconds": 16.75877758488059,
+      "finish_unix": 1794202527.756312
+    }
+  ],
+  "execution_complete": {
+    "status": "PASS_INTERNAL_GAIN_CONFIRMATION",
+    "failures": [],
+    "finished_unix": 1794202563.1053357,
+    "controller_wall_seconds": 4971.002787167672
+  },
+  "bridge_decision": {
+    "historical_baseline_check": {
+      "old_mean": 0.5150811466358979,
+      "actual_mean": 0.5150811040415905,
+      "mean_difference": -4.2594307373781484e-08,
+      "maximum_seed_difference": 1.2778292212134446e-06,
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.2778292212134446e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "historical_source": "/home/hzeng/project/FAD_LOCAL_ARCHIVE_20261103/batch_108.tar.gz#reports/rna_round16_columns_3080_recovery1_20261028/all_columns_per_seed.csv",
+      "mean_absolute_tolerance": 1e-06,
+      "within_mean_tolerance": true,
+      "same_index_order": true
+    },
+    "arm_mean": {
+      "H0": 0.5150811040415905,
+      "HN": 0.5162724850102012,
+      "HS": 0.5156409388343068,
+      "HNS": 0.5160982021935147
+    },
+    "comparisons": [
+      {
+        "task": "bridge",
+        "candidate": "HN",
+        "baseline": "H0",
+        "n": 30,
+        "mean": 0.0011913809686106374,
+        "median": 0.002632423476237933,
+        "wins": 21,
+        "ties": 0,
+        "losses": 9,
+        "low": -0.0018259112565946086,
+        "high": 0.003934231101700111,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "bridge",
+        "candidate": "HS",
+        "baseline": "H0",
+        "n": 30,
+        "mean": 0.0005598347927163332,
+        "median": 0.0023718688353742134,
+        "wins": 18,
+        "ties": 0,
+        "losses": 12,
+        "low": -0.0019938153401136776,
+        "high": 0.002862640002140846,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "bridge",
+        "candidate": "HNS",
+        "baseline": "HN",
+        "n": 30,
+        "mean": -0.00017428281668637377,
+        "median": -0.00022453195369784296,
+        "wins": 14,
+        "ties": 0,
+        "losses": 16,
+        "low": -0.0014121127007938545,
+        "high": 0.0010876381697675326,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "bridge",
+        "candidate": "HNS",
+        "baseline": "H0",
+        "n": 30,
+        "mean": 0.0010170981519242635,
+        "median": 0.002302918077939531,
+        "wins": 21,
+        "ties": 0,
+        "losses": 9,
+        "low": -0.0024803326481089133,
+        "high": 0.004222147273355206,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      }
+    ],
+    "interaction_mean": -0.0007341176094027087
+  },
+  "development_decision": {
+    "status": "SELECTED",
+    "winner": "P_B",
+    "candidates": {
+      "P_B": {
+        "OLD_mean": 0.011556180228845888,
+        "OLD_low": 0.006979325577019304,
+        "NEW_mean": 0.010909595975184407,
+        "A_GROUP_mean": 0.007439272036791789,
+        "eligible": true
+      },
+      "F_B": {
+        "OLD_mean": 0.007717387906169987,
+        "OLD_low": 0.005292131292314908,
+        "NEW_mean": 0.008556231159397912,
+        "A_GROUP_mean": 0.006956289430911773,
+        "eligible": true
+      },
+      "T_C": {
+        "OLD_mean": -0.0003953526305479146,
+        "OLD_low": -0.0026746309705005123,
+        "NEW_mean": 0.004144229417231654,
+        "A_GROUP_mean": 0.00099210856332926,
+        "eligible": false
+      },
+      "SUP": {
+        "OLD_mean": -0.00043533972748219425,
+        "OLD_low": -0.0012365895261196587,
+        "NEW_mean": 0.0030063342147048163,
+        "A_GROUP_mean": -0.0013647407762303646,
+        "eligible": false
+      },
+      "FEAT_GG": {
+        "OLD_mean": 0.002169212325221855,
+        "OLD_low": -6.537900438500755e-05,
+        "NEW_mean": -0.0007068119386400876,
+        "A_GROUP_mean": -0.0007368628796895797,
+        "eligible": false
+      },
+      "FEAT_REF": {
+        "OLD_mean": 0.0026751799931168125,
+        "OLD_low": 0.00024380618891319523,
+        "NEW_mean": 0.0007329444324413181,
+        "A_GROUP_mean": -0.00010367327151731831,
+        "eligible": false
+      },
+      "FEAT_U68": {
+        "OLD_mean": 0.002566707393521254,
+        "OLD_low": -0.0021298708698303218,
+        "NEW_mean": -0.0031047597491006404,
+        "A_GROUP_mean": -0.00445363548356074,
+        "eligible": false
+      },
+      "FEAT_D94": {
+        "OLD_mean": 0.0003787142907856885,
+        "OLD_low": -0.0034602045850171967,
+        "NEW_mean": -0.005132257168431141,
+        "A_GROUP_mean": -0.0017121960348525885,
+        "eligible": false
+      },
+      "FEAT_TRI": {
+        "OLD_mean": -0.00020396766862410172,
+        "OLD_low": -0.003954257042967422,
+        "NEW_mean": 3.1208096271817534e-05,
+        "A_GROUP_mean": -0.0015154207065350978,
+        "eligible": false
+      }
+    },
+    "completed": 930,
+    "expected": 930,
+    "family": [
+      "P_B",
+      "F_B",
+      "T_C",
+      "SUP",
+      "FEAT_GG",
+      "FEAT_REF",
+      "FEAT_U68",
+      "FEAT_D94",
+      "FEAT_TRI"
+    ],
+    "bonferroni_tail": 0.002777777777777778
+  },
+  "confirmation_decision": {
+    "status": "PASS_INTERNAL_GAIN_CONFIRMATION",
+    "winner": "P_B",
+    "passes": {
+      "OLD_incremental": true,
+      "OLD_total": true,
+      "NEW_protection": true,
+      "A_GROUP_protection": true
+    },
+    "comparisons": [
+      {
+        "task": "OLD",
+        "candidate": "P_B",
+        "baseline": "T_B",
+        "n": 100,
+        "mean": 0.008364917316228347,
+        "median": 0.008797967767149306,
+        "wins": 87,
+        "ties": 0,
+        "losses": 13,
+        "low": 0.006805445015273453,
+        "high": 0.009926583594152914,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "NEW",
+        "candidate": "P_B",
+        "baseline": "T_B",
+        "n": 100,
+        "mean": 0.007171623922224722,
+        "median": 0.009865674620727738,
+        "wins": 65,
+        "ties": 0,
+        "losses": 35,
+        "low": 0.003871367954563428,
+        "high": 0.010482875304192292,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "A_GROUP",
+        "candidate": "P_B",
+        "baseline": "T_B",
+        "n": 100,
+        "mean": 0.004287946431849166,
+        "median": 0.006617030174308147,
+        "wins": 65,
+        "ties": 0,
+        "losses": 35,
+        "low": 0.0008881308219188422,
+        "high": 0.007564516747811303,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "OLD",
+        "candidate": "P_B",
+        "baseline": "T_OLD",
+        "n": 100,
+        "mean": 0.01354232569922589,
+        "median": 0.01400454088658945,
+        "wins": 96,
+        "ties": 0,
+        "losses": 4,
+        "low": 0.011692978644361973,
+        "high": 0.015364062385513206,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      },
+      {
+        "task": "OLD",
+        "candidate": "T_B",
+        "baseline": "T_OLD",
+        "n": 100,
+        "mean": 0.005177408382997544,
+        "median": 0.004458443443629723,
+        "wins": 74,
+        "ties": 0,
+        "losses": 26,
+        "low": 0.0036795448697882704,
+        "high": 0.006658056063112505,
+        "interval": "split_randomness_CI",
+        "tail": 0.025,
+        "reason": null
+      }
+    ],
+    "completed": 700,
+    "expected": 700
+  },
+  "markers": [
+    "FAILED"
+  ]
+}

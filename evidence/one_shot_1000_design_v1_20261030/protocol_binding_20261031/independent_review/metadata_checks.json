@@ -1,0 +1,162 @@
+[
+  {
+    "check": "frozen_design_and_saved_prediction_recomputation",
+    "pass": true
+  },
+  {
+    "check": "unknown_protocol_remains_pending",
+    "pass": true
+  },
+  {
+    "check": "both_manifests_and_fingerprints_agree",
+    "pass": true
+  },
+  {
+    "check": "protected_artifact_list_complete",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/candidates_1000.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/candidates_1000.fasta",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/measurement_order.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/labels_return_template.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/anchors.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/mechanism_neighborhoods.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/coverage_families.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/R100_frozen.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/selection.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/coverage_selection_trace.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/selection_order.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/call_ledger.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/候选1000条_审阅交付包.zip",
+    "pass": true
+  },
+  {
+    "check": "unchanged_reports/one_shot_1000_design_v1_20261030/evaluation_protocol.md",
+    "pass": true
+  },
+  {
+    "check": "unchanged_runs/one_shot_1000_design_v1_20261030/config.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_runs/one_shot_1000_design_v1_20261030/run_manifest.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_runs/one_shot_1000_design_v1_20261030/metrics.csv",
+    "pass": true
+  },
+  {
+    "check": "unchanged_configs/experiments/one_shot_1000_design_v1_20261030/execution.json",
+    "pass": true
+  },
+  {
+    "check": "unchanged_configs/experiments/one_shot_1000_design_v1_20261030/scorer.json",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_cells_candidates_1000.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_bytes_candidates_1000.fasta",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_cells_measurement_order.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_cells_labels_return_template.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_bytes_anchors.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_bytes_mechanism_neighborhoods.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_cells_coverage_families.csv",
+    "pass": true
+  },
+  {
+    "check": "packet_exact_bytes_R100_frozen.json",
+    "pass": true
+  },
+  {
+    "check": "fingerprint_exact_candidate_and_R_identity",
+    "pass": true
+  },
+  {
+    "check": "live_ledger_matches_active_revision",
+    "pass": true
+  },
+  {
+    "check": "one_prepare_event_and_idempotent_repeat",
+    "pass": true
+  },
+  {
+    "check": "initial_state_preserved_run_PARKED",
+    "pass": true
+  },
+  {
+    "check": "initial_state_preserved_checkpoint_PARKED",
+    "pass": true
+  },
+  {
+    "check": "initial_state_preserved_state.json",
+    "pass": true
+  },
+  {
+    "check": "run_remains_PARKED_and_no_measurements",
+    "pass": true
+  },
+  {
+    "check": "binding_module_has_no_model_runtime_import",
+    "pass": true
+  },
+  {
+    "check": "CPU_contract_tests_pass_without_model_modules",
+    "pass": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "batch_id": "one_shot_1000_design_v1_20261030",
+  "freeze_reason": "CPU fixture only; no model execution",
+  "nonR_export": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700\\14\\nonR_export_1.csv",
+  "old_model": {
+    "model_record": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700\\14\\model_records_1\\old_model.json",
+    "R_predictions": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700\\14\\model_records_1\\old_R.csv"
+  },
+  "new_model": {
+    "model_record": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700\\14\\model_records_1\\new_model.json",
+    "R_predictions": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700\\14\\model_records_1\\new_R.csv"
+  }
+}

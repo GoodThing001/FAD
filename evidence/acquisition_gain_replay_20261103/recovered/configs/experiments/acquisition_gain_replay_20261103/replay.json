@@ -1,0 +1,13 @@
+{
+  "name": "acquisition_gain_replay_20261103_replay",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/acquisition_gain_replay_20261103/entrypoint.py",
+  "arguments": {
+    "stage": "replay"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 1
+  }
+}

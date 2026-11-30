@@ -1,0 +1,21 @@
+{
+  "science_change": "KB temporary fixed epochs inherited from real-only validation; no temporary validation",
+  "unchanged": [
+    "features",
+    "MLP capacity and parameters",
+    "real-only selection and refit",
+    "seeds and split streams",
+    "quantile and placeholder mean",
+    "five arms and query budget",
+    "TabICL evaluation recipe",
+    "scientific gates"
+  ],
+  "record_changes": [
+    "training schedules",
+    "actual stage counts and exposures",
+    "CUDA events for new actions",
+    "disjoint inherited/replacement and standalone cost tables"
+  ],
+  "old_K_not_reused": true,
+  "historical_source_unchanged": true
+}

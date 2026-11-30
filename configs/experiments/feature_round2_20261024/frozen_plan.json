@@ -1,0 +1,94 @@
+{
+  "plan_id": "feature_round2_20261024",
+  "dataset_id": "fad_latest_20261021",
+  "target": "gbsa",
+  "objective": "minimize",
+  "data": "data/latest_20261021/dataset.csv",
+  "reference": "data/latest_20261021/reference.json",
+  "nupack": "data/features/refresh_20261021/nupack.csv",
+  "reference_features": "runs/refresh20261021_reference_features/metrics.csv",
+  "reference_validation": "runs/refresh20261021_reference_features/reference_validation.json",
+  "frozen_round1_recipes": "evidence/refresh_20261021/reports/frozen_recipes.json",
+  "temperature_celsius": 30,
+  "seed_budgets": {
+    "development_random": {"start": 31001, "count": 30},
+    "development_motif115_119": {"start": 33001, "count": 30},
+    "conditional_confirmation_random": {"start": 32001, "count": 100}
+  },
+  "test_fraction": 0.2,
+  "max_training_workers": 7,
+  "models": {
+    "RF": "round-one 300-tree RF with unchanged parameters",
+    "XGB": "round-one 500-tree CPU XGB with unchanged parameters",
+    "CatBoost": "round-one 500-iteration CPU CatBoost with unchanged parameters"
+  },
+  "feature_blocks": {
+    "P": "149-position A/C/G/U one-hot (596 raw columns)",
+    "P12": "12 design-position A/C/G/U one-hot (48 raw columns)",
+    "C12": "12 design-position native nucleotide categories",
+    "K": "round-one 1-3mer frequencies",
+    "E": "all 66 design-position pair one-hot blocks",
+    "E1": "10 within-115-119 pair one-hot blocks",
+    "E2": "21 within-133-139 pair one-hot blocks",
+    "Ec": "35 cross-fragment pair one-hot blocks",
+    "N": "all 521 new-sequence NUPACK columns",
+    "Nc": {
+      "global": ["nupack_full_mfe", "nupack_mean_paired", "nupack_entropy_mean", "nupack_long_range_mass", "nupack_cross_design_block_mass"],
+      "design_position_fields": ["nupack_unpaired", "nupack_entropy", "nupack_pair_distance"],
+      "design_positions": [115, 116, 117, 118, 119, 133, 134, 135, 136, 137, 138, 139],
+      "neighbor_position_fields": ["nupack_unpaired", "nupack_entropy"],
+      "neighbor_positions": [114, 120, 132, 140],
+      "local_mfe": ["nupack_local_mfe_106_125", "nupack_local_mfe_124_149"],
+      "expected_columns": 51
+    },
+    "H": "round-one new-reference mutation descriptors",
+    "D": "17 precomputed new-reference NUPACK defect/probability columns"
+  },
+  "recipes": [
+    {"id": "B01", "model": "RF", "blocks": ["P"], "baseline": "B01", "question": "fixed RF full-position baseline", "feature_cost_tier": "sequence"},
+    {"id": "B02", "model": "XGB", "blocks": ["P"], "baseline": "B02", "question": "fixed XGB full-position baseline", "feature_cost_tier": "sequence"},
+    {"id": "B03", "model": "CatBoost", "blocks": ["P", "E"], "baseline": "B03", "question": "fixed CatBoost PE baseline and fusion member", "feature_cost_tier": "sequence_interactions"},
+    {"id": "B04", "model": "RF", "blocks": ["P", "K", "E"], "baseline": "B04", "question": "fixed RF PKE baseline and fusion member", "feature_cost_tier": "sequence_interactions"},
+    {"id": "F01", "model": "XGB", "blocks": ["P12"], "baseline": "B02", "question": "full P versus 12-site compact encoding under XGB", "feature_cost_tier": "sequence_compact"},
+    {"id": "F02", "model": "RF", "blocks": ["P12"], "baseline": "B01", "question": "full P versus 12-site compact encoding under RF", "feature_cost_tier": "sequence_compact"},
+    {"id": "F03", "model": "CatBoost", "blocks": ["P12"], "baseline": "B03", "question": "12-site one-hot comparator for native categories", "feature_cost_tier": "sequence_compact"},
+    {"id": "F04", "model": "CatBoost", "blocks": ["C12"], "baseline": "F03", "question": "native categories versus matched 12-site one-hot", "feature_cost_tier": "sequence_compact"},
+    {"id": "F05", "model": "XGB", "blocks": ["P12", "E1"], "baseline": "F01", "question": "first-fragment within-pair conditional value", "feature_cost_tier": "sequence_interactions"},
+    {"id": "F06", "model": "XGB", "blocks": ["P12", "E2"], "baseline": "F01", "question": "second-fragment within-pair conditional value", "feature_cost_tier": "sequence_interactions"},
+    {"id": "F07", "model": "XGB", "blocks": ["P12", "Ec"], "baseline": "F01", "question": "cross-fragment interaction conditional value", "feature_cost_tier": "sequence_interactions"},
+    {"id": "F08", "model": "XGB", "blocks": ["P12", "Nc"], "baseline": "F01", "question": "compact local NUPACK summary added to 12-site sequence", "feature_cost_tier": "nupack_existing"},
+    {"id": "F09", "model": "XGB", "blocks": ["P12", "N"], "baseline": "F01", "question": "full NUPACK versus compact N at the same sequence base", "feature_cost_tier": "nupack_existing"},
+    {"id": "F10", "model": "XGB", "blocks": ["P", "H"], "baseline": "B02", "question": "new-reference mutation descriptor conditional value", "feature_cost_tier": "sequence_reference"},
+    {"id": "F11", "model": "XGB", "blocks": ["P", "D"], "baseline": "B02", "question": "new-reference defect/probability conditional value", "feature_cost_tier": "reference_nupack_existing"},
+    {"id": "F12", "model": "XGB", "blocks": ["P", "H", "D"], "baseline": "B02", "question": "combined H and D conditional value", "feature_cost_tier": "reference_nupack_existing"}
+  ],
+  "primary_ranking_contrasts": ["F07:F01", "F08:F01", "F12:B02"],
+  "cost_route_contrasts": ["F01:B02", "F02:B01", "F04:F03", "F08:F09"],
+  "ranking_gate": {
+    "mean_paired_spearman_at_least": 0.005,
+    "bootstrap_ci95_lower_above": 0.0,
+    "win_fraction_at_least": 0.6,
+    "random_top10_recall_delta_at_least": -0.01,
+    "random_best10_regret_increase_at_most": 0.5,
+    "motif_spearman_delta_at_least": -0.01,
+    "motif_top10_recall_delta_at_least": -0.02,
+    "motif_best10_regret_increase_at_most": 1.0
+  },
+  "cost_gate": {
+    "random_spearman_ci95_lower_at_least": -0.01,
+    "random_top10_recall_delta_at_least": -0.02,
+    "random_best10_regret_increase_at_most": 1.0,
+    "motif_spearman_delta_at_least": -0.02,
+    "motif_top10_recall_delta_at_least": -0.03,
+    "motif_best10_regret_increase_at_most": 1.5,
+    "raw_feature_columns_reduction_at_least": 0.5,
+    "measured_feature_assembly_plus_inference_reduction_at_least": 0.2,
+    "nupack_solve_cost_reduction_claim_allowed": false
+  },
+  "promotion": {
+    "max_candidates": 3,
+    "order": "ranking-gate passes by descending mean paired Spearman, then cost-gate passes by descending measured savings; ties by recipe ID",
+    "confirmation": "if at least one candidate advances, use all four fixed B01-B04 controls for the frozen fusion, up to three promoted candidates, and any additional matched F01/F03/F09 comparators on 100 new shared random splits",
+    "no_pass": "retain complete development and motif results; do not expand recipe search"
+  }
+}

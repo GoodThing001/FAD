@@ -1,0 +1,10 @@
+{
+  "seed": 173022,
+  "phase": "group",
+  "train": 1621,
+  "test": 383,
+  "outputs": 4995,
+  "saved_metric_max_error": 1.1102230246251565e-16,
+  "status": "PASS_SAVED_ARRAY_RECOMPUTATION",
+  "model_calls": 0
+}

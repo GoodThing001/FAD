@@ -1,0 +1,7878 @@
+{
+  "status": "PASS",
+  "task": "spearman_relations_20261109_r1",
+  "input_sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "rows": {
+    "D0": 2004,
+    "N": 900,
+    "R_identity_only": 100
+  },
+  "source_disjoint": true,
+  "scaffold_valid": true,
+  "reference_positions": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "R_labels_read": false,
+  "S_labels_read": false,
+  "seed_occupancy": {
+    "status": "PASS",
+    "scope": "configs/experiments",
+    "scanned_files": 482,
+    "excluded_current_task": "spearman_relations_20261109_r1",
+    "requested_count": 390,
+    "matches": [],
+    "starts": {
+      "development": [
+        41109001,
+        41209001,
+        41309001
+      ],
+      "confirmation": [
+        42109001,
+        42209001,
+        42309001
+      ]
+    },
+    "count_per_task": {
+      "development": 30,
+      "confirmation": 100
+    }
+  },
+  "exact_split_checks": "PASS",
+  "all_training_rows_have_one_inner_validation_assignment": true,
+  "split_counts": {
+    "development": {
+      "OLD": [
+        {
+          "seed": 41109001,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109002,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109003,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109004,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109005,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109006,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109007,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109008,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109009,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109010,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109011,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109012,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109013,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109014,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109015,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109016,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109017,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109018,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109019,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109020,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109021,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109022,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109023,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109024,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109025,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109026,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109027,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109028,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109029,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 41109030,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        }
+      ],
+      "NEW": [
+        {
+          "seed": 41209001,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209002,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209003,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209004,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209005,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209006,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209007,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209008,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209009,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209010,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209011,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209012,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209013,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209014,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209015,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209016,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209017,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209018,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209019,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209020,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209021,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209022,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209023,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209024,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209025,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209026,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209027,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209028,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209029,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 41209030,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        }
+      ],
+      "A_GROUP": [
+        {
+          "seed": 41309001,
+          "train": 2428,
+          "test": 170,
+          "inner_train": [
+            1618,
+            1619,
+            1619
+          ],
+          "inner_query": [
+            810,
+            809,
+            809
+          ],
+          "inner_scored": [
+            238,
+            257,
+            235
+          ]
+        },
+        {
+          "seed": 41309002,
+          "train": 2535,
+          "test": 173,
+          "inner_train": [
+            1690,
+            1690,
+            1690
+          ],
+          "inner_query": [
+            845,
+            845,
+            845
+          ],
+          "inner_scored": [
+            237,
+            238,
+            252
+          ]
+        },
+        {
+          "seed": 41309003,
+          "train": 2732,
+          "test": 172,
+          "inner_train": [
+            1821,
+            1821,
+            1822
+          ],
+          "inner_query": [
+            911,
+            911,
+            910
+          ],
+          "inner_scored": [
+            240,
+            252,
+            236
+          ]
+        },
+        {
+          "seed": 41309004,
+          "train": 2618,
+          "test": 175,
+          "inner_train": [
+            1745,
+            1745,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            872
+          ],
+          "inner_scored": [
+            255,
+            222,
+            248
+          ]
+        },
+        {
+          "seed": 41309005,
+          "train": 2425,
+          "test": 178,
+          "inner_train": [
+            1616,
+            1617,
+            1617
+          ],
+          "inner_query": [
+            809,
+            808,
+            808
+          ],
+          "inner_scored": [
+            236,
+            251,
+            235
+          ]
+        },
+        {
+          "seed": 41309006,
+          "train": 2619,
+          "test": 183,
+          "inner_train": [
+            1746,
+            1746,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            873
+          ],
+          "inner_scored": [
+            216,
+            245,
+            256
+          ]
+        },
+        {
+          "seed": 41309007,
+          "train": 2404,
+          "test": 184,
+          "inner_train": [
+            1602,
+            1603,
+            1603
+          ],
+          "inner_query": [
+            802,
+            801,
+            801
+          ],
+          "inner_scored": [
+            251,
+            231,
+            234
+          ]
+        },
+        {
+          "seed": 41309008,
+          "train": 2518,
+          "test": 175,
+          "inner_train": [
+            1678,
+            1679,
+            1679
+          ],
+          "inner_query": [
+            840,
+            839,
+            839
+          ],
+          "inner_scored": [
+            250,
+            241,
+            234
+          ]
+        },
+        {
+          "seed": 41309009,
+          "train": 2402,
+          "test": 198,
+          "inner_train": [
+            1601,
+            1601,
+            1602
+          ],
+          "inner_query": [
+            801,
+            801,
+            800
+          ],
+          "inner_scored": [
+            230,
+            246,
+            226
+          ]
+        },
+        {
+          "seed": 41309010,
+          "train": 2333,
+          "test": 178,
+          "inner_train": [
+            1555,
+            1555,
+            1556
+          ],
+          "inner_query": [
+            778,
+            778,
+            777
+          ],
+          "inner_scored": [
+            217,
+            254,
+            251
+          ]
+        },
+        {
+          "seed": 41309011,
+          "train": 2643,
+          "test": 168,
+          "inner_train": [
+            1762,
+            1762,
+            1762
+          ],
+          "inner_query": [
+            881,
+            881,
+            881
+          ],
+          "inner_scored": [
+            220,
+            258,
+            254
+          ]
+        },
+        {
+          "seed": 41309012,
+          "train": 2535,
+          "test": 181,
+          "inner_train": [
+            1690,
+            1690,
+            1690
+          ],
+          "inner_query": [
+            845,
+            845,
+            845
+          ],
+          "inner_scored": [
+            232,
+            248,
+            239
+          ]
+        },
+        {
+          "seed": 41309013,
+          "train": 2646,
+          "test": 172,
+          "inner_train": [
+            1764,
+            1764,
+            1764
+          ],
+          "inner_query": [
+            882,
+            882,
+            882
+          ],
+          "inner_scored": [
+            253,
+            253,
+            222
+          ]
+        },
+        {
+          "seed": 41309014,
+          "train": 2342,
+          "test": 181,
+          "inner_train": [
+            1561,
+            1561,
+            1562
+          ],
+          "inner_query": [
+            781,
+            781,
+            780
+          ],
+          "inner_scored": [
+            218,
+            248,
+            253
+          ]
+        },
+        {
+          "seed": 41309015,
+          "train": 2627,
+          "test": 178,
+          "inner_train": [
+            1751,
+            1751,
+            1752
+          ],
+          "inner_query": [
+            876,
+            876,
+            875
+          ],
+          "inner_scored": [
+            249,
+            252,
+            221
+          ]
+        },
+        {
+          "seed": 41309016,
+          "train": 2537,
+          "test": 174,
+          "inner_train": [
+            1691,
+            1691,
+            1692
+          ],
+          "inner_query": [
+            846,
+            846,
+            845
+          ],
+          "inner_scored": [
+            252,
+            233,
+            241
+          ]
+        },
+        {
+          "seed": 41309017,
+          "train": 2440,
+          "test": 183,
+          "inner_train": [
+            1626,
+            1627,
+            1627
+          ],
+          "inner_query": [
+            814,
+            813,
+            813
+          ],
+          "inner_scored": [
+            234,
+            248,
+            235
+          ]
+        },
+        {
+          "seed": 41309018,
+          "train": 2618,
+          "test": 188,
+          "inner_train": [
+            1745,
+            1745,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            872
+          ],
+          "inner_scored": [
+            246,
+            249,
+            217
+          ]
+        },
+        {
+          "seed": 41309019,
+          "train": 2457,
+          "test": 177,
+          "inner_train": [
+            1638,
+            1638,
+            1638
+          ],
+          "inner_query": [
+            819,
+            819,
+            819
+          ],
+          "inner_scored": [
+            234,
+            251,
+            238
+          ]
+        },
+        {
+          "seed": 41309020,
+          "train": 2714,
+          "test": 189,
+          "inner_train": [
+            1809,
+            1809,
+            1810
+          ],
+          "inner_query": [
+            905,
+            905,
+            904
+          ],
+          "inner_scored": [
+            234,
+            246,
+            231
+          ]
+        },
+        {
+          "seed": 41309021,
+          "train": 2535,
+          "test": 176,
+          "inner_train": [
+            1690,
+            1690,
+            1690
+          ],
+          "inner_query": [
+            845,
+            845,
+            845
+          ],
+          "inner_scored": [
+            253,
+            234,
+            237
+          ]
+        },
+        {
+          "seed": 41309022,
+          "train": 2432,
+          "test": 191,
+          "inner_train": [
+            1621,
+            1621,
+            1622
+          ],
+          "inner_query": [
+            811,
+            811,
+            810
+          ],
+          "inner_scored": [
+            230,
+            229,
+            250
+          ]
+        },
+        {
+          "seed": 41309023,
+          "train": 2440,
+          "test": 187,
+          "inner_train": [
+            1626,
+            1627,
+            1627
+          ],
+          "inner_query": [
+            814,
+            813,
+            813
+          ],
+          "inner_scored": [
+            234,
+            243,
+            236
+          ]
+        },
+        {
+          "seed": 41309024,
+          "train": 2342,
+          "test": 186,
+          "inner_train": [
+            1561,
+            1561,
+            1562
+          ],
+          "inner_query": [
+            781,
+            781,
+            780
+          ],
+          "inner_scored": [
+            253,
+            217,
+            244
+          ]
+        },
+        {
+          "seed": 41309025,
+          "train": 2644,
+          "test": 178,
+          "inner_train": [
+            1762,
+            1763,
+            1763
+          ],
+          "inner_query": [
+            882,
+            881,
+            881
+          ],
+          "inner_scored": [
+            222,
+            244,
+            256
+          ]
+        },
+        {
+          "seed": 41309026,
+          "train": 2544,
+          "test": 184,
+          "inner_train": [
+            1696,
+            1696,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            848
+          ],
+          "inner_scored": [
+            249,
+            230,
+            237
+          ]
+        },
+        {
+          "seed": 41309027,
+          "train": 2624,
+          "test": 187,
+          "inner_train": [
+            1749,
+            1749,
+            1750
+          ],
+          "inner_query": [
+            875,
+            875,
+            874
+          ],
+          "inner_scored": [
+            215,
+            251,
+            247
+          ]
+        },
+        {
+          "seed": 41309028,
+          "train": 2538,
+          "test": 177,
+          "inner_train": [
+            1692,
+            1692,
+            1692
+          ],
+          "inner_query": [
+            846,
+            846,
+            846
+          ],
+          "inner_scored": [
+            251,
+            235,
+            237
+          ]
+        },
+        {
+          "seed": 41309029,
+          "train": 2629,
+          "test": 176,
+          "inner_train": [
+            1752,
+            1753,
+            1753
+          ],
+          "inner_query": [
+            877,
+            876,
+            876
+          ],
+          "inner_scored": [
+            250,
+            253,
+            221
+          ]
+        },
+        {
+          "seed": 41309030,
+          "train": 2547,
+          "test": 178,
+          "inner_train": [
+            1698,
+            1698,
+            1698
+          ],
+          "inner_query": [
+            849,
+            849,
+            849
+          ],
+          "inner_scored": [
+            234,
+            236,
+            252
+          ]
+        }
+      ]
+    },
+    "confirmation": {
+      "OLD": [
+        {
+          "seed": 42109001,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109002,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109003,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109004,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109005,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109006,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109007,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109008,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109009,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109010,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109011,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109012,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109013,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109014,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109015,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109016,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109017,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109018,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109019,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109020,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109021,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109022,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109023,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109024,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109025,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109026,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109027,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109028,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109029,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109030,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109031,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109032,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109033,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109034,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109035,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109036,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109037,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109038,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109039,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109040,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109041,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109042,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109043,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109044,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109045,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109046,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109047,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109048,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109049,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109050,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109051,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109052,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109053,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109054,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109055,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109056,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109057,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109058,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109059,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109060,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109061,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109062,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109063,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109064,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109065,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109066,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109067,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109068,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109069,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109070,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109071,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109072,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109073,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109074,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109075,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109076,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109077,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109078,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109079,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109080,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109081,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109082,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109083,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109084,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109085,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109086,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109087,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109088,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109089,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109090,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109091,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109092,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109093,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109094,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109095,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109096,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109097,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109098,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109099,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        },
+        {
+          "seed": 42109100,
+          "train": 2503,
+          "test": 401,
+          "inner_train": [
+            1668,
+            1669,
+            1669
+          ],
+          "inner_query": [
+            835,
+            834,
+            834
+          ],
+          "inner_scored": [
+            535,
+            534,
+            534
+          ]
+        }
+      ],
+      "NEW": [
+        {
+          "seed": 42209001,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209002,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209003,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209004,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209005,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209006,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209007,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209008,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209009,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209010,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209011,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209012,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209013,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209014,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209015,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209016,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209017,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209018,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209019,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209020,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209021,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209022,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209023,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209024,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209025,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209026,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209027,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209028,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209029,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209030,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209031,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209032,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209033,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209034,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209035,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209036,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209037,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209038,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209039,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209040,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209041,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209042,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209043,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209044,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209045,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209046,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209047,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209048,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209049,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209050,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209051,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209052,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209053,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209054,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209055,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209056,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209057,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209058,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209059,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209060,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209061,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209062,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209063,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209064,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209065,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209066,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209067,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209068,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209069,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209070,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209071,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209072,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209073,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209074,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209075,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209076,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209077,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209078,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209079,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209080,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209081,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209082,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209083,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209084,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209085,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209086,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209087,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209088,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209089,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209090,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209091,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209092,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209093,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209094,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209095,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209096,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209097,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209098,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209099,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        },
+        {
+          "seed": 42209100,
+          "train": 2724,
+          "test": 180,
+          "inner_train": [
+            1816,
+            1816,
+            1816
+          ],
+          "inner_query": [
+            908,
+            908,
+            908
+          ],
+          "inner_scored": [
+            240,
+            240,
+            240
+          ]
+        }
+      ],
+      "A_GROUP": [
+        {
+          "seed": 42309001,
+          "train": 2528,
+          "test": 178,
+          "inner_train": [
+            1685,
+            1685,
+            1686
+          ],
+          "inner_query": [
+            843,
+            843,
+            842
+          ],
+          "inner_scored": [
+            252,
+            235,
+            235
+          ]
+        },
+        {
+          "seed": 42309002,
+          "train": 2542,
+          "test": 190,
+          "inner_train": [
+            1694,
+            1695,
+            1695
+          ],
+          "inner_query": [
+            848,
+            847,
+            847
+          ],
+          "inner_scored": [
+            250,
+            231,
+            229
+          ]
+        },
+        {
+          "seed": 42309003,
+          "train": 2442,
+          "test": 177,
+          "inner_train": [
+            1628,
+            1628,
+            1628
+          ],
+          "inner_query": [
+            814,
+            814,
+            814
+          ],
+          "inner_scored": [
+            253,
+            233,
+            237
+          ]
+        },
+        {
+          "seed": 42309004,
+          "train": 2539,
+          "test": 181,
+          "inner_train": [
+            1692,
+            1693,
+            1693
+          ],
+          "inner_query": [
+            847,
+            846,
+            846
+          ],
+          "inner_scored": [
+            250,
+            233,
+            236
+          ]
+        },
+        {
+          "seed": 42309005,
+          "train": 2610,
+          "test": 182,
+          "inner_train": [
+            1740,
+            1740,
+            1740
+          ],
+          "inner_query": [
+            870,
+            870,
+            870
+          ],
+          "inner_scored": [
+            252,
+            220,
+            246
+          ]
+        },
+        {
+          "seed": 42309006,
+          "train": 2444,
+          "test": 183,
+          "inner_train": [
+            1629,
+            1629,
+            1630
+          ],
+          "inner_query": [
+            815,
+            815,
+            814
+          ],
+          "inner_scored": [
+            234,
+            230,
+            253
+          ]
+        },
+        {
+          "seed": 42309007,
+          "train": 2624,
+          "test": 178,
+          "inner_train": [
+            1749,
+            1749,
+            1750
+          ],
+          "inner_query": [
+            875,
+            875,
+            874
+          ],
+          "inner_scored": [
+            218,
+            246,
+            258
+          ]
+        },
+        {
+          "seed": 42309008,
+          "train": 2717,
+          "test": 186,
+          "inner_train": [
+            1811,
+            1811,
+            1812
+          ],
+          "inner_query": [
+            906,
+            906,
+            905
+          ],
+          "inner_scored": [
+            235,
+            247,
+            232
+          ]
+        },
+        {
+          "seed": 42309009,
+          "train": 2621,
+          "test": 189,
+          "inner_train": [
+            1747,
+            1747,
+            1748
+          ],
+          "inner_query": [
+            874,
+            874,
+            873
+          ],
+          "inner_scored": [
+            215,
+            250,
+            246
+          ]
+        },
+        {
+          "seed": 42309010,
+          "train": 2445,
+          "test": 180,
+          "inner_train": [
+            1630,
+            1630,
+            1630
+          ],
+          "inner_query": [
+            815,
+            815,
+            815
+          ],
+          "inner_scored": [
+            248,
+            238,
+            234
+          ]
+        },
+        {
+          "seed": 42309011,
+          "train": 2553,
+          "test": 183,
+          "inner_train": [
+            1702,
+            1702,
+            1702
+          ],
+          "inner_query": [
+            851,
+            851,
+            851
+          ],
+          "inner_scored": [
+            253,
+            227,
+            237
+          ]
+        },
+        {
+          "seed": 42309012,
+          "train": 2529,
+          "test": 189,
+          "inner_train": [
+            1686,
+            1686,
+            1686
+          ],
+          "inner_query": [
+            843,
+            843,
+            843
+          ],
+          "inner_scored": [
+            233,
+            228,
+            250
+          ]
+        },
+        {
+          "seed": 42309013,
+          "train": 2522,
+          "test": 186,
+          "inner_train": [
+            1681,
+            1681,
+            1682
+          ],
+          "inner_query": [
+            841,
+            841,
+            840
+          ],
+          "inner_scored": [
+            233,
+            234,
+            247
+          ]
+        },
+        {
+          "seed": 42309014,
+          "train": 2420,
+          "test": 184,
+          "inner_train": [
+            1613,
+            1613,
+            1614
+          ],
+          "inner_query": [
+            807,
+            807,
+            806
+          ],
+          "inner_scored": [
+            234,
+            250,
+            232
+          ]
+        },
+        {
+          "seed": 42309015,
+          "train": 2629,
+          "test": 185,
+          "inner_train": [
+            1752,
+            1753,
+            1753
+          ],
+          "inner_query": [
+            877,
+            876,
+            876
+          ],
+          "inner_scored": [
+            247,
+            213,
+            255
+          ]
+        },
+        {
+          "seed": 42309016,
+          "train": 2631,
+          "test": 173,
+          "inner_train": [
+            1754,
+            1754,
+            1754
+          ],
+          "inner_query": [
+            877,
+            877,
+            877
+          ],
+          "inner_scored": [
+            256,
+            217,
+            254
+          ]
+        },
+        {
+          "seed": 42309017,
+          "train": 2258,
+          "test": 187,
+          "inner_train": [
+            1505,
+            1505,
+            1506
+          ],
+          "inner_query": [
+            753,
+            753,
+            752
+          ],
+          "inner_scored": [
+            234,
+            226,
+            253
+          ]
+        },
+        {
+          "seed": 42309018,
+          "train": 2717,
+          "test": 187,
+          "inner_train": [
+            1811,
+            1811,
+            1812
+          ],
+          "inner_query": [
+            906,
+            906,
+            905
+          ],
+          "inner_scored": [
+            233,
+            247,
+            233
+          ]
+        },
+        {
+          "seed": 42309019,
+          "train": 2620,
+          "test": 186,
+          "inner_train": [
+            1746,
+            1747,
+            1747
+          ],
+          "inner_query": [
+            874,
+            873,
+            873
+          ],
+          "inner_scored": [
+            247,
+            249,
+            218
+          ]
+        },
+        {
+          "seed": 42309020,
+          "train": 2619,
+          "test": 183,
+          "inner_train": [
+            1746,
+            1746,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            873
+          ],
+          "inner_scored": [
+            216,
+            245,
+            256
+          ]
+        },
+        {
+          "seed": 42309021,
+          "train": 2228,
+          "test": 180,
+          "inner_train": [
+            1485,
+            1485,
+            1486
+          ],
+          "inner_query": [
+            743,
+            743,
+            742
+          ],
+          "inner_scored": [
+            250,
+            239,
+            231
+          ]
+        },
+        {
+          "seed": 42309022,
+          "train": 2542,
+          "test": 176,
+          "inner_train": [
+            1694,
+            1695,
+            1695
+          ],
+          "inner_query": [
+            848,
+            847,
+            847
+          ],
+          "inner_scored": [
+            238,
+            231,
+            255
+          ]
+        },
+        {
+          "seed": 42309023,
+          "train": 2729,
+          "test": 175,
+          "inner_train": [
+            1819,
+            1819,
+            1820
+          ],
+          "inner_query": [
+            910,
+            910,
+            909
+          ],
+          "inner_scored": [
+            238,
+            251,
+            236
+          ]
+        },
+        {
+          "seed": 42309024,
+          "train": 2456,
+          "test": 179,
+          "inner_train": [
+            1637,
+            1637,
+            1638
+          ],
+          "inner_query": [
+            819,
+            819,
+            818
+          ],
+          "inner_scored": [
+            234,
+            250,
+            237
+          ]
+        },
+        {
+          "seed": 42309025,
+          "train": 2626,
+          "test": 188,
+          "inner_train": [
+            1750,
+            1751,
+            1751
+          ],
+          "inner_query": [
+            876,
+            875,
+            875
+          ],
+          "inner_scored": [
+            246,
+            212,
+            254
+          ]
+        },
+        {
+          "seed": 42309026,
+          "train": 2543,
+          "test": 174,
+          "inner_train": [
+            1695,
+            1695,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            847
+          ],
+          "inner_scored": [
+            238,
+            233,
+            255
+          ]
+        },
+        {
+          "seed": 42309027,
+          "train": 2726,
+          "test": 177,
+          "inner_train": [
+            1817,
+            1817,
+            1818
+          ],
+          "inner_query": [
+            909,
+            909,
+            908
+          ],
+          "inner_scored": [
+            237,
+            250,
+            236
+          ]
+        },
+        {
+          "seed": 42309028,
+          "train": 2557,
+          "test": 167,
+          "inner_train": [
+            1704,
+            1705,
+            1705
+          ],
+          "inner_query": [
+            853,
+            852,
+            852
+          ],
+          "inner_scored": [
+            257,
+            233,
+            243
+          ]
+        },
+        {
+          "seed": 42309029,
+          "train": 2333,
+          "test": 183,
+          "inner_train": [
+            1555,
+            1555,
+            1556
+          ],
+          "inner_query": [
+            778,
+            778,
+            777
+          ],
+          "inner_scored": [
+            216,
+            249,
+            252
+          ]
+        },
+        {
+          "seed": 42309030,
+          "train": 2634,
+          "test": 187,
+          "inner_train": [
+            1756,
+            1756,
+            1756
+          ],
+          "inner_query": [
+            878,
+            878,
+            878
+          ],
+          "inner_scored": [
+            217,
+            241,
+            255
+          ]
+        },
+        {
+          "seed": 42309031,
+          "train": 2523,
+          "test": 177,
+          "inner_train": [
+            1682,
+            1682,
+            1682
+          ],
+          "inner_query": [
+            841,
+            841,
+            841
+          ],
+          "inner_scored": [
+            252,
+            234,
+            237
+          ]
+        },
+        {
+          "seed": 42309032,
+          "train": 2546,
+          "test": 167,
+          "inner_train": [
+            1697,
+            1697,
+            1698
+          ],
+          "inner_query": [
+            849,
+            849,
+            848
+          ],
+          "inner_scored": [
+            238,
+            252,
+            243
+          ]
+        },
+        {
+          "seed": 42309033,
+          "train": 2456,
+          "test": 176,
+          "inner_train": [
+            1637,
+            1637,
+            1638
+          ],
+          "inner_query": [
+            819,
+            819,
+            818
+          ],
+          "inner_scored": [
+            251,
+            235,
+            238
+          ]
+        },
+        {
+          "seed": 42309034,
+          "train": 2359,
+          "test": 174,
+          "inner_train": [
+            1572,
+            1573,
+            1573
+          ],
+          "inner_query": [
+            787,
+            786,
+            786
+          ],
+          "inner_scored": [
+            221,
+            257,
+            248
+          ]
+        },
+        {
+          "seed": 42309035,
+          "train": 2439,
+          "test": 180,
+          "inner_train": [
+            1626,
+            1626,
+            1626
+          ],
+          "inner_query": [
+            813,
+            813,
+            813
+          ],
+          "inner_scored": [
+            253,
+            231,
+            236
+          ]
+        },
+        {
+          "seed": 42309036,
+          "train": 2543,
+          "test": 186,
+          "inner_train": [
+            1695,
+            1695,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            847
+          ],
+          "inner_scored": [
+            236,
+            227,
+            251
+          ]
+        },
+        {
+          "seed": 42309037,
+          "train": 2637,
+          "test": 174,
+          "inner_train": [
+            1758,
+            1758,
+            1758
+          ],
+          "inner_query": [
+            879,
+            879,
+            879
+          ],
+          "inner_scored": [
+            220,
+            254,
+            252
+          ]
+        },
+        {
+          "seed": 42309038,
+          "train": 2711,
+          "test": 192,
+          "inner_train": [
+            1807,
+            1807,
+            1808
+          ],
+          "inner_query": [
+            904,
+            904,
+            903
+          ],
+          "inner_scored": [
+            232,
+            245,
+            231
+          ]
+        },
+        {
+          "seed": 42309039,
+          "train": 2629,
+          "test": 175,
+          "inner_train": [
+            1752,
+            1753,
+            1753
+          ],
+          "inner_query": [
+            877,
+            876,
+            876
+          ],
+          "inner_scored": [
+            256,
+            217,
+            252
+          ]
+        },
+        {
+          "seed": 42309040,
+          "train": 2592,
+          "test": 200,
+          "inner_train": [
+            1728,
+            1728,
+            1728
+          ],
+          "inner_query": [
+            864,
+            864,
+            864
+          ],
+          "inner_scored": [
+            246,
+            214,
+            240
+          ]
+        },
+        {
+          "seed": 42309041,
+          "train": 2642,
+          "test": 176,
+          "inner_train": [
+            1761,
+            1761,
+            1762
+          ],
+          "inner_query": [
+            881,
+            881,
+            880
+          ],
+          "inner_scored": [
+            252,
+            252,
+            220
+          ]
+        },
+        {
+          "seed": 42309042,
+          "train": 2542,
+          "test": 178,
+          "inner_train": [
+            1694,
+            1695,
+            1695
+          ],
+          "inner_query": [
+            848,
+            847,
+            847
+          ],
+          "inner_scored": [
+            235,
+            234,
+            253
+          ]
+        },
+        {
+          "seed": 42309043,
+          "train": 2543,
+          "test": 175,
+          "inner_train": [
+            1695,
+            1695,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            847
+          ],
+          "inner_scored": [
+            235,
+            249,
+            241
+          ]
+        },
+        {
+          "seed": 42309044,
+          "train": 2527,
+          "test": 177,
+          "inner_train": [
+            1684,
+            1685,
+            1685
+          ],
+          "inner_query": [
+            843,
+            842,
+            842
+          ],
+          "inner_scored": [
+            236,
+            236,
+            251
+          ]
+        },
+        {
+          "seed": 42309045,
+          "train": 2508,
+          "test": 195,
+          "inner_train": [
+            1672,
+            1672,
+            1672
+          ],
+          "inner_query": [
+            836,
+            836,
+            836
+          ],
+          "inner_scored": [
+            230,
+            245,
+            230
+          ]
+        },
+        {
+          "seed": 42309046,
+          "train": 2459,
+          "test": 173,
+          "inner_train": [
+            1639,
+            1639,
+            1640
+          ],
+          "inner_query": [
+            820,
+            820,
+            819
+          ],
+          "inner_scored": [
+            252,
+            235,
+            240
+          ]
+        },
+        {
+          "seed": 42309047,
+          "train": 2618,
+          "test": 193,
+          "inner_train": [
+            1745,
+            1745,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            872
+          ],
+          "inner_scored": [
+            214,
+            248,
+            245
+          ]
+        },
+        {
+          "seed": 42309048,
+          "train": 2733,
+          "test": 171,
+          "inner_train": [
+            1822,
+            1822,
+            1822
+          ],
+          "inner_query": [
+            911,
+            911,
+            911
+          ],
+          "inner_scored": [
+            240,
+            252,
+            237
+          ]
+        },
+        {
+          "seed": 42309049,
+          "train": 2525,
+          "test": 189,
+          "inner_train": [
+            1683,
+            1683,
+            1684
+          ],
+          "inner_query": [
+            842,
+            842,
+            841
+          ],
+          "inner_scored": [
+            233,
+            229,
+            249
+          ]
+        },
+        {
+          "seed": 42309050,
+          "train": 2706,
+          "test": 198,
+          "inner_train": [
+            1804,
+            1804,
+            1804
+          ],
+          "inner_query": [
+            902,
+            902,
+            902
+          ],
+          "inner_scored": [
+            230,
+            243,
+            229
+          ]
+        },
+        {
+          "seed": 42309051,
+          "train": 2341,
+          "test": 187,
+          "inner_train": [
+            1560,
+            1561,
+            1561
+          ],
+          "inner_query": [
+            781,
+            780,
+            780
+          ],
+          "inner_scored": [
+            249,
+            211,
+            253
+          ]
+        },
+        {
+          "seed": 42309052,
+          "train": 2244,
+          "test": 184,
+          "inner_train": [
+            1496,
+            1496,
+            1496
+          ],
+          "inner_query": [
+            748,
+            748,
+            748
+          ],
+          "inner_scored": [
+            236,
+            230,
+            250
+          ]
+        },
+        {
+          "seed": 42309053,
+          "train": 2431,
+          "test": 188,
+          "inner_train": [
+            1620,
+            1621,
+            1621
+          ],
+          "inner_query": [
+            811,
+            810,
+            810
+          ],
+          "inner_scored": [
+            250,
+            229,
+            233
+          ]
+        },
+        {
+          "seed": 42309054,
+          "train": 2528,
+          "test": 180,
+          "inner_train": [
+            1685,
+            1685,
+            1686
+          ],
+          "inner_query": [
+            843,
+            843,
+            842
+          ],
+          "inner_scored": [
+            234,
+            237,
+            249
+          ]
+        },
+        {
+          "seed": 42309055,
+          "train": 2538,
+          "test": 176,
+          "inner_train": [
+            1692,
+            1692,
+            1692
+          ],
+          "inner_query": [
+            846,
+            846,
+            846
+          ],
+          "inner_scored": [
+            237,
+            233,
+            254
+          ]
+        },
+        {
+          "seed": 42309056,
+          "train": 2543,
+          "test": 181,
+          "inner_train": [
+            1695,
+            1695,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            847
+          ],
+          "inner_scored": [
+            252,
+            228,
+            239
+          ]
+        },
+        {
+          "seed": 42309057,
+          "train": 2642,
+          "test": 176,
+          "inner_train": [
+            1761,
+            1761,
+            1762
+          ],
+          "inner_query": [
+            881,
+            881,
+            880
+          ],
+          "inner_scored": [
+            252,
+            253,
+            219
+          ]
+        },
+        {
+          "seed": 42309058,
+          "train": 2533,
+          "test": 184,
+          "inner_train": [
+            1688,
+            1689,
+            1689
+          ],
+          "inner_query": [
+            845,
+            844,
+            844
+          ],
+          "inner_scored": [
+            235,
+            229,
+            252
+          ]
+        },
+        {
+          "seed": 42309059,
+          "train": 2431,
+          "test": 192,
+          "inner_train": [
+            1620,
+            1621,
+            1621
+          ],
+          "inner_query": [
+            811,
+            810,
+            810
+          ],
+          "inner_scored": [
+            231,
+            228,
+            249
+          ]
+        },
+        {
+          "seed": 42309060,
+          "train": 2433,
+          "test": 178,
+          "inner_train": [
+            1622,
+            1622,
+            1622
+          ],
+          "inner_query": [
+            811,
+            811,
+            811
+          ],
+          "inner_scored": [
+            253,
+            235,
+            234
+          ]
+        },
+        {
+          "seed": 42309061,
+          "train": 2529,
+          "test": 179,
+          "inner_train": [
+            1686,
+            1686,
+            1686
+          ],
+          "inner_query": [
+            843,
+            843,
+            843
+          ],
+          "inner_scored": [
+            234,
+            237,
+            250
+          ]
+        },
+        {
+          "seed": 42309062,
+          "train": 2326,
+          "test": 189,
+          "inner_train": [
+            1550,
+            1551,
+            1551
+          ],
+          "inner_query": [
+            776,
+            775,
+            775
+          ],
+          "inner_scored": [
+            243,
+            252,
+            216
+          ]
+        },
+        {
+          "seed": 42309063,
+          "train": 2720,
+          "test": 183,
+          "inner_train": [
+            1813,
+            1813,
+            1814
+          ],
+          "inner_query": [
+            907,
+            907,
+            906
+          ],
+          "inner_scored": [
+            235,
+            248,
+            234
+          ]
+        },
+        {
+          "seed": 42309064,
+          "train": 2431,
+          "test": 193,
+          "inner_train": [
+            1620,
+            1621,
+            1621
+          ],
+          "inner_query": [
+            811,
+            810,
+            810
+          ],
+          "inner_scored": [
+            233,
+            242,
+            232
+          ]
+        },
+        {
+          "seed": 42309065,
+          "train": 2453,
+          "test": 174,
+          "inner_train": [
+            1635,
+            1635,
+            1636
+          ],
+          "inner_query": [
+            818,
+            818,
+            817
+          ],
+          "inner_scored": [
+            237,
+            234,
+            255
+          ]
+        },
+        {
+          "seed": 42309066,
+          "train": 2319,
+          "test": 181,
+          "inner_train": [
+            1546,
+            1546,
+            1546
+          ],
+          "inner_query": [
+            773,
+            773,
+            773
+          ],
+          "inner_scored": [
+            218,
+            255,
+            246
+          ]
+        },
+        {
+          "seed": 42309067,
+          "train": 2545,
+          "test": 175,
+          "inner_train": [
+            1696,
+            1697,
+            1697
+          ],
+          "inner_query": [
+            849,
+            848,
+            848
+          ],
+          "inner_scored": [
+            253,
+            234,
+            238
+          ]
+        },
+        {
+          "seed": 42309068,
+          "train": 2334,
+          "test": 181,
+          "inner_train": [
+            1556,
+            1556,
+            1556
+          ],
+          "inner_query": [
+            778,
+            778,
+            778
+          ],
+          "inner_scored": [
+            249,
+            253,
+            217
+          ]
+        },
+        {
+          "seed": 42309069,
+          "train": 2514,
+          "test": 176,
+          "inner_train": [
+            1676,
+            1676,
+            1676
+          ],
+          "inner_query": [
+            838,
+            838,
+            838
+          ],
+          "inner_scored": [
+            252,
+            236,
+            236
+          ]
+        },
+        {
+          "seed": 42309070,
+          "train": 2455,
+          "test": 180,
+          "inner_train": [
+            1636,
+            1637,
+            1637
+          ],
+          "inner_query": [
+            819,
+            818,
+            818
+          ],
+          "inner_scored": [
+            234,
+            249,
+            237
+          ]
+        },
+        {
+          "seed": 42309071,
+          "train": 2521,
+          "test": 181,
+          "inner_train": [
+            1680,
+            1681,
+            1681
+          ],
+          "inner_query": [
+            841,
+            840,
+            840
+          ],
+          "inner_scored": [
+            236,
+            232,
+            251
+          ]
+        },
+        {
+          "seed": 42309072,
+          "train": 2423,
+          "test": 179,
+          "inner_train": [
+            1615,
+            1615,
+            1616
+          ],
+          "inner_query": [
+            808,
+            808,
+            807
+          ],
+          "inner_scored": [
+            233,
+            256,
+            232
+          ]
+        },
+        {
+          "seed": 42309073,
+          "train": 2414,
+          "test": 183,
+          "inner_train": [
+            1609,
+            1609,
+            1610
+          ],
+          "inner_query": [
+            805,
+            805,
+            804
+          ],
+          "inner_scored": [
+            249,
+            233,
+            235
+          ]
+        },
+        {
+          "seed": 42309074,
+          "train": 2208,
+          "test": 187,
+          "inner_train": [
+            1472,
+            1472,
+            1472
+          ],
+          "inner_query": [
+            736,
+            736,
+            736
+          ],
+          "inner_scored": [
+            248,
+            229,
+            236
+          ]
+        },
+        {
+          "seed": 42309075,
+          "train": 2500,
+          "test": 194,
+          "inner_train": [
+            1666,
+            1667,
+            1667
+          ],
+          "inner_query": [
+            834,
+            833,
+            833
+          ],
+          "inner_scored": [
+            245,
+            235,
+            226
+          ]
+        },
+        {
+          "seed": 42309076,
+          "train": 2462,
+          "test": 177,
+          "inner_train": [
+            1641,
+            1641,
+            1642
+          ],
+          "inner_query": [
+            821,
+            821,
+            820
+          ],
+          "inner_scored": [
+            236,
+            248,
+            239
+          ]
+        },
+        {
+          "seed": 42309077,
+          "train": 2336,
+          "test": 169,
+          "inner_train": [
+            1557,
+            1557,
+            1558
+          ],
+          "inner_query": [
+            779,
+            779,
+            778
+          ],
+          "inner_scored": [
+            252,
+            260,
+            219
+          ]
+        },
+        {
+          "seed": 42309078,
+          "train": 2620,
+          "test": 181,
+          "inner_train": [
+            1746,
+            1747,
+            1747
+          ],
+          "inner_query": [
+            874,
+            873,
+            873
+          ],
+          "inner_scored": [
+            218,
+            245,
+            256
+          ]
+        },
+        {
+          "seed": 42309079,
+          "train": 2534,
+          "test": 186,
+          "inner_train": [
+            1689,
+            1689,
+            1690
+          ],
+          "inner_query": [
+            845,
+            845,
+            844
+          ],
+          "inner_scored": [
+            235,
+            247,
+            232
+          ]
+        },
+        {
+          "seed": 42309080,
+          "train": 2433,
+          "test": 189,
+          "inner_train": [
+            1622,
+            1622,
+            1622
+          ],
+          "inner_query": [
+            811,
+            811,
+            811
+          ],
+          "inner_scored": [
+            231,
+            246,
+            234
+          ]
+        },
+        {
+          "seed": 42309081,
+          "train": 2611,
+          "test": 181,
+          "inner_train": [
+            1740,
+            1741,
+            1741
+          ],
+          "inner_query": [
+            871,
+            870,
+            870
+          ],
+          "inner_scored": [
+            254,
+            219,
+            246
+          ]
+        },
+        {
+          "seed": 42309082,
+          "train": 2513,
+          "test": 188,
+          "inner_train": [
+            1675,
+            1675,
+            1676
+          ],
+          "inner_query": [
+            838,
+            838,
+            837
+          ],
+          "inner_scored": [
+            234,
+            229,
+            249
+          ]
+        },
+        {
+          "seed": 42309083,
+          "train": 2256,
+          "test": 185,
+          "inner_train": [
+            1504,
+            1504,
+            1504
+          ],
+          "inner_query": [
+            752,
+            752,
+            752
+          ],
+          "inner_scored": [
+            251,
+            228,
+            236
+          ]
+        },
+        {
+          "seed": 42309084,
+          "train": 2452,
+          "test": 171,
+          "inner_train": [
+            1634,
+            1635,
+            1635
+          ],
+          "inner_query": [
+            818,
+            817,
+            817
+          ],
+          "inner_scored": [
+            237,
+            235,
+            257
+          ]
+        },
+        {
+          "seed": 42309085,
+          "train": 2412,
+          "test": 185,
+          "inner_train": [
+            1608,
+            1608,
+            1608
+          ],
+          "inner_query": [
+            804,
+            804,
+            804
+          ],
+          "inner_scored": [
+            249,
+            232,
+            234
+          ]
+        },
+        {
+          "seed": 42309086,
+          "train": 2543,
+          "test": 182,
+          "inner_train": [
+            1695,
+            1695,
+            1696
+          ],
+          "inner_query": [
+            848,
+            848,
+            847
+          ],
+          "inner_scored": [
+            232,
+            235,
+            251
+          ]
+        },
+        {
+          "seed": 42309087,
+          "train": 2630,
+          "test": 191,
+          "inner_train": [
+            1753,
+            1753,
+            1754
+          ],
+          "inner_query": [
+            877,
+            877,
+            876
+          ],
+          "inner_scored": [
+            216,
+            240,
+            253
+          ]
+        },
+        {
+          "seed": 42309088,
+          "train": 2610,
+          "test": 194,
+          "inner_train": [
+            1740,
+            1740,
+            1740
+          ],
+          "inner_query": [
+            870,
+            870,
+            870
+          ],
+          "inner_scored": [
+            248,
+            211,
+            247
+          ]
+        },
+        {
+          "seed": 42309089,
+          "train": 2353,
+          "test": 184,
+          "inner_train": [
+            1568,
+            1569,
+            1569
+          ],
+          "inner_query": [
+            785,
+            784,
+            784
+          ],
+          "inner_scored": [
+            249,
+            213,
+            254
+          ]
+        },
+        {
+          "seed": 42309090,
+          "train": 2619,
+          "test": 192,
+          "inner_train": [
+            1746,
+            1746,
+            1746
+          ],
+          "inner_query": [
+            873,
+            873,
+            873
+          ],
+          "inner_scored": [
+            213,
+            250,
+            245
+          ]
+        },
+        {
+          "seed": 42309091,
+          "train": 2530,
+          "test": 186,
+          "inner_train": [
+            1686,
+            1687,
+            1687
+          ],
+          "inner_query": [
+            844,
+            843,
+            843
+          ],
+          "inner_scored": [
+            232,
+            245,
+            237
+          ]
+        },
+        {
+          "seed": 42309092,
+          "train": 2332,
+          "test": 178,
+          "inner_train": [
+            1554,
+            1555,
+            1555
+          ],
+          "inner_query": [
+            778,
+            777,
+            777
+          ],
+          "inner_scored": [
+            217,
+            249,
+            256
+          ]
+        },
+        {
+          "seed": 42309093,
+          "train": 2320,
+          "test": 181,
+          "inner_train": [
+            1546,
+            1547,
+            1547
+          ],
+          "inner_query": [
+            774,
+            773,
+            773
+          ],
+          "inner_scored": [
+            252,
+            250,
+            217
+          ]
+        },
+        {
+          "seed": 42309094,
+          "train": 2623,
+          "test": 178,
+          "inner_train": [
+            1748,
+            1749,
+            1749
+          ],
+          "inner_query": [
+            875,
+            874,
+            874
+          ],
+          "inner_scored": [
+            250,
+            219,
+            253
+          ]
+        },
+        {
+          "seed": 42309095,
+          "train": 2315,
+          "test": 177,
+          "inner_train": [
+            1543,
+            1543,
+            1544
+          ],
+          "inner_query": [
+            772,
+            772,
+            771
+          ],
+          "inner_scored": [
+            254,
+            218,
+            251
+          ]
+        },
+        {
+          "seed": 42309096,
+          "train": 2365,
+          "test": 165,
+          "inner_train": [
+            1576,
+            1577,
+            1577
+          ],
+          "inner_query": [
+            789,
+            788,
+            788
+          ],
+          "inner_scored": [
+            222,
+            251,
+            262
+          ]
+        },
+        {
+          "seed": 42309097,
+          "train": 2632,
+          "test": 186,
+          "inner_train": [
+            1754,
+            1755,
+            1755
+          ],
+          "inner_query": [
+            878,
+            877,
+            877
+          ],
+          "inner_scored": [
+            248,
+            249,
+            217
+          ]
+        },
+        {
+          "seed": 42309098,
+          "train": 2623,
+          "test": 178,
+          "inner_train": [
+            1748,
+            1749,
+            1749
+          ],
+          "inner_query": [
+            875,
+            874,
+            874
+          ],
+          "inner_scored": [
+            219,
+            246,
+            257
+          ]
+        },
+        {
+          "seed": 42309099,
+          "train": 2425,
+          "test": 186,
+          "inner_train": [
+            1616,
+            1617,
+            1617
+          ],
+          "inner_query": [
+            809,
+            808,
+            808
+          ],
+          "inner_scored": [
+            232,
+            249,
+            233
+          ]
+        },
+        {
+          "seed": 42309100,
+          "train": 2532,
+          "test": 179,
+          "inner_train": [
+            1688,
+            1688,
+            1688
+          ],
+          "inner_query": [
+            844,
+            844,
+            844
+          ],
+          "inner_scored": [
+            251,
+            231,
+            239
+          ]
+        }
+      ]
+    }
+  },
+  "started_unix": 1794208311.428,
+  "new_model_calls": 0
+}

@@ -1,0 +1,9 @@
+{
+  "status": "BOOTSTRAP_FAILED_BEFORE_MODEL_LOADING",
+  "preserved_unix": 1793461229.3470395,
+  "model_loads_attempted": 0,
+  "contexts_attempted": 0,
+  "predicts_attempted": 0,
+  "deadline_reset": false,
+  "reason": "local selectors.py shadows Python standard-library selectors during direct script startup"
+}

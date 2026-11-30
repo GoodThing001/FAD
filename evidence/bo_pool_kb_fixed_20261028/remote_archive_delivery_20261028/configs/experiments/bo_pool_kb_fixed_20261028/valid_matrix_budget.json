@@ -1,0 +1,22 @@
+{
+  "ensemble_states": 3330,
+  "real_ensemble_states": 480,
+  "temporary_ensemble_states": 2850,
+  "final_member_states": 16650,
+  "real_member_training_phases": 4800,
+  "fixed_epoch_member_training_phases": 14250,
+  "member_training_phases": 19050,
+  "ensemble_predictions": 3270,
+  "member_predictions": 16350,
+  "TabICL_contexts": 300,
+  "TabICL_predicts": 300,
+  "TabICL_views": 2400,
+  "batch_outputs": 750,
+  "final_outputs": 150,
+  "virtual_label_returns": 15000,
+  "new_true_GBSA": 0,
+  "optimizer_update_upper": 8265000,
+  "training_exposure_upper": 466950000,
+  "real_validation_forward_upper": 240000,
+  "temporary_validation_forwards": 0
+}

@@ -1,0 +1,47 @@
+"""Finite Windows background matrix with resource caps and unit checkpoints."""
+import argparse,json,os,subprocess,sys,time,traceback
+from pathlib import Path
+import psutil
+from .common import ROOT,OUT,CFG,write
+
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--output',required=True);parser.add_argument('--log-dir',required=True);a=parser.parse_args()
+    p=json.loads((CFG/'background_frozen.json').read_text(encoding='utf-8'));start=time.time();p['deadline_unix']=start+p['wall_cap_seconds'];write(CFG/'background_active.json',p)
+    folder=OUT/'background';folder.mkdir(exist_ok=False);processes=[];logs=[];peak_rss=0.;peak_gpu=0.;last_sample=0
+    try:
+        for shard in range(p['workers']):
+            env=dict(os.environ,CUDA_VISIBLE_DEVICES='0',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',PYTHONUTF8='1')
+            log=open(folder/f'worker{shard}.log','x',encoding='utf-8');logs.append(log)
+            processes.append(subprocess.Popen([sys.executable,'-B','-m','scripts.reproduction.rna_round16_columns_3080_20261027.background_worker','--shard',str(shard)],
+              cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW))
+        write(folder/'processes.json',{'pids':[p.pid for p in processes],'workers':p['workers'],'start_unix':start,'deadline_unix':p['deadline_unix']})
+        while any(proc.poll() is None for proc in processes):
+            assert time.time()<p['deadline_unix'],'background_wall_boundary'
+            if any(proc.poll() not in [None,0] for proc in processes):raise RuntimeError('background_shard_failed_no_retry')
+            rss=psutil.Process().memory_info().rss
+            for proc in processes:
+                try:rss+=psutil.Process(proc.pid).memory_info().rss
+                except psutil.NoSuchProcess:pass
+            peak_rss=max(peak_rss,rss/2**30);assert rss<=20*2**30,'background_host_cap'
+            if time.time()-last_sample>=5:
+                last_sample=time.time();used=float(subprocess.check_output(['nvidia-smi','--query-gpu=memory.used','--format=csv,noheader,nounits'],text=True).strip())/1024
+                peak_gpu=max(peak_gpu,used);assert used<=11.,'background_device_cap'
+                write(folder/'resources.json',{'wall_seconds':time.time()-start,'peak_combined_RSS_GiB':peak_rss,'peak_device_used_GiB':peak_gpu,
+                  'per_process_NVML_memory_GiB':None,'per_process_memory_source':'worker Torch allocated/reserved records; WDDM process NVML unavailable'})
+            time.sleep(.5)
+        assert all(proc.returncode==0 for proc in processes)
+        assert len(list((folder/'seeds').glob('*/COMPLETE.json')))==60
+        from .summarize import summarize
+        summarize(p)
+        write(folder/'COMPLETE.json',{'status':'COMPLETE_AUDITED_COLUMN_SUBSET','prediction_outputs':299700,'original_full_round_complete':False,'wall_seconds':time.time()-start})
+        Path(a.output).write_text('status\nCOMPLETE_AUDITED_COLUMN_SUBSET\n',encoding='utf-8')
+    except BaseException as exc:
+        for proc in processes:
+            if proc.poll() is None:proc.kill()
+        write(folder/'FAILED.json',{'status':'NOT_COMPLETE','error':repr(exc),'traceback':traceback.format_exc(),'wall_seconds':time.time()-start});raise
+    finally:
+        for log in logs:log.close()
+
+
+if __name__=='__main__':main()

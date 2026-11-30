@@ -1,0 +1,135 @@
+{
+  "status": "PASS_WITH_HANDOFF_LIMITATIONS",
+  "model_calls_added": 0,
+  "read_only_original_artifacts": true,
+  "checks_total": 478,
+  "checks_failed": [],
+  "R": {
+    "n": 100,
+    "A_unseen": 98,
+    "P_overlap": 0,
+    "mechanism_overlap": 0
+  },
+  "anchors": [
+    {
+      "anchor": 1,
+      "id": "new20261021_0706",
+      "A": "ACCCU",
+      "gap": 0.3200340270996094,
+      "quality_rank": 2,
+      "single_count": 36,
+      "directed_barrier_count": 0,
+      "random_count": 2,
+      "D0_single_count": 0,
+      "legal_double_neighbors": 590
+    },
+    {
+      "anchor": 2,
+      "id": "new20261021_1443",
+      "A": "UUUGC",
+      "gap": 0.06020355224609375,
+      "quality_rank": 190,
+      "single_count": 36,
+      "directed_barrier_count": 2,
+      "random_count": 2,
+      "D0_single_count": 0,
+      "legal_double_neighbors": 592
+    },
+    {
+      "anchor": 3,
+      "id": "new20261021_0424",
+      "A": "AAACA",
+      "gap": 0.1678009033203125,
+      "quality_rank": 64,
+      "single_count": 36,
+      "directed_barrier_count": 2,
+      "random_count": 2,
+      "D0_single_count": 0,
+      "legal_double_neighbors": 594
+    },
+    {
+      "anchor": 4,
+      "id": "new20261021_0611",
+      "A": "ACCCG",
+      "gap": 0.21490478515625,
+      "quality_rank": 5,
+      "single_count": 36,
+      "directed_barrier_count": 2,
+      "random_count": 2,
+      "D0_single_count": 0,
+      "legal_double_neighbors": 592
+    },
+    {
+      "anchor": 5,
+      "id": "new20261021_0303",
+      "A": "AAAAU",
+      "gap": 0.044208526611328125,
+      "quality_rank": 146,
+      "single_count": 36,
+      "directed_barrier_count": 2,
+      "random_count": 2,
+      "D0_single_count": 0,
+      "legal_double_neighbors": 593
+    }
+  ],
+  "minimum_anchor_distance": 6,
+  "quotas": {
+    "R": 100,
+    "G": 400,
+    "M": 167,
+    "C": 333
+  },
+  "mechanism_ownership": {
+    "M": 167,
+    "G": 33
+  },
+  "coverage": {
+    "families": 58,
+    "rows": 174,
+    "C_seen_A": 159,
+    "C_unseen_A": 174
+  },
+  "pool": {
+    "unique": 104162,
+    "source_occurrences": 118073,
+    "excluded_occurrences": {
+      "D0_single": 268,
+      "observed_A_cross_B": 2004,
+      "anchor_double": 9
+    }
+  },
+  "calls": {
+    "model_loads_attempted": 1,
+    "model_loads_completed": 1,
+    "contexts_attempted": 1,
+    "contexts_completed": 1,
+    "predicts_attempted": 417,
+    "predicts_returned": 417,
+    "predicts_completed": 417,
+    "views_charged": 3336,
+    "views_completed": 3336
+  },
+  "block_counts": {
+    "D0": 8,
+    "P0": 397,
+    "extension": 11,
+    "R": 1
+  },
+  "max_view_mean_error": 0.0,
+  "costs": {
+    "whole_tree_wall_seconds": 311.75340270996094,
+    "known_CPU_subtotal_seconds": 324.347045665,
+    "whole_tree_CPU_seconds": null,
+    "prediction_wall_seconds": 237.45196048449725,
+    "prediction_CPU_seconds": 237.39729931099967,
+    "CUDA_ms": 202105.53372192383
+  },
+  "protocol_binding_gap": {
+    "missing_fingerprint": false,
+    "entrypoint_has_resume": false,
+    "entrypoint_has_ingest": false,
+    "protocol": "PENDING_PROTOCOL"
+  },
+  "wall_seconds": 11.39601182937622,
+  "CPU_seconds": 10.5
+}

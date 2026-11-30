@@ -1,0 +1,27 @@
+{
+  "status": "RESERVED_NOT_AUTHORIZED",
+  "runnable": false,
+  "dataset_id": "fad_latest_20261021",
+  "plan": "configs/experiments/tabpfn_round12_20261025/frozen_plan.json",
+  "phase": "development_random",
+  "split": {
+    "seed_start": 131001,
+    "seed_count": 30,
+    "method": "train_test_split(test_size=0.2,random_state=outer_seed)",
+    "n_train": 1603,
+    "n_test": 401
+  },
+  "output_arms": [
+    "T_PFN_P12",
+    "T_PFN_C12",
+    "T_TABICL",
+    "B_XGB",
+    "B_CAT",
+    "B_RF",
+    "B_FUSION"
+  ],
+  "expected_output_cells": 210,
+  "future_runner": "scripts/run_experiment.py",
+  "future_entrypoint": "scripts/reproduction/tabpfn_round12_20261025/benchmark.py",
+  "future_run_id": "tabpfn_round12_20261025_development_random"
+}

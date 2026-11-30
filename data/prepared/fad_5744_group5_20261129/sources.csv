@@ -1,0 +1,6 @@
+﻿source,rows,A_families,B_families,gbsa_mean,gbsa_std,path
+D0,2004,24,1885,-52.25911626960731,6.034164094151452,data/latest_20261021/dataset.csv
+N,900,601,869,-52.552588460766934,6.0682417703393545,data/experiments/real_label_gain_20261109/N.csv
+S,379,320,374,-52.584062024236154,6.295078717940339,data/experiments/real_label_gain_20261109/S.csv
+R,100,93,100,-52.705289693225204,5.893757998533217,data/measurement_returns/v2_20261109/sealed_R/returned_100.csv
+G5,2361,26,2224,-53.12804116969914,5.977028554680877,data/measurement_returns/group5_20261123/new_unique_2361.csv

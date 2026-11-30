@@ -1,0 +1,10 @@
+{
+  "data/active_dataset.json": "8a6e635b564834bdc801d6794ff8a401274d8f375d1972063b1a0dfe98f10cc1",
+  "data/registry.csv": "da49b2f1c669bf005f62dda9990840845344dde2646ba09122626af3689c3e83",
+  "data/latest_20261021/dataset.csv": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+  "data/measurement_returns/v2_20261109/nonR/returned_900.csv": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+  "data/measurement_returns/facs_supplement_20261109/new_unique_379.csv": "4d87a3365dd9dc1ec20e97b321be1b226353ddc276feb74733f152162f8a4ecd",
+  "data/prepared/fad_2904_v2_20261109/dataset.csv": "e269accea9e6536b84ee5bc701c49cdd197025c79298bd0c2556ca5b11a52192",
+  "data/prepared/fad_3283_v2_facs_20261109/dataset.csv": "055299fc4262589372e9d3aa984a7f15cefd916827a3d85c244be95f723b24b9",
+  "data/latest_20261021/pending_candidates_1000_predict_gain_v2_20261031.csv": "4122333da33248743797159470a99ad5cae9de22577ea3e74fe03325ca787464"
+}

@@ -1,0 +1,21 @@
+{
+  "CPU_tests": {
+    "success": true,
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "model_calls_added": 0,
+    "R_truth_read": false,
+    "details": "test_R_truth_file_rejected (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_actual_device_limit (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_budget_and_deadline (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_duplicate_and_scaffold_rejected (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_frozen_real_identity_inputs_and_all_splits (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_legal_data_and_missing_dock (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_nonfinite_training_label_rejected (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_one_hot_excludes_measurement_columns (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_query_leakage_stops_before_fit (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\ntest_split_and_arm_isolation (scripts.reproduction.real_label_gain_20261109.cpu_tests.Rules) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.482s\n\nOK\n"
+  },
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  },
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 32095, 0\n",
+  "model_calls_added": 0
+}

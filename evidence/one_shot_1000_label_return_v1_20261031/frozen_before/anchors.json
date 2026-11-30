@@ -1,0 +1,67 @@
+[
+  {
+    "code": "ACCCUGAGGUGC",
+    "candidate_id": "new20261021_0706",
+    "gbsa": -70.8641240302895,
+    "pred_gbsa": -63.48996353149414,
+    "gap": 0.3200340270996094,
+    "top10": true,
+    "known_better_single_ids": [],
+    "tier": 1,
+    "anchor_index": 1,
+    "new_A_at_selection": true,
+    "minimum_distance_at_selection": null
+  },
+  {
+    "code": "UUUGCUUAGUUA",
+    "candidate_id": "new20261021_1443",
+    "gbsa": -59.4425245282,
+    "pred_gbsa": -53.52967834472656,
+    "gap": 0.06020355224609375,
+    "top10": true,
+    "known_better_single_ids": [],
+    "tier": 1,
+    "anchor_index": 2,
+    "new_A_at_selection": true,
+    "minimum_distance_at_selection": 10
+  },
+  {
+    "code": "AAACAGAUUCAU",
+    "candidate_id": "new20261021_0424",
+    "gbsa": -62.4588552764326,
+    "pred_gbsa": -59.32488250732422,
+    "gap": 0.1678009033203125,
+    "top10": true,
+    "known_better_single_ids": [],
+    "tier": 1,
+    "anchor_index": 3,
+    "new_A_at_selection": true,
+    "minimum_distance_at_selection": 8
+  },
+  {
+    "code": "ACCCGGAAAGAG",
+    "candidate_id": "new20261021_0611",
+    "gbsa": -68.4014748879563,
+    "pred_gbsa": -61.818931579589844,
+    "gap": 0.21490478515625,
+    "top10": true,
+    "known_better_single_ids": [],
+    "tier": 1,
+    "anchor_index": 4,
+    "new_A_at_selection": true,
+    "minimum_distance_at_selection": 6
+  },
+  {
+    "code": "AAAAUCAAGCGU",
+    "candidate_id": "new20261021_0303",
+    "gbsa": -60.222140986687,
+    "pred_gbsa": -58.40182876586914,
+    "gap": 0.044208526611328125,
+    "top10": true,
+    "known_better_single_ids": [],
+    "tier": 1,
+    "anchor_index": 5,
+    "new_A_at_selection": true,
+    "minimum_distance_at_selection": 6
+  }
+]

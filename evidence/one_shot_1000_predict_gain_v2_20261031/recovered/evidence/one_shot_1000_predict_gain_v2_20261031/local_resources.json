@@ -1,0 +1,7 @@
+{
+  "observed_unix": 1793460206.6040926,
+  "CPU_logical": 8,
+  "available_RAM_GiB": 5.288051605224609,
+  "disk_free_GiB": 7.309715270996094,
+  "GPU_execution": "remote frozen Linux environment"
+}

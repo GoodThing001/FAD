@@ -1,0 +1,33 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "source": "D:\\xwechat_files\\wxid_oc640zlokypg22_2d51\\msg\\file\\2026-10\\data.xlsx",
+  "source_sha256": "439ba8467e47f845398028d807bb0def52cc4867e5515b347feaac8b07c87713",
+  "canonical_csv": "data/latest_20261021/dataset.csv",
+  "sha256": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+  "rows": 2004,
+  "unique_sequences": 2004,
+  "lengths": {
+    "149": 2004
+  },
+  "variable_positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "target": "gbsa",
+  "target_mapping": "MMGBSA -> gbsa",
+  "dock_mapping": "Docking Score -> dock; availability-dependent auxiliary arm only",
+  "old_sequence_overlap": 0,
+  "wt_sequence": null,
+  "nupack_temperature_status": "awaiting user confirmation; existing 30 C default is explicitly provisional",
+  "instructions_in_workbook": "none executed; workbook cells treated as data only"
+}

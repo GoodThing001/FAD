@@ -1,0 +1,28 @@
+{
+  "previous_authorized_workspace": "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1",
+  "same_existing_inputs": true,
+  "files": [
+    {
+      "source": "D0",
+      "existing_path": "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/data/latest_20261021/dataset.csv",
+      "exists": true,
+      "bytes": 396333,
+      "matches_frozen_input": true
+    },
+    {
+      "source": "N",
+      "existing_path": "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/data/experiments/real_label_gain_20261109/N.csv",
+      "exists": true,
+      "bytes": 176253,
+      "matches_frozen_input": true
+    },
+    {
+      "source": "R",
+      "existing_path": "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/data/experiments/real_label_gain_20261109/R_identities.csv",
+      "exists": true,
+      "bytes": 18031,
+      "matches_frozen_input": true
+    }
+  ],
+  "new_destination_exists": false
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "slide": 2,
+    "title": "新旧数据集对比：模板、位点与样本空间",
+    "source": "数据来源：data/latest_20261021/dataset.csv、reference.json；归档data/archive/retired_20261021/proxy2000_v2/fad_proxy2000_v2_full.csv；docs/项目记录/02_数据与参考/新旧数据突变位点核对_20261021.md。旧数据仅作描述比较，不参加当前训练。"
+  },
+  {
+    "slide": 3,
+    "title": "新旧数据集对比：评分分布",
+    "source": "由两张保存的数据表直接计算。每个数据集的直方图计数除以该表行数和分箱宽度，显示概率密度；连线仅连接分箱中心。GBSA分箱宽5，Dock分箱宽0.5。不同体系的绝对分值分布不能解释为同一RNA改造前后的配对效果。Dock仅作描述，不作为当前代理输入。"
+  },
+  {
+    "slide": 4,
+    "title": "新旧数据集对比：逐位点碱基频率",
+    "source": "逐碱基计数来自 docs/汇报/新数据集完整汇总_20261027/tables/23_25个变化坐标逐碱基计数.csv。旧表分母2000、新表分母2004。新115位G=1/2004。坐标为各自完整序列的1-based坐标，不表示新旧同源对齐。"
+  },
+  {
+    "slide": 5,
+    "title": "代理模型优化：方法与来源",
+    "source": "XGBoost: Chen & Guestrin, KDD 2016, https://arxiv.org/abs/1603.02754 。CatBoost: Prokhorenkova et al., NeurIPS 2018, https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html 。Random Forests: Breiman, Machine Learning 2001, https://doi.org/10.1023/A:1010933404324 。RNA-FM: Chen et al. 2022 preprint https://arxiv.org/abs/2204.00300 ; https://github.com/ml4bio/RNA-FM 。TabICLv2: Qu et al., ICML 2026 https://proceedings.mlr.press/v306/qu26a.html 。TabPFN-v2: Hollmann et al., Nature 2025 https://www.nature.com/articles/s41586-024-08328-6 。各方法数字来自本项目保存结果，不引用论文基准代替项目结果。"
+  },
+  {
+    "slide": 6,
+    "title": "代理模型优化：三阶段指标概览",
+    "source": "来源：brief_tables/01_三个阶段代表结果.csv。树融合随机100确认，RNA-FM与TabICL随机各30开发，片段分组各30开发。不同批次不是配对比较。Top10%=真实最低ceil(0.1n)召回；Best10 regret=预测最低10条中最低真实gbsa减测试集最低gbsa。"
+  },
+  {
+    "slide": 7,
+    "title": "代理模型优化：新数据树模型基线",
+    "source": "reports/dataset_refresh_20261021/final_20261024/main_confirmation_and_motif.json 。融合100随机种子平均0.4904755658，bootstrap95%CI[0.4845347691,0.4965711836]。相对RF/P配对+0.0127529526，95%CI[0.0098944050,0.0155736792]，81/0/19。相对每种子最好单模型−0.0011125，不能宣称融合超过每次最佳单模型。P=位置、K=短词、E=互作特征。"
+  },
+  {
+    "slide": 8,
+    "title": "代理模型优化：RNA-FM冻结表示探索",
+    "source": "docs/汇报/02_各轮实验/第九轮/第九轮冻结RNA预训练表示与条件收益实验报告_20261025.md；reports/rnafm_round9_20261025/development_mean_metrics.csv。RNA-FM第12层640维/位点，12位拼接7680维，训练内部PCA64与岭回归，三折选lambda。编码器权重未更新。原始模型 https://arxiv.org/abs/2204.00300 。"
+  },
+  {
+    "slide": 9,
+    "title": "代理模型优化：TabICLv2与12位点输入",
+    "source": "TabICLv2来源：https://proceedings.mlr.press/v306/qu26a.html 和 https://github.com/soda-inria/tabicl 。本项目软件2.2.0，tabicl-regressor-v2-20260212.ckpt。P12=12×4=48，full149 one-hot=596；固定XGBoost两者逐预测一致。第十轮paired_results.csv随机TabICL-fusion+0.0100145568，97.5%区间[0.0062851482,0.0137644154]，27/0/3。"
+  },
+  {
+    "slide": 10,
+    "title": "代理模型优化：特征选组与原生微调",
+    "source": "reports/rna_round16_24h_r1_20261027/three_arm_per_seed.csv，随机与分组各30种子。T0 fixed，TF训练内附加特征选组，A0原生TabICL微调。当前配置未超过T0；不把未完成原逐列矩阵写为全部特征无效。"
+  },
+  {
+    "slide": 11,
+    "title": "代理模型评价：训练、验证与测试",
+    "source": "outer split：1603/401。RNA-FM common.py inner_splits为3折。round16 formal_fixed.py TF两次训练内划分。native_adapter.py A0随机训练内部10%验证，1442/161，选定权重后以全部D重建上下文。固定T0不调参/微调，不额外留验证。GroupShuffleSplit按第一片段分组，行数随组而变。"
+  },
+  {
+    "slide": 12,
+    "title": "训练样本量：固定48列特征的学习曲线",
+    "source": "reports/tabicl_label_coverage_20261027/learning_curve_summary.csv。随机与分组各30种子、5嵌套训练量，测试集各自固定；随机Full=1603，分组Full=1519–1699，mean1598。随机800→Full平均增量0.032463，95%区间[0.026783,0.038086]，30/0/0。分组增量0.020085，区间[0.004131,0.036487]。学习曲线已完成，不外推达到0.60所需样本量。"
+  },
+  {
+    "slide": 13,
+    "title": "训练目标探索：匹配MLP中的RankNet",
+    "source": "docs/汇报/02_各轮实验/第十四轮/第十四轮P12排序目标适配实验报告_20261026.md 及保存指标：MSE MLP0.441619，RankNet0.455765，同批固定TabICL0.510586。匹配容量、初始化、小批顺序、预算和有限选参规则。该实验未对TabICL直接使用RankNet。RankNet原始方法：Burges et al. Learning to Rank using Gradient Descent, ICML 2005。"
+  },
+  {
+    "slide": 14,
+    "title": "后续优化方向：优先级与双方分工",
+    "source": "基于现有保存结果提出的计划，周期是排期估计。生工已确认近期可提供与当前表同流程的MMGBSA。当前轮授权仅新数据贝叶斯选样离线比较，不启动新MMGBSA。新候选搜索既定条件仍为100种子确认平均Spearman>=0.60，尚未达到。"
+  },
+  {
+    "slide": 15,
+    "title": "后续优化依据：已有选样与反馈回放",
+    "source": "reports/surrogate_round6_20261024/confirmation_discovery_curve.csv：100种子，随机4.798，贪心0.760，配对收益4.037，95%CI[3.437,4.616]。reports/surrogate_round7_20261024/development_discovery_curve.csv：30种子，动态0.927，静态1.687，配对收益0.760，97.5%CI[0.185,1.355]。发现regret仅新增查询，相对固定P0最低真值。第六轮holdout Spearman差约−0.013。"
+  },
+  {
+    "slide": 16,
+    "title": "后续优化方向：贝叶斯选样离线比较",
+    "source": "计划来源：docs/汇报/新数据集完整汇总_20261027/Codex执行端_新数据贝叶斯选样离线比较_20261028.md。参考Kelvin et al., NAR2026 gkag145 https://pmc.ncbi.nlm.nih.gov/articles/PMC12956344/ 。本轮P12紧凑集成为机制适配，不是完整原论文预训练复现。未启动新MMGBSA。主比较K-E与K-T，收益为对照regret-K regret，校正97.5%配对区间。"
+  },
+  {
+    "slide": 17,
+    "title": "阶段结论与下一轮问题",
+    "source": "归纳自保存报告与本轮已授权离线计划。树融合确认0.4904755658；RNAFM冻结联合表示0.4725967544；同划分TabICL-fusion+0.01001456；最新T0开发0.5150811040。不同批次均值不可直接当作配对增益。尚无100种子确认>=0.60或2004条之外新MMGBSA发现证据。"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "status": "AUTHORIZED_BOUNDED_TECHNICAL_ONLY",
+  "task_start_utc": "2026-10-26T02:46:09Z",
+  "task_deadline_utc": "2026-10-26T04:46:09Z",
+  "task_wall_seconds_max": 7200,
+  "gpu_phase_wall_seconds_max": 900,
+  "gpu_processes_max": 1,
+  "cpu_workers_max": 2,
+  "B_PT_forward_max": 6,
+  "B_RND_forward_max": 6,
+  "checkpoint_loads_max": 1,
+  "random_initializations_max": 1,
+  "random_seed": 2026102632,
+  "batch_size": 1,
+  "tabicl_widths": [
+    48,
+    114
+  ],
+  "tabicl_contexts_max": 2,
+  "predict_per_context_max": 3,
+  "logical_views_max": 48,
+  "synthetic_rng_seed": 2026102633,
+  "train_rows": 1603,
+  "query_rows": 401,
+  "query_changes": [
+    "original",
+    "repeat",
+    "original + 0.125"
+  ],
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "official_commit": "43bc06de1088ed03ffd7de918ad4b2c2a3346a43",
+  "checkpoint": "ERNIE-RNA_pretrain.pt",
+  "encoder_dtype": "float32",
+  "source_dir": "external/ernie_round13_feasibility_20261026/ERNIE-RNA",
+  "weight_path": "external/ernie_round13_feasibility_20261026/ERNIE-RNA_pretrain.pt",
+  "formal_development_authorized": false
+}

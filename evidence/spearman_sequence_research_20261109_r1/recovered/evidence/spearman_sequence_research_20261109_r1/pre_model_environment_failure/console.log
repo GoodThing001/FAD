@@ -1,0 +1,14 @@
+[run] spearman_sequence_research_20261109_r1
+[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634
+[output] /home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/runs/spearman_sequence_research_20261109_r1
+Traceback (most recent call last):
+  File "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py", line 198, in <module>
+    main()
+  File "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py", line 185, in main
+    result = controller.execute()
+  File "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py", line 123, in execute
+    self.worker('synthetic',ARMS,[],'preflight')
+  File "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py", line 97, in worker
+    raise RuntimeError(f'{name}: worker exit {code}, {failure}. See {log.name}')
+RuntimeError: synthetic: worker exit 1, None. See synthetic.log
+[FAILED] return_code=1

@@ -1,0 +1,8 @@
+{
+  "time_unix": 1793686480.017809,
+  "OS": "Windows-11-10.0.26200-SP0",
+  "logical_CPU": 8,
+  "RAM_available_GiB": 3.4020042419433594,
+  "disk_free_GiB": 48.88492202758789,
+  "resource_detector": "native psutil/shutil"
+}

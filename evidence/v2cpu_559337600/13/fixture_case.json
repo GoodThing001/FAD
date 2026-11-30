@@ -1,0 +1,4 @@
+{
+  "test": "test_nonfinite_and_failed_placeholders_rejected",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

@@ -1,0 +1,20 @@
+{
+  "plan_id": "surrogate_round6_20261024",
+  "development_learning_run": "surrogate_round6_development_learning_20261024",
+  "development_replay_run": "surrogate_round6_development_replay_20261024",
+  "confirmation_run": "surrogate_round6_confirmation_greedy_20261024",
+  "all_prediction_and_query_audits": "PASS",
+  "selected_policy": "greedy",
+  "confirmation_100seed_mean_regret_benefit": 4.037223396562837,
+  "confirmation_100seed_ci95": [3.436553643697321, 4.615556847470675],
+  "confirmation_regret_win_tie_loss": [86, 6, 8],
+  "confirmation_pool_top10_recall_delta": 0.17985815602836885,
+  "confirmation_holdout_spearman_delta": -0.012912541980081085,
+  "confirmation_median_five_batch_cost_ratio": 1.3666818671455876,
+  "adopt_for_fixed_1403_pool_100_query_budget": true,
+  "fixed_surrogate_decision": "retain_fixed_XGB_P12_squarederror",
+  "fixed_fusion_decision": "retain_original_equal_rank_three_member_fusion",
+  "external_validation": false,
+  "summary": "reports/surrogate_round6_20261024/confirmation_summary.json",
+  "report": "docs/汇报/第六轮低标签学习曲线与有限池回放实验报告_20261024.md"
+}

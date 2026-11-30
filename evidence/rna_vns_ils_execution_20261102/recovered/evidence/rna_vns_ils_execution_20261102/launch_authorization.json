@@ -1,0 +1,14 @@
+{
+  "authorized_unix": 1793615674.6313088,
+  "GPU_uuid": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "budget": {
+    "loads": 1,
+    "contexts": 1,
+    "predicts": 599,
+    "views": 4792,
+    "model_hours": 6,
+    "task_hours": 24
+  },
+  "preserve_v2": true,
+  "measurement_submission": false
+}

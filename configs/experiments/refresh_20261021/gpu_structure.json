@@ -1,0 +1,21 @@
+{
+  "name": "refresh_gpu_structure",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/refresh_gpu_20261021.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "seeds": 30,
+    "seed-start": 21001,
+    "members": 5,
+    "epochs": 80,
+    "structure": true,
+    "features": "data/features/refresh_20261021/nupack.csv"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 60
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "test": "test_R_failure_locks_rebinding_without_reason_leak",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

@@ -1,0 +1,151 @@
+{
+  "time_unix": 1794284240.165538,
+  "markers": [
+    "DONE"
+  ],
+  "progress": {
+    "phase": "repeat",
+    "task": "A_GROUP",
+    "seed": 71310001,
+    "arm": "K_JENGA",
+    "counts": {
+      "pfn_context": 93,
+      "outer_predict": 278,
+      "pfn_predict": 93,
+      "pfn_view": 744,
+      "kernel_fit": 185,
+      "kernel_step": 37000
+    },
+    "time_unix": 1794284085.3553221
+  },
+  "controller_budget": {
+    "active_stage": null,
+    "completed_model_seconds": 5014.4392375946045
+  },
+  "budget_admission": {
+    "stage": "development",
+    "estimated_remaining_model_seconds": 5943.375423560501,
+    "remaining_model_seconds": 21264.238729953766,
+    "remaining_active_seconds": 28383.94766974449,
+    "reserve_seconds": 1800,
+    "per_task_arm_seconds": {
+      "OLD/P_B": 10.225047070998698,
+      "OLD/K_SITE": 26.222174981143326,
+      "OLD/K_JENGA": 18.47824320010841,
+      "NEW/P_B": 11.307742951903492,
+      "NEW/K_SITE": 24.999758745077997,
+      "NEW/K_JENGA": 25.24323902092874,
+      "A_GROUP/P_B": 6.751742146909237,
+      "A_GROUP/K_SITE": 19.168809312861413,
+      "A_GROUP/K_JENGA": 19.22602630406618
+    },
+    "measured_pilot_process_overhead_seconds": 6.7639610562473536,
+    "remaining_processes": 10,
+    "PASS": true
+  },
+  "decision": {
+    "phase": "development",
+    "gates": {
+      "K_JENGA": {
+        "eligible": false,
+        "checks": {
+          "old_mean": false,
+          "old_ci": false,
+          "old_wins": false,
+          "OLD_recall": false,
+          "OLD_regret": true,
+          "NEW_sp": false,
+          "NEW_recall": true,
+          "NEW_regret": true,
+          "A_GROUP_sp": false,
+          "A_GROUP_recall": true,
+          "A_GROUP_regret": true
+        },
+        "old_gain": -0.024784208632647242
+      }
+    },
+    "selected": null,
+    "saved_array_audit": "PASS",
+    "units": 270,
+    "development_review_seconds": 46.371369540225714,
+    "confirmation": null,
+    "status": "COMPLETE_NO_ELIGIBLE_CANDIDATE",
+    "confirmation_authorized": false,
+    "model_process_wall_seconds": 5014.4392375946045,
+    "active_elapsed_seconds": 5141.121225357056,
+    "model_calls_added_by_audit": 0,
+    "scientific_units": 270,
+    "cold_repeat_units": 9
+  },
+  "execution_complete": {
+    "phase": "development",
+    "gates": {
+      "K_JENGA": {
+        "eligible": false,
+        "checks": {
+          "old_mean": false,
+          "old_ci": false,
+          "old_wins": false,
+          "OLD_recall": false,
+          "OLD_regret": true,
+          "NEW_sp": false,
+          "NEW_recall": true,
+          "NEW_regret": true,
+          "A_GROUP_sp": false,
+          "A_GROUP_recall": true,
+          "A_GROUP_regret": true
+        },
+        "old_gain": -0.024784208632647242
+      }
+    },
+    "selected": null,
+    "saved_array_audit": "PASS",
+    "units": 270,
+    "development_review_seconds": 46.371369540225714,
+    "confirmation": null,
+    "status": "COMPLETE_NO_ELIGIBLE_CANDIDATE",
+    "confirmation_authorized": false,
+    "model_process_wall_seconds": 5014.4392375946045,
+    "active_elapsed_seconds": 5141.121225357056,
+    "model_calls_added_by_audit": 0,
+    "scientific_units": 270,
+    "cold_repeat_units": 9
+  },
+  "preflight_complete": {
+    "status": "PASS",
+    "counts": {
+      "pfn_context": 1,
+      "outer_predict": 15,
+      "pfn_predict": 5,
+      "pfn_view": 40,
+      "kernel_fit": 2,
+      "kernel_step": 40
+    }
+  },
+  "completed": {
+    "preflight": 3,
+    "development": 270,
+    "repeat": 9
+  },
+  "calls": {
+    "calls_preflight": {
+      "pfn_context": 1,
+      "outer_predict": 15,
+      "pfn_predict": 5,
+      "pfn_view": 40,
+      "kernel_fit": 2,
+      "kernel_step": 40
+    },
+    "calls_development": {
+      "pfn_context": 93,
+      "outer_predict": 279,
+      "pfn_predict": 93,
+      "pfn_view": 744,
+      "kernel_fit": 186,
+      "kernel_step": 37200
+    }
+  },
+  "console.log": "[run] spearman_jenga_20261110_r1\n[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634\n[output] /home/hzeng/project/FAD_SPEARMAN_JENGA_20261110_R1/runs/spearman_jenga_20261110_r1\n[DONE] return_code=0\n",
+  "cold_A_GROUP_K_JENGA.log": "[KeOps] Compiling cuda jit compiler engine ... \n[KeOps] Warning : There were warnings or errors :\n/usr/bin/ld: 找不到 -lnvrtc: 没有那个文件或目录\ncollect2: error: ld returned 1 exit status\n\nOK\n[pyKeOps] Compiling nvrtc binder for python ... \n[KeOps] Warning : There were warnings or errors :\n/usr/bin/ld: 找不到 -lnvrtc: 没有那个文件或目录\ncollect2: error: ld returned 1 exit status\n\nOK\n",
+  "running": false
+}

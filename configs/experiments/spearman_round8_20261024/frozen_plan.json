@@ -1,0 +1,114 @@
+{
+  "plan_id": "spearman_round8_20261024",
+  "status": "protocol_frozen_not_run",
+  "dataset_id": "fad_latest_20261021",
+  "data": "data/latest_20261021/dataset.csv",
+  "active_dataset": "data/active_dataset.json",
+  "reference": "data/latest_20261021/reference.json",
+  "target": "gbsa",
+  "target_direction": "lower_is_better",
+  "input_positions_1_based": [115, 116, 117, 118, 119, 133, 134, 135, 136, 137, 138, 139],
+  "output_namespace": "runs/spearman_round8_20261024",
+  "baseline_source": "evidence/refresh_20261021/reports/frozen_recipes.json",
+  "baselines": {
+    "B_XGB": "fixed XGB+P12, raw gbsa, squared error, 48 one-hot columns",
+    "B_FUSION": "equal mean of within-test-set normalized prediction ranks from fixed XGB+P12, CatBoost+PE, RF+PKE; no learned weights and no energy units"
+  },
+  "families": {
+    "G_GROUP": {
+      "question": "Do sparse groups of main nucleotide effects and explicit second-order effects improve rank prediction?",
+      "features": "12 design positions with A as reference: 36 main-effect columns and 66 groups of 9 pairwise interaction columns, 630 total",
+      "objective": "(1/(2n))*||y-b-X beta||_2^2 + lambda*sum_g(w_g*||beta_g||_2); intercept unpenalized; w_main=sqrt(3), w_pair=q*sqrt(9)",
+      "lambda_max": "after filtering training-constant columns and standardizing on the current training portion, max_g ||X_g^T(y-mean(y))||_2/(n*w_g); use the active columns in each group and its corresponding sqrt(group_size) weight",
+      "lambda_ratio_to_training_lambda_max": [0.01, 0.03, 0.1],
+      "pair_penalty_multiplier": [1, 2],
+      "candidate_count": 6,
+      "solver": "deterministic proximal gradient with backtracking, max 1500 iterations, relative objective tolerance 1e-6; nonconvergence is a failed cell, not a selected score"
+    },
+    "K_FRAG": {
+      "question": "Do the two design-fragment Hamming kernels capture useful nonlinear sequence similarity?",
+      "features": "only 5nt positions 115-119 and 7nt positions 133-139; no full-length or structural features",
+      "fragment_kernel": "K_j(x,z)=exp(-gamma*d_H(x_j,z_j)/length_j), j in {5,7}",
+      "kernel_combinations": {
+        "additive": "(K_5+K_7)/2",
+        "product": "K_5*K_7"
+      },
+      "gamma": [1, 3],
+      "ridge_lambda": [0.001, 0.01],
+      "candidate_count": 8,
+      "fit": "center y on the current training portion; solve (K+n*lambda*I)alpha=y-centered; add training mean at prediction"
+    },
+    "F_LOW_RANK": {
+      "question": "Can a low-rank second-order factorization model represent sparse nucleotide interactions more effectively than explicit groups?",
+      "features": "P12 48 binary one-hot columns; interactions are only between distinct sites because one-hot columns of one site cannot co-occur",
+      "prediction": "b+sum_j(w_j*x_j)+0.5*sum_f[(sum_j(V_jf*x_j))^2-sum_j(V_jf^2*x_j^2)]",
+      "rank": [4, 8],
+      "l2_weight": [0.001, 0.01],
+      "candidate_count": 4,
+      "fit": "training-only target standardization; minimize mean squared error + l2_weight*(||w||_2^2+||V||_F^2), with unpenalized intercept; Adam on CPU, learning rate 0.01, batch size 256, 200 epochs, one deterministic initialization and minibatch order per seed/config, no validation early stop"
+    }
+  },
+  "selection": {
+    "procedure": "one inner-selected model per family and outer split; do not choose the outer-test best grid point",
+    "inner_random": "3-fold KFold(shuffle=True, random_state=outer_seed+400000) on outer training indices",
+    "inner_motif": "3-fold GroupKFold on positions 115-119 within outer training indices",
+    "shared_inner_folds": true,
+    "criterion": "arithmetic mean of three inner-validation Spearman values",
+    "tie_rule": "grid order shown above; first setting wins if inner means differ by at most 1e-12",
+    "refit": "rebuild all training-dependent transformations and refit the chosen setting on full outer training data",
+    "preprocessing": "any constant-column filtering, scaling, target centering and lambda_max calculation use the current inner-training portion only; repeat on full outer training portion",
+    "outer_test_labels": "metrics only; never parameter selection, stopping or preprocessing"
+  },
+  "splits": {
+    "development_random": {"start": 91001, "count": 30, "method": "train_test_split(test_size=0.2, random_state=seed)"},
+    "development_motif": {"start": 93001, "count": 30, "method": "GroupShuffleSplit(test_size=0.2, random_state=seed), group=sequence[114:119]"},
+    "conditional_confirmation_random": {"start": 92001, "count": 100, "method": "same random split protocol; at most one promoted family"}
+  },
+  "evaluation": {
+    "primary_endpoint": "per-seed Spearman difference, family minus B_FUSION, on paired random outer test sets",
+    "primary_comparisons": ["G_GROUP-B_FUSION", "K_FRAG-B_FUSION", "F_LOW_RANK-B_FUSION"],
+    "multiplicity": "Bonferroni for three prespecified family comparisons: two-sided paired percentile-bootstrap 98.333333% CI each, 20000 seed-resamples, RNG 20261024",
+    "secondary_comparator": "B_XGB on exactly the same outer splits",
+    "ranking": "Spearman uses unrounded predictions; constant prediction gets Spearman 0",
+    "top_decision_ties": "round prediction score to 12 decimals, then canonical_index ascending; lower score is better",
+    "top10_recall": "intersection of lowest ceil(0.1*n_test) predicted and true test candidates divided by ceil(0.1*n_test)",
+    "best10_regret": "minimum true gbsa among 10 lowest predicted test candidates minus minimum true gbsa in the test set",
+    "distance_strata": "minimum 12-site Hamming distance to the outer training set: 1, 2, >=3; report a stratum only when at least 20 test candidates are present in that split",
+    "cost": "report sequence feature/kernel construction, inner search, outer refit and prediction separately; medians over paired seeds"
+  },
+  "development_promotion_gate": {
+    "random_mean_delta_spearman_vs_fusion_at_least": 0.005,
+    "random_adjusted_ci_lower_above": 0,
+    "random_win_fraction_vs_fusion_at_least": 0.6,
+    "random_mean_delta_spearman_vs_xgb_at_least": 0,
+    "random_top10_recall_delta_vs_fusion_at_least": -0.01,
+    "random_best10_regret_increase_vs_fusion_at_most": 0.5,
+    "motif_mean_delta_spearman_vs_fusion_at_least": -0.01,
+    "motif_top10_recall_delta_vs_fusion_at_least": -0.02,
+    "motif_best10_regret_increase_vs_fusion_at_most": 1.0,
+    "median_total_cost_ratio_vs_fusion_at_most": 4,
+    "median_batch_prediction_seconds_for_test_fold_at_most": 2
+  },
+  "promotion": "Among families passing every development gate, confirm only the family with greatest random mean paired Spearman gain; exact ties choose lower random median total cost, then G_GROUP, K_FRAG, F_LOW_RANK. If none pass, stop without more candidate search.",
+  "confirmation_gate": "On 100 new random paired seeds repeat the complete inner-selection and outer-refit procedure; adopt only if mean Spearman gain vs B_FUSION >=0.005 and its paired 95% percentile-bootstrap CI lower >0, with the same random top10, regret and cost limits. Otherwise retain B_XGB and B_FUSION.",
+  "budget": {
+    "development_outer_splits": 60,
+    "inner_fits_per_outer_split_max": 54,
+    "development_inner_fits_max": 3240,
+    "conditional_confirmation_outer_splits_max": 100,
+    "conditional_confirmation_inner_fits_max": 2400,
+    "training_workers_max": 7,
+    "model_threads_per_worker": 1,
+    "formal_server_run": "load check first; Linux nohup and per-seed/per-family checkpoints; launch only through scripts/run_experiment.py",
+    "preflight": "contract checks and one smoke split with metrics hidden from recipe or threshold changes",
+    "budget_stop": "if resources cannot complete the frozen grid, preserve checkpoints and stop for a separately reviewed plan; do not prune the grid by observed outcomes"
+  },
+  "stop_rule": "No candidate beyond the three named families, no XGB parameter expansion, no test-set selection, no 100-seed confirmation without passing all development gates.",
+  "future_separate_stages": [
+    "Frozen RNA pretrained representation and its conditional gain over P12, under a later separately frozen protocol",
+    "Fold-internal fusion only after an effective new member is confirmed"
+  ],
+  "excluded_inputs": ["dock", "gbsa as an input", "label", "target-derived columns", "old 141nt features or checkpoints"],
+  "external_validation": false,
+  "repeated_label_ceiling_established": false
+}

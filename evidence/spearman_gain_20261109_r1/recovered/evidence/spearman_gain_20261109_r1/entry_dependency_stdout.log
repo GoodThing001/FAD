@@ -1,0 +1,14 @@
+[run] spearman_gain_20261109_r1
+[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634
+[output] /home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/runs/spearman_gain_20261109_r1
+Traceback (most recent call last):
+  File "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/entrypoint.py", line 20, in <module>
+    from scripts.reproduction.spearman_gain_20261109_r1.worker import unit_folder
+  File "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/worker.py", line 15, in <module>
+    from scripts.reproduction.tabicl_round10_20261025.model import Recorder
+  File "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/tabicl_round10_20261025/model.py", line 13, in <module>
+    from .common import ROOT,plan
+  File "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/tabicl_round10_20261025/common.py", line 10, in <module>
+    from scripts.reproduction.rnafm_round9_20261025.common import metrics,outer_split,save_csv,save_json
+ModuleNotFoundError: No module named 'scripts.reproduction.rnafm_round9_20261025'
+[FAILED] return_code=1

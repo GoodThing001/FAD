@@ -1,0 +1,34 @@
+{
+  "pid": 3333053,
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "-B",
+    "scripts/run_experiment.py",
+    "configs/experiments/rna_vns_ils_20261102/audit_finish_cpu.json",
+    "--run-id",
+    "rna_vns_ils_1000_20261102_cpu_finalize"
+  ],
+  "started_unix": 1793621248.4715154,
+  "model_calls_added": 0,
+  "GPU_visible_devices": "",
+  "self_test_audit": {
+    "status": "PASS_INDEPENDENT_CPU_FIXTURE_AUDIT",
+    "fixture_only": true,
+    "candidates": 1000,
+    "R_count": 100,
+    "nonR_count": 900,
+    "mechanism_relations": 400,
+    "logical_nominations": 400,
+    "search_query_rows_checked": 20480,
+    "coverage_rows_reselected": 367,
+    "development_confirmation_queries_checked": 0,
+    "production_validator_imports": false,
+    "real_labels_received": 0,
+    "R_truth_reads": 0,
+    "CPU_seconds": 20.380101010999997,
+    "wall_seconds": 20.388350777793676,
+    "geometry_cache": "pure word/number/distance/neighborhood/cell; validation rules unchanged",
+    "model_calls_added": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "pid": 2119713,
+  "launch_unix": 1794221250.1627269,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1",
+  "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "other_GPU_processes": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 2118940, 792\n",
+  "available_MiB": "31295",
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/run_experiment.py",
+    "configs/experiments/spearman_sequence_research_20261109_r1/execute.json",
+    "--run-id",
+    "spearman_sequence_research_20261109_r1"
+  ]
+}

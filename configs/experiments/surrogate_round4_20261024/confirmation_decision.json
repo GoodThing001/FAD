@@ -1,0 +1,15 @@
+{
+  "applies_only_if_development_gate_passes": true,
+  "confirmation_seeds": "52001-52100",
+  "confirmation_procedure": "repeat all 12 candidate fits on the same three training-internal folds per outer seed, then full-outer-training refit",
+  "adopt_tuned_xgb_if": {
+    "mean_paired_delta_spearman_at_least": 0.005,
+    "bonferroni_adjusted_ci97_5_lower_above": 0,
+    "win_fraction_at_least": 0.6,
+    "top10_recall_delta_at_least": -0.01,
+    "best10_regret_increase_at_most": 0.5
+  },
+  "adopt_replacement_fusion_if": "tuned XGB is adopted and F_T-F_EQ independently satisfies the same confirmation thresholds",
+  "otherwise": "retain the corresponding fixed model or fixed equal-rank fusion",
+  "cost_rule": "report the full inner search burden even if predictions are shared across model and fusion comparisons"
+}

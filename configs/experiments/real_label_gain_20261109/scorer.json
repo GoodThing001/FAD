@@ -1,0 +1,59 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "TabICL": {
+    "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+    "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+    "inference_kwargs": {
+      "use_amp": false,
+      "use_fa3": false,
+      "kv_cache": false,
+      "batch_size": 1,
+      "offload_mode": false,
+      "n_jobs": 1,
+      "inference_config": {
+        "COL_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ROW_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ICL_CONFIG": {
+          "safety_factor": 0.25
+        }
+      }
+    },
+    "numeric_environment": {
+      "torch": "2.9.1+cu130",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "einops": "0.8.1"
+    }
+  },
+  "seed": 20261030,
+  "feature": "P12",
+  "positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "width": 48,
+  "source_frozen_plan": "configs/experiments/tabpfn35_vs_tabicl_greedy_20261029/frozen_plan.json",
+  "tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "user_instruction": "我的核心目标还是提高代理模型的预测能力。请先用现有2004条数据做同预算、无泄漏的离线回放，比较v2和这套VNS/ILS选样对预测能力的增益，再建议最终测哪1000条。保留现有名单，先不提交测量。",
+  "limits": {
+    "model_loads_attempted": 1,
+    "contexts_attempted": 800,
+    "predicts_attempted": 18610,
+    "views_charged": 148880
+  },
+  "model_process_wall_seconds": 21600,
+  "task_calendar_seconds": 86400,
+  "measurement_submissions": 0,
+  "real_label_intakes": 0,
+  "preserve_existing_lists": true,
+  "automatic_retry": false
+}

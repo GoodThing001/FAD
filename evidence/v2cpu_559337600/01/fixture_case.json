@@ -1,0 +1,4 @@
+{
+  "test": "test_bad_mixed_file_is_atomic_and_errors_redacted",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

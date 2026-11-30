@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_EXISTING_RECORD_RECOVERY",
+  "archive_bytes": 1130545919,
+  "archive_entries": 52356,
+  "download_wall_seconds": 60.072420835494995,
+  "extract_wall_seconds": 80.16904211044312,
+  "completed_seeds": 30,
+  "original_runner_FAILED_preserved": true,
+  "new_model_calls": 0,
+  "source_remote": "/tmp/bo_pool_refresh_20261028_saved_records.tar.gz",
+  "extracted_to": "evidence\\bo_pool_refresh_20261028\\remote_archive_delivery_20261028"
+}

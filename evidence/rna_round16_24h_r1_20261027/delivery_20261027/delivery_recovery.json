@@ -1,0 +1,14 @@
+{
+  "phase": "delivery",
+  "status": "COMPLETE_RECOVERY",
+  "started_unix": 1793095294.8699124,
+  "time_unix": 1793095345.2979515,
+  "completed_files": 981,
+  "selected_files": 981,
+  "verified_size_bytes": 310467764,
+  "total_selected_bytes": 310467764,
+  "skipped_existing_files": 0,
+  "last_file": "docs/\u6c47\u62a5/\u7b2c\u5341\u516d\u8f6eRNA\u7279\u5f81\u4e0eTabICL\u9002\u914d_24\u5c0f\u65f6\u7cbe\u7b80\u5b9e\u9a8c\u62a5\u544a_20261027.md",
+  "model_calls": 0,
+  "elapsed_seconds": 50.429039001464844
+}

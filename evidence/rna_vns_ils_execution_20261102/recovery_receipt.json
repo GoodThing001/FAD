@@ -1,0 +1,7 @@
+{
+  "archive": "D:\\PyCharm_\\FAD_clean\\evidence\\rna_vns_ils_execution_20261102\\delivery.tar.gz",
+  "files": 17415,
+  "transfer_and_extract_wall_seconds": 71.73995399475098,
+  "local_self_CPU_seconds": 50.125,
+  "model_calls_added": 0
+}

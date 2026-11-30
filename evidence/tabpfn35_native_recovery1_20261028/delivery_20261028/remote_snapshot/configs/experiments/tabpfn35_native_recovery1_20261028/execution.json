@@ -1,0 +1,10 @@
+{
+  "name": "tabpfn35_native_recovery1_20261028",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/tabpfn35_native_recovery1_20261028/launch.py",
+  "supports_log_dir": true,
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 180
+  }
+}

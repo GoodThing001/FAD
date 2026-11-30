@@ -1,0 +1,8 @@
+[
+  {
+    "seed": 2026111029,
+    "phase": "group",
+    "train_rows": 1622,
+    "reason": "infeasible_or_previously_registered_holdout"
+  }
+]

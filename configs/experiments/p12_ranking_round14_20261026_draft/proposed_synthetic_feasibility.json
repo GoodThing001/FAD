@@ -1,0 +1,46 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "execution_authorized": false,
+  "real_gbsa_read_or_score": false,
+  "synthetic_input": "Generate 2004 rows of independent 12-site ACGU one-hot using numpy.default_rng(202610261401); synthetic labels from independent standard_normal RNG 202610261402. Use first1603/last401 by row order, not a new real split.",
+  "model_fits": 4,
+  "fit_cells": [
+    "M primary",
+    "R primary",
+    "M identical repeat",
+    "R identical repeat"
+  ],
+  "grid_setting": "C0 only; no score-based changes to formal grid",
+  "updates_each": 1200,
+  "batch_size": 128,
+  "predict_calls_max": 12,
+  "predicts_per_fit": [
+    "401 synthetic queries",
+    "one synthetic query",
+    "changed synthetic query values"
+  ],
+  "training_forward_calls_max": 4800,
+  "inference_forward_calls_max": 12,
+  "training_row_exposures_max": 614400,
+  "loss_only_autograd_checks_max": 8,
+  "TabICL_contexts": 0,
+  "tree_fits": 0,
+  "wall_seconds_max": 2700,
+  "GPU_model_stage_seconds_max": 900,
+  "GPU_processes_max": 1,
+  "CPU_aux_workers_max": 2,
+  "host_memory_GiB_cap": 16,
+  "VRAM_GiB_cap": 8,
+  "tests": [
+    "parameter count and fixed graph",
+    "tensor/array loss agreement, autograd direction, all-tie differentiable-zero path",
+    "same initial parameters, batches and dropout streams for M/R",
+    "train-only scalers/target statistics and query-label isolation",
+    "fixed updates, pair/exposure accounting, no pairwise repeated encoding",
+    "state roundtrip, deterministic replay, finite output",
+    "new process single/401 inference timing and cost record"
+  ],
+  "stop": "Any failure/call/time/memory cap stops; failed calls count; no automatic retry",
+  "result_use": "implementation and resource admission only; no synthetic score used for scientific selection",
+  "measurements": null
+}

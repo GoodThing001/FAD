@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "task": "spearman_pb_localrank_20261109_r1",
+  "numerical_complete": true,
+  "formal_predictions": 270,
+  "independent_audit": "PASS",
+  "archive_recovery": "RECOVERED",
+  "scientific_decision": "COMPLETE_NO_ELIGIBLE_CANDIDATE",
+  "eligible_candidates": [],
+  "conditional_confirmation": false,
+  "new_fits": 0,
+  "new_predictions": 0,
+  "R_truth_read": false,
+  "full_cold_cost": "NOT_DETERMINABLE",
+  "archive_bytes": 2286254418,
+  "report": "docs/汇报/P_B紧凑B片段关系与训练内秩目标比较报告_20261109.md",
+  "finished_utc": "2026-11-09T09:53:40.914921+00:00",
+  "verification": "local completion records, full paired result matrix, costs, archive size and report links"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "group5_final_20261129",
+  "dataset_id": "fad_5744_group5_20261129",
+  "entrypoint": "tools/run_group5_final_20261129.py",
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 420,
+    "expect_marker": "DONE",
+    "expect_exit_code": 0
+  }
+}

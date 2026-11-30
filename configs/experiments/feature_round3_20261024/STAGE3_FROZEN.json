@@ -1,0 +1,9 @@
+{
+  "selected_group_recipe": null,
+  "selected_fusion_recipe": null,
+  "confirmation_seeds": [],
+  "decision_sources": [
+    "reports/feature_round3_20261024/group_development_summary.json",
+    "reports/feature_round3_20261024/fusion_development_summary.json"
+  ]
+}

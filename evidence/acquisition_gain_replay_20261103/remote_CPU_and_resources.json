@@ -1,0 +1,26 @@
+{
+  "CPU_tests": {
+    "success": true,
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "CPU_seconds": 4.132005197,
+    "wall_seconds": 4.134305000305176,
+    "model_calls_added": 0,
+    "real_label_intakes": 0,
+    "measurement_submissions": 0,
+    "R_reveals": 0
+  },
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  },
+  "memory_available_GiB": 191.26410293579102,
+  "disk_free_GiB": 166.04122924804688,
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607 MiB, 11160 MiB, 98 %\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607 MiB, 12491 MiB, 36 %\n",
+  "model_calls_added": 0
+}

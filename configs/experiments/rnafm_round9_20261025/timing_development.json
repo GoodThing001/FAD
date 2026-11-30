@@ -1,0 +1,16 @@
+{
+  "name": "rnafm_round9_20261025_timing",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/rnafm_round9_20261025/timing.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "plan": "configs/experiments/rnafm_round9_20261025/frozen_plan.json",
+    "data": "data/latest_20261021/dataset.csv",
+    "benchmark-run": "rnafm_round9_20261025_development_random"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 60
+  }
+}

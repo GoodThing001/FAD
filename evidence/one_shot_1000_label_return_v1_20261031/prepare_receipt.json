@@ -1,0 +1,11 @@
+{
+  "command": "python -m scripts.reproduction.one_shot_1000_label_return_v1_20261031.cli prepare",
+  "exit_code": 0,
+  "process_start_to_receipt_wall_seconds": 0.22252225875854492,
+  "self_CPU_seconds_through_receipt": 0.1875,
+  "model_modules_loaded": [],
+  "model_calls_added": 0,
+  "real_measurement_ingest": 0,
+  "real_R_reveal": 0,
+  "measurement_submissions": 0
+}

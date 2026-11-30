@@ -1,0 +1,11 @@
+﻿recipe_id,role,workflow,input,raw_columns
+T,strong_control,fixed_TabICL_P12,P12,48
+A,primary_candidate,fixed_TabICL_P12_NucleicBERT_MLI,P12+A_PT,114
+B,primary_candidate,fixed_TabICL_P12_ERNIE_attention,P12+B_PT,114
+M_A_RND,mechanism_control,fixed_TabICL_P12_random_NucleicBERT_MLI,P12+A_RND,114
+M_B_RND,mechanism_control,fixed_TabICL_P12_random_ERNIE_attention,P12+B_RND,114
+M_B_PRIOR,mechanism_control,fixed_TabICL_P12_base_pair_prior,P12+raw_pair_prior,114
+B_XGB,reference,fixed_XGB_P12,P12,48
+B_CAT,fusion_member_reference,fixed_CatBoost_PE,PE,1652
+B_RF,fusion_member_reference,fixed_RF_PKE,PKE,1736
+B_FUSION,reference_derived,original_three_member_equal_rank_fusion,existing_three_predictions,

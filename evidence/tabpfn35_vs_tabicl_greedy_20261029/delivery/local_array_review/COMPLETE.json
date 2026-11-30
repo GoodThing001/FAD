@@ -1,0 +1,29 @@
+{
+  "status": "PASS_LOCAL_SAVED_TRAJECTORIES_METRICS_BOOTSTRAP_AND_COSTS",
+  "contexts": 466,
+  "prediction_projections": 802,
+  "main_paired_seeds": 30,
+  "repeat_paired_seeds": 3,
+  "repeat_checks": [
+    {
+      "seed": 191001,
+      "predictions_checked": 24,
+      "maximum_difference": 0.0
+    },
+    {
+      "seed": 191015,
+      "predictions_checked": 24,
+      "maximum_difference": 0.0
+    },
+    {
+      "seed": 191030,
+      "predictions_checked": 24,
+      "maximum_difference": 0.0
+    }
+  ],
+  "maximum_projected_eight_view_mean_error": 7.2479248046875e-05,
+  "full_native_probability_matrix_audit": "PASS remote independent_array_audit.json; full original arrays retained in local complete archive, not expanded in working projection",
+  "CPU_seconds": 9.90625,
+  "wall_seconds": 12.48047685623169,
+  "new_model_calls": 0
+}

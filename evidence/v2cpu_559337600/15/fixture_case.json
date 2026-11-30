@@ -1,0 +1,4 @@
+{
+  "test": "test_partial_R_spoof_flag_and_public_privacy",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

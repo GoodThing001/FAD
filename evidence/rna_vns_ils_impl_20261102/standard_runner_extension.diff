@@ -1,0 +1,26 @@
+--- before/scripts/run_experiment.py
++++ after/scripts/run_experiment.py
+@@ -424,6 +424,8 @@
+ 
+     config_path = run_dir / "config.json"
+     config = json.loads(config_path.read_text(encoding="utf-8"))
++    if config.get("entrypoint") == "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py":
++        raise ValueError("VNS_BATCH_LABEL_INTERFACE_NOT_ENABLED; protocol and label intake require a separate implementation")
+     if (config.get("name") == "one_shot_1000_predict_gain_v2_20261031"
+             and config.get("entrypoint") ==
+             "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py"):
+@@ -535,6 +537,14 @@
+     if not config_path.is_file():
+         raise FileNotFoundError(f"{run_dir} has no config.json; cannot resume safely")
+     config = json.loads(config_path.read_text(encoding="utf-8"))
++    if config.get("entrypoint") == "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py":
++        if ingest or pin:
++            print(json.dumps({"status": "REJECTED", "error": "VNS_BATCH_LABEL_INTERFACE_NOT_ENABLED"}))
++            return 2
++        parked = run_dir / "checkpoints/PARKED"
++        print(json.dumps({"status": "PARKED" if parked.exists() else "STOPPED_NO_AUTOMATIC_RETRY",
++                          "model_calls_added": 0, "regeneration": False}))
++        return 3 if parked.exists() else 2
+     if (config.get("name") == "one_shot_1000_predict_gain_v2_20261031"
+             and config.get("entrypoint") ==
+             "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py"):

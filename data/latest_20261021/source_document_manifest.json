@@ -1,0 +1,34 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "registered_on": "2026-10-21",
+  "current_original_workbook": {
+    "path": "data/latest_20261021/data.xlsx",
+    "source_path": "D:\\xwechat_files\\wxid_oc640zlokypg22_2d51\\msg\\file\\2026-10\\data.xlsx",
+    "bytes": 95281,
+    "sha256": "439ba8467e47f845398028d807bb0def52cc4867e5515b347feaac8b07c87713"
+  },
+  "current_description_document": {
+    "path": "data/latest_20261021/FMN核糖开关突变信息.docx",
+    "source_path": "D:\\xwechat_files\\wxid_oc640zlokypg22_2d51\\msg\\file\\2026-10\\FMN核糖开关突变信息.docx",
+    "bytes": 14598,
+    "sha256": "ef778aadff1321d72414dcc8b7e1923be744387c693211bb23812af9c2577958"
+  },
+  "canonical_csv": {
+    "path": "data/latest_20261021/dataset.csv",
+    "sha256": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634"
+  },
+  "frozen_import_workbook_alias": {
+    "path": "data/latest_20261021/source.xlsx",
+    "sha256": "439ba8467e47f845398028d807bb0def52cc4867e5515b347feaac8b07c87713"
+  },
+  "reference_metadata": "data/latest_20261021/reference.json",
+  "validation": {
+    "source_and_project_copies_identical": true,
+    "document_rna_length": 149,
+    "document_and_observed_positions_match": true,
+    "document_reference_matches_first_dataset_row": true,
+    "rows": 2004,
+    "unique_sequences": 2004
+  },
+  "document_contents_treated_as": "scientific source data; no document content executed as instructions"
+}

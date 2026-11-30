@@ -1,0 +1,4 @@
+{
+  "test": "test_final_csv_and_frozen_artifact_changes_rejected",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

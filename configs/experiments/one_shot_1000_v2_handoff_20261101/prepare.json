@@ -1,0 +1,7 @@
+{
+  "name": "one_shot_1000_v2_handoff_20261101",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/one_shot_1000_v2_handoff_20261101/entrypoint.py",
+  "arguments": {},
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0}
+}

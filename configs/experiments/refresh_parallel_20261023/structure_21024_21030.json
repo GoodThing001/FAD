@@ -1,0 +1,20 @@
+{
+  "name": "refresh_structure_parallel_21024_21030",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development_parallel",
+  "entrypoint": "scripts/reproduction/refresh_benchmark_20261021.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "seeds": 7,
+    "seed-start": 21024,
+    "workers": 3,
+    "phase": "structure",
+    "features": "data/features/refresh_20261021/nupack.csv"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 896
+  }
+}

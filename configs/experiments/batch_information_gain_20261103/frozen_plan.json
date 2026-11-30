@@ -1,0 +1,82 @@
+{
+  "tag": "batch_information_gain_20261103",
+  "created_unix": 1793686284.1289527,
+  "dataset_id": "fad_latest_20261021",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "initial_labels": 400,
+  "new_labels_each": 900,
+  "development": {
+    "seeds_each_phase": 30,
+    "methods": [
+      "v2_R",
+      "IVR",
+      "LCMD",
+      "greedy"
+    ],
+    "winner": "highest group paired mean among IVR/LCMD with group mean>0 and random mean>=-0.005; IVR first on tie; otherwise retain v2"
+  },
+  "confirmation": {
+    "seeds_each_phase": 100,
+    "methods": [
+      "v2_R",
+      "development_winner",
+      "greedy"
+    ],
+    "gate": {
+      "group_mean_min": 0.005,
+      "group_CI95_lower_gt": 0.0,
+      "random_CI95_lower_min": -0.005,
+      "MAE_RMSE_relative_CI95_upper_max_both_phases": 0.01
+    }
+  },
+  "same_budget": "900 historical labels; computation costs recorded separately",
+  "representation": {
+    "landmarks": 256,
+    "hamming_length": 3.0,
+    "response_length": 1.0,
+    "sequence_weight": 0.5,
+    "noise_variance": 0.1,
+    "eigenvalue_floor": 1e-10
+  },
+  "kernel": "0.5*exp(-Hamming/3)+0.5*exp(-0.5*((prediction_i-prediction_j)/std(y_L))^2)",
+  "representation_fit": "256 uniformly sampled landmarks from L union U; no H sequences or outcomes; label scale from L only",
+  "IVR": "greedy reference-average conditional variance reduction; reference=U in replay, independent Q8192 in generation",
+  "LCMD": "TP initialization with L; posterior-kernel largest SSE cluster then farthest candidate; ties by sorted code",
+  "scope": "Nyström kernel adaptation, not native TabICL posterior or NTK reproduction",
+  "bootstrap": {
+    "draws": 10000,
+    "unit": "paired outer split",
+    "population_limit": "resampling fixed historical data, not independent new experiments"
+  },
+  "generation": {
+    "pool_size": 32768,
+    "reference_size": 8192,
+    "seed": 2026110391,
+    "R100": "exact original v2 identities, excluded from selection/reference",
+    "training_candidates": 900,
+    "protocol_id": "PENDING_PROTOCOL",
+    "only_after_confirmation_and_audit": true
+  },
+  "limits": {
+    "model_loads_attempted": 1,
+    "contexts_attempted": 1101,
+    "predicts_attempted": 4166,
+    "views_charged": 33328
+  },
+  "model_process_wall_seconds": 43200,
+  "numeric_cutoff_seconds": 64800,
+  "task_calendar_seconds": 86400,
+  "audit_delivery_reserve_seconds": 21600,
+  "automatic_retry": false,
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "execution": {
+    "GPU_processes": 1,
+    "CPU_threads": 1,
+    "device": "RTX5090",
+    "GPU_memory": "min(80% total, free-2GiB), rounded down to .25GiB"
+  },
+  "preserve_v2": true,
+  "real_measurement_submission": false,
+  "real_label_intake": false,
+  "R_reveal": false
+}

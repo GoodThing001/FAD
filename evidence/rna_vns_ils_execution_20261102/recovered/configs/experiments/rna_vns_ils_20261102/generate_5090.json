@@ -1,0 +1,14 @@
+{
+  "name": "rna_vns_ils_1000_20261102",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py",
+  "arguments": {
+    "stage": "generate",
+    "identity-root": "/home/hzeng/project/FAD_REFRESH_20261021"
+  },
+  "acceptance": {
+    "expected_rows": 1,
+    "expect_marker": "PARKED",
+    "expect_exit_code": 3
+  }
+}

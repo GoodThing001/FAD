@@ -1,0 +1,23 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "status": "supplement_development_recovery",
+  "supports_log_dir": true,
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 1440
+  },
+  "name": "reference_development_recovery1",
+  "entrypoint": "scripts/reproduction/refresh_reference_recovery_20261021.py",
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "features": "data/features/refresh_20261021/nupack.csv",
+    "reference": "data/latest_20261021/reference.json",
+    "reference-features": "runs/refresh20261021_reference_features/metrics.csv",
+    "validation": "runs/refresh20261021_reference_features/reference_validation.json",
+    "seeds": 30,
+    "seed-start": 21001,
+    "workers": 1,
+    "resume-source": "runs/refresh20261021_reference_development"
+  }
+}

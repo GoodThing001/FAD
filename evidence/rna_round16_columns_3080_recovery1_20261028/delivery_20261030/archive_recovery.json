@@ -1,0 +1,14 @@
+{
+  "status": "ARCHIVE_RECOVERED_FROM_INVENTORY_FILES",
+  "archive": "C:\\Users\\mmc\\.codex\\visualizations\\2026\\10\\21\\01a15c07-d5f9-7d43-aadb-cb836c379edb\\research_archives\\rna_round16_columns_3080_recovery1_20261028\\rna_round16_columns_3080_recovery1_20261028_delivery_20261030_retransfer1_interface1.tar.gz",
+  "compressed_bytes": 3178868657,
+  "source_bytes": 4149384262,
+  "source_files": 369,
+  "local_wall_seconds": 3451.3456523999994,
+  "local_CPU_seconds": 392.609375,
+  "archive_remote_CPU_seconds": null,
+  "archive_and_transfer_overlap": false,
+  "new_model_calls": 0,
+  "original_partial_preserved": "C:\\Users\\mmc\\.codex\\visualizations\\2026\\10\\21\\01a15c07-d5f9-7d43-aadb-cb836c379edb\\research_archives\\rna_round16_columns_3080_recovery1_20261028\\rna_round16_columns_3080_recovery1_20261028_delivery_20261030.tar.gz.part",
+  "transport": "SSH_bridge_SFTP_prefetch"
+}

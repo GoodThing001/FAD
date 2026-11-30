@@ -1,0 +1,12 @@
+{
+  "status": "CPU_REVIEW_PROCESS_EXITED",
+  "output": "C:/Users/zh/project/FMN_R16_COLUMNS_20261027/evidence/rna_round16_columns_3080_recovery1_20261028/independent_delivery_review_r1_20261030",
+  "source": "review_fmn_round16_columns_delivery_20261030.py",
+  "prior_entry_record": "D:\\PyCharm_\\FAD_clean\\evidence\\rna_round16_columns_3080_recovery1_20261028\\delivery_20261030\\independent_review_status.json",
+  "prior_entry_audited_seeds": 0,
+  "prior_entry_CPU_seconds": null,
+  "new_model_calls": 0,
+  "return_code": 0,
+  "local_wall_seconds": 311.6043703999994,
+  "local_CPU_seconds": 0.40625
+}

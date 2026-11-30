@@ -1,0 +1,8 @@
+recipe_id,role,features,members,unit,promotable
+T_PFN_P12,energy_candidate,P12,T_PFN_P12,gbsa,True
+T_PFN_C12,energy_candidate,C12,T_PFN_C12,gbsa,True
+T_TABICL,energy_reference,P12,T_TABICL,gbsa,False
+B_XGB,energy_reference,P12,B_XGB,gbsa,False
+B_CAT,energy_reference,PE,B_CAT,gbsa,False
+B_RF,energy_reference,PKE,B_RF,gbsa,False
+B_FUSION,rank_reference,member ranks,B_XGB;B_CAT;B_RF,rank_score,False

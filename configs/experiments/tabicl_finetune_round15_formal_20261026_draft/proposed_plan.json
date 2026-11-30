@@ -1,0 +1,133 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NOT_EXECUTABLE",
+  "feasibility_dependency": "STOPPED_IMPLEMENTATION_BEFORE_MODEL_CALLS; successful bounded feasibility required before any formal authorization",
+  "dataset_id": "fad_latest_20261021",
+  "input": "48-column P12 only",
+  "target": "raw standalone gbsa minimization",
+  "candidate": "one native full-parameter pinball/MSE-early-stop TabICLv2 adaptation workflow",
+  "strong_control": "fixed TabICLv2+P12, same complete D and eight inference views",
+  "native_training": {
+    "epochs": 30,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "amp": false,
+    "use_lr_scheduler": true,
+    "warmup_proportion": 0.1,
+    "n_estimators_finetune": 2,
+    "n_estimators_validation": 2,
+    "n_estimators_inference": 8,
+    "max_data_size": 10000,
+    "finetune_ctx_query_ratio": 0.2,
+    "validation_split_ratio": 0.1,
+    "early_stopping": true,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "save_interval": 1,
+    "norm_methods": [
+      "none",
+      "power"
+    ],
+    "feat_shuffle_method": "latin",
+    "outlier_threshold": 4.0,
+    "freeze_col": false,
+    "freeze_row": false,
+    "freeze_icl": false,
+    "wandb_kwargs": null,
+    "eval_metric": "mse",
+    "allow_auto_download": false,
+    "device": "cuda:0",
+    "random_state": 202610261504,
+    "verbose": false
+  },
+  "inference": {
+    "use_amp": false,
+    "use_fa3": false,
+    "kv_cache": false,
+    "batch_size": 1,
+    "offload_mode": false,
+    "n_jobs": 1
+  },
+  "outer_splits": {
+    "random": 30,
+    "first_fragment_group": 30,
+    "seeds": "UNALLOCATED_NO_REAL_SPLITS_GENERATED"
+  },
+  "inner_validation": "random task: fixed 10% of outer training rows; group task: fixed 10% of first-fragment training groups; explicit F/V, selected checkpoint then full D context",
+  "call_inventory": {
+    "native_finetunes": 66,
+    "optimizer_updates_max": 1980,
+    "internal_contexts_max": 2046,
+    "internal_predicts_max": 2046,
+    "wrapper_F_contexts": 66,
+    "D_contexts": 186,
+    "external_predicts": 204,
+    "logical_prediction_views_max": 5724,
+    "training_meta_batch_forward_calls_max": 1980,
+    "training_logical_views_max": 3960,
+    "trees_fits": 0,
+    "RNA_forward_calls": 0
+  },
+  "budget_decomposition": {
+    "main_60": {
+      "native_finetunes": 60,
+      "updates_max": 1800,
+      "internal_validation_predicts_max": 1860,
+      "F_contexts": 60,
+      "D_candidate_contexts": 60,
+      "D_T_contexts": 60,
+      "D_zero_update_contexts": 60,
+      "candidate_predictions": 60,
+      "T_predictions": 60,
+      "zero_update_predictions": 60
+    },
+    "independent_repeat_6_predeclared_splits": {
+      "native_finetunes": 6,
+      "updates_max": 180,
+      "internal_validation_predicts_max": 186,
+      "F_contexts": 6,
+      "D_contexts": 6,
+      "predicts": 6
+    },
+    "saved_state_prediction_audits_6": {
+      "contexts": 0,
+      "predicts": 6
+    },
+    "timing_3_random_splits_candidate_and_T_each_single_and_401": {
+      "contexts": 0,
+      "predicts": 12
+    },
+    "no_model_array_audit": {
+      "new_forward_calls": 0
+    }
+  },
+  "primary_endpoint": "paired random Spearman adapted minus T",
+  "proposed_gates": {
+    "mean_delta_min": 0.005,
+    "paired_percentile_bootstrap_interval": 0.975,
+    "resamples": 20000,
+    "lower_bound_gt": 0,
+    "win_fraction_min": 0.6,
+    "random_top10_delta_min": -0.01,
+    "random_regret_increase_max": 0.5,
+    "group_spearman_delta_min": -0.01,
+    "group_top10_delta_min": -0.02,
+    "group_regret_increase_max": 1.0,
+    "all_audits_complete": true,
+    "median_seedwise_full_cold_candidate_over_T_max": 50,
+    "single_and_401_E2E_max_seconds": 60,
+    "confirmation_random_mean_spearman_min": 0.6
+  },
+  "resources_proposed": {
+    "single_GPU_model_process": 1,
+    "CPU_auxiliary_workers_max": 2,
+    "GPU_GiB": 16,
+    "host_GiB": 24,
+    "whole_batch_wall_cap": "TBD_AFTER_SUCCESSFUL_MEASUREMENT",
+    "GPU_stage_wall_cap": "TBD_AFTER_SUCCESSFUL_MEASUREMENT"
+  },
+  "time_cost_estimate": "UNKNOWN; no successful synthetic model calls to support extrapolation",
+  "formal_runs_authorized": false,
+  "confirmation_authorized": false,
+  "no_monitoring": true
+}

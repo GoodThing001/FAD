@@ -1,0 +1,4 @@
+{
+  "test": "test_old_preview_query_contract_rejected",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

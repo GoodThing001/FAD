@@ -1,0 +1,8 @@
+{
+  "wall_seconds": 830.8939926624298,
+  "bytes": 797292459,
+  "initial_resumed_bytes": 0,
+  "CPU_seconds": 19.84375,
+  "scope": "local bounded SFTP archive transfer after connection setup; includes reader and writer threads",
+  "new_model_calls": 0
+}

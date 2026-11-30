@@ -1,0 +1,10 @@
+{
+  "authorization": "User requested implementation and formal development only",
+  "frozen_original": "configs/experiments/tabicl_round10_20261025/frozen_plan.json",
+  "development_splits": 60,
+  "outputs": 300,
+  "confirmation_authorized": false,
+  "confirmation_qualification": "All frozen development gates and random mean Spearman >=0.60; report eligibility only",
+  "scheduled_monitoring": false,
+  "parameter_or_budget_changes": false
+}

@@ -1,0 +1,75 @@
+{
+  "dataset_id": "fad_5744_group5_20261129",
+  "rows": 5744,
+  "sources": [
+    {
+      "source": "D0",
+      "rows": 2004,
+      "A_families": 24,
+      "B_families": 1885,
+      "gbsa_mean": -52.25911626960731,
+      "gbsa_std": 6.034164094151452,
+      "path": "data/latest_20261021/dataset.csv"
+    },
+    {
+      "source": "N",
+      "rows": 900,
+      "A_families": 601,
+      "B_families": 869,
+      "gbsa_mean": -52.552588460766934,
+      "gbsa_std": 6.0682417703393545,
+      "path": "data/experiments/real_label_gain_20261109/N.csv"
+    },
+    {
+      "source": "S",
+      "rows": 379,
+      "A_families": 320,
+      "B_families": 374,
+      "gbsa_mean": -52.584062024236154,
+      "gbsa_std": 6.295078717940339,
+      "path": "data/experiments/real_label_gain_20261109/S.csv"
+    },
+    {
+      "source": "R",
+      "rows": 100,
+      "A_families": 93,
+      "B_families": 100,
+      "gbsa_mean": -52.705289693225204,
+      "gbsa_std": 5.893757998533217,
+      "path": "data/measurement_returns/v2_20261109/sealed_R/returned_100.csv"
+    },
+    {
+      "source": "G5",
+      "rows": 2361,
+      "A_families": 26,
+      "B_families": 2224,
+      "gbsa_mean": -53.12804116969914,
+      "gbsa_std": 5.977028554680877,
+      "path": "data/measurement_returns/group5_20261123/new_unique_2361.csv"
+    }
+  ],
+  "protocol_id": "FAD_D0_MMGBSA_COMPATIBLE_20261109",
+  "compatibility": "USER_CONFIRMED_20261129",
+  "R_status": "ordinary historical labelled data per current 20261124 research state; no external-test claim",
+  "sequence_length": 149,
+  "mutable_positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "target": "gbsa",
+  "source_workbook_identical_to_registered": true,
+  "new_measurements_ingested": 0,
+  "duplicate_sequences": 0,
+  "contradictory_labels": 0,
+  "active_pointer_changed": false
+}

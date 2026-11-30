@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "main_predictions": 270,
+  "cold_repeats": 9,
+  "synthetic_queries": 15,
+  "main_prediction_rows": 68766,
+  "metrics_checked": 1395,
+  "paired_comparisons_checked": 45,
+  "calls": {
+    "pfn_context": 94,
+    "outer_predict": 294,
+    "pfn_predict": 98,
+    "pfn_view": 784,
+    "kernel_fit": 188,
+    "kernel_step": 37240
+  },
+  "additional_fits": 0,
+  "additional_predictions": 0,
+  "R_truth_read": false,
+  "gate_checks": {
+    "old_mean": false,
+    "old_ci": false,
+    "old_wins": false,
+    "OLD_recall": false,
+    "OLD_regret": true,
+    "NEW_sp": false,
+    "NEW_recall": true,
+    "NEW_regret": true,
+    "A_GROUP_sp": false,
+    "A_GROUP_recall": true,
+    "A_GROUP_regret": true
+  },
+  "physical_model_process_wall_seconds": 5014.4392375946045,
+  "local_saved_record_review_wall_seconds": 2.2738319999771193,
+  "local_saved_record_review_CPU_seconds": 1.71875
+}

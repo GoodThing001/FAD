@@ -1,0 +1,4 @@
+{
+  "test": "test_export_and_freeze_do_not_read_R_store",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

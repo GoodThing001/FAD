@@ -1,0 +1,234 @@
+{
+  "sample_unix": 1794211075.5490825,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1",
+  "launch": {
+    "pid": 2102572,
+    "launch_unix": 1794209154.9308693,
+    "workspace": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1",
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "command": [
+      "nohup",
+      "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/run_experiment.py",
+      "configs/experiments/spearman_relations_20261109_r1/execute.json",
+      "--run-id",
+      "spearman_relations_20261109_r1"
+    ],
+    "frozen_started_unix": 1794208311.428,
+    "frozen_deadline_unix": 1794337911.428
+  },
+  "resource_admission": {
+    "sample_unix": 1794209154.9295506,
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "nvidia_smi": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 31295, 4\n",
+    "other_GPU_processes": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 2096538, 792\n",
+    "distinct_existing_GPU_PIDs": [
+      2096538
+    ],
+    "admitted_total_GPU_workers": 2,
+    "logical_cpus": 96,
+    "load": [
+      1.11376953125,
+      1.46044921875,
+      2.89404296875
+    ],
+    "free_RAM_bytes": 247383171072,
+    "free_disk_bytes": 43819409408,
+    "model_workers": 1,
+    "BLAS_threads": 1,
+    "allocator_cap_GiB": 25,
+    "tree_RSS_cap_GiB": 24
+  },
+  "progress": {
+    "status": "RUNNING",
+    "family": "PFN",
+    "phase": "development",
+    "task": "A_GROUP",
+    "seed": 41309010,
+    "time_unix": 1794211056.163423
+  },
+  "active_process": {
+    "name": "development_PFN",
+    "pid": 2102989,
+    "start_unix": 1794209521.0279992
+  },
+  "call_ledger": {
+    "contexts": 371,
+    "predictions": 371,
+    "views": 2968,
+    "cpu_fits": 2181,
+    "model_wall_seconds": 1770.5576838888228,
+    "CPU_seconds": 1768.9003508479982,
+    "action_count": 2545
+  },
+  "controller_budget": {
+    "completed_process_seconds": 360.65548491477966,
+    "active_process_start_unix": 1794209521.0279992
+  },
+  "budget_admission": {
+    "status": "PASS",
+    "pilot_complete_splits": 6,
+    "slow_full_cell_seconds": 36.70247288544973,
+    "per_task_slowest_cell_seconds": {
+      "OLD": 36.47784354491159,
+      "NEW": 33.67148701567203,
+      "A_GROUP": 31.686809150967747
+    },
+    "consumed_process_seconds": 256.8509130477905,
+    "remaining_development_splits": 84,
+    "conditional_confirmation_splits": 300,
+    "safety_multiplier": 1.25,
+    "delivery_reserve_seconds": 1800,
+    "estimated_remaining_seconds": 19417.18698501587,
+    "remaining_model_seconds": 86143.14908695221,
+    "remaining_active_seconds": 128495.56257772446,
+    "shortfall_seconds": 0
+  },
+  "process_costs": [
+    {
+      "name": "CPU_preflight",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.cpu_tests"
+      ],
+      "started_unix": 1794209158.8178709,
+      "wall_seconds": 2.0267322063446045,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 0.01,
+      "peak_tree_RSS_bytes_sampled": 8392704,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    },
+    {
+      "name": "synthetic_ICL",
+      "command": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.worker",
+        "--family",
+        "ICL",
+        "--synthetic"
+      ],
+      "started_unix": 1794209160.845626,
+      "wall_seconds": 12.210238933563232,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 10.19,
+      "peak_tree_RSS_bytes_sampled": 1639788544,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    },
+    {
+      "name": "synthetic_PFN",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.worker",
+        "--family",
+        "PFN",
+        "--synthetic"
+      ],
+      "started_unix": 1794209173.0571892,
+      "wall_seconds": 22.399104595184326,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 20.400000000000002,
+      "peak_tree_RSS_bytes_sampled": 2961453056,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    },
+    {
+      "name": "pilot_ICL",
+      "command": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.worker",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/reports/spearman_relations_20261109_r1/schedules/pilot.json"
+      ],
+      "started_unix": 1794209195.6140022,
+      "wall_seconds": 18.36969542503357,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 16.34,
+      "peak_tree_RSS_bytes_sampled": 1591017472,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    },
+    {
+      "name": "pilot_PFN",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.worker",
+        "--family",
+        "PFN",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/reports/spearman_relations_20261109_r1/schedules/pilot.json"
+      ],
+      "started_unix": 1794209213.9850454,
+      "wall_seconds": 201.8451418876648,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 199.68,
+      "peak_tree_RSS_bytes_sampled": 3870687232,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    },
+    {
+      "name": "development_ICL",
+      "command": [
+        "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.worker",
+        "--family",
+        "ICL",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/reports/spearman_relations_20261109_r1/schedules/development.json"
+      ],
+      "started_unix": 1794209417.221275,
+      "wall_seconds": 103.80457186698914,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 101.38,
+      "peak_tree_RSS_bytes_sampled": 1633013760,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    }
+  ],
+  "preflight_complete": {
+    "status": "PASS",
+    "contexts": 2,
+    "predictions": 2,
+    "views": 16
+  },
+  "markers": [],
+  "report_markers": [],
+  "processes": [
+    {
+      "pid": 2102572,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 107286528
+    },
+    {
+      "pid": 2102578,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 441180160
+    },
+    {
+      "pid": 2102989,
+      "status": "running",
+      "name": "python",
+      "RSS_bytes": 3932246016
+    }
+  ],
+  "console_tail": "[run] spearman_relations_20261109_r1\n[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634\n[output] /home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/runs/spearman_relations_20261109_r1\n",
+  "log_tails": {
+    "development_PFN.log": "",
+    "development_ICL.log": "",
+    "pilot_PFN.log": ""
+  }
+}

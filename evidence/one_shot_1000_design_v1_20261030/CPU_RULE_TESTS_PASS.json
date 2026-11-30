@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CPU_RULES",
+  "checks": [
+    "149nt_scaffold_12_positions_P12",
+    "36_singles_594_doubles",
+    "R_uniform_rejection_fixed_seed",
+    "anchor_observed_single_exclusion_tiers_background_distance",
+    "prediction_vs_prediction_parent_gap",
+    "directed_barrier_pair_diversity_random_not_score_matched",
+    "independent_full_selection_all_tied",
+    "independent_full_selection_varying_scores",
+    "R_G_M_priority_cross_layer_dedup",
+    "one_two_remaining_seats_extra_backgrounds",
+    "native_API_static_no_model_calls"
+  ],
+  "model_calls": 0,
+  "synthetic_predictions_only": true,
+  "wall_seconds": 13.36944842338562,
+  "CPU_seconds": 13.109375
+}

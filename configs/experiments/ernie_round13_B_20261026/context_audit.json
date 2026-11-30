@@ -1,0 +1,14 @@
+{
+  "name": "ernie_round13_B_20261026_context_audit",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/ernie_round13_B_20261026/tabicl.py",
+  "arguments": {
+    "mode": "replay"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 24
+  }
+}

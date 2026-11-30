@@ -1,0 +1,119 @@
+{
+  "status": "FROZEN_SYNTHETIC_FEASIBILITY_ONLY",
+  "tag": "tabicl_finetune_round15_feasibility_recovery1_20261026",
+  "task_start_unix": 1793063460.0,
+  "task_deadline_unix": 1793066303.388,
+  "whole_wall_seconds": 3600,
+  "GPU_stage_wall_seconds": 1800,
+  "gpu_memory_GiB": 16,
+  "host_memory_GiB": 24,
+  "CPU_auxiliary_workers": 2,
+  "GPU_processes": 1,
+  "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "package_version": "2.2.0",
+  "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+  "synthetic": {
+    "sequence_seed": 202610261501,
+    "target_seed": 202610261502,
+    "split_seed": 202610261503,
+    "training_seed": 202610261504,
+    "rows": 2004,
+    "D": 1603,
+    "Q": 401,
+    "inner_validation_fraction": 0.1,
+    "changed_query_rule": "cyclic A->C->G->U->A at site 0 of every query; other sites unchanged"
+  },
+  "native_kwargs": {
+    "epochs": 3,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "amp": false,
+    "use_lr_scheduler": true,
+    "warmup_proportion": 0.1,
+    "n_estimators_finetune": 2,
+    "n_estimators_validation": 2,
+    "n_estimators_inference": 8,
+    "max_data_size": 10000,
+    "finetune_ctx_query_ratio": 0.2,
+    "validation_split_ratio": 0.1,
+    "early_stopping": true,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "save_interval": 1,
+    "norm_methods": [
+      "none",
+      "power"
+    ],
+    "feat_shuffle_method": "latin",
+    "outlier_threshold": 4.0,
+    "freeze_col": false,
+    "freeze_row": false,
+    "freeze_icl": false,
+    "wandb_kwargs": null,
+    "eval_metric": "mse",
+    "allow_auto_download": false,
+    "device": "cuda:0",
+    "random_state": 3434022677,
+    "verbose": false
+  },
+  "inference_kwargs": {
+    "use_amp": false,
+    "use_fa3": false,
+    "kv_cache": false,
+    "batch_size": 1,
+    "offload_mode": false,
+    "n_jobs": 1
+  },
+  "caps": {
+    "native_finetunes": 2,
+    "optimizer_updates": 6,
+    "internal_contexts": 8,
+    "internal_predicts": 8,
+    "wrapper_F_contexts": 2,
+    "D_contexts": 4,
+    "external_predicts": 8,
+    "logical_prediction_views": 80
+  },
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "static_call_inventory": {
+    "per_finetune": "one initial validation plus three epoch validations; one final F context; loading helper does not fit",
+    "total_prediction_views": "8*2 + 8*8 = 80"
+  },
+  "failure_rule": "all attempted calls count; preserve and stop; no automatic retry",
+  "real_data_labels_used": false,
+  "real_splits_generated": false,
+  "formal_30_epoch_budget_changed": false,
+  "physical_GPU_index": 1,
+  "seed_mapping": {
+    "group_check": {
+      "logical_seed": 202610261503,
+      "derived_uint32": 438461350,
+      "algorithm": "int(np.random.SeedSequence(logical_seed).generate_state(1,dtype=np.uint32)[0])",
+      "uses": [
+        "GroupShuffleSplit.random_state"
+      ]
+    },
+    "training_deployment": {
+      "logical_seed": 202610261504,
+      "derived_uint32": 3434022677,
+      "algorithm": "int(np.random.SeedSequence(logical_seed).generate_state(1,dtype=np.uint32)[0])",
+      "uses": [
+        "random.seed",
+        "np.random.seed",
+        "torch.manual_seed",
+        "torch.cuda.manual_seed_all",
+        "FinetunedTabICLRegressor.random_state",
+        "TabICLRegressor.random_state for fit1/fit2/T/zero"
+      ]
+    }
+  },
+  "prior_execution_seconds": 756.612,
+  "remaining_execution_seconds": 2843.388,
+  "prior_run": "tabicl_finetune_round15_feasibility_20261026",
+  "original_absolute_deadline_unix": 1793027100.0,
+  "waiting_for_user_seconds": 39203.388177633286,
+  "time_policy": "cumulative active execution; prior 756.612 plus recovery preparation/checks/run/delivery <=3600; manual wait excluded"
+}

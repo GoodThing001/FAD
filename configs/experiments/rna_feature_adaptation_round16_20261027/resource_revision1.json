@@ -1,0 +1,13 @@
+{
+  "authorization": "explicit user reply: 按此资源修订继续",
+  "time_unix": 1793067481.9927816,
+  "gpu_processes_max": 2,
+  "gpu_memory_GiB_per_process": 28,
+  "combined_host_RSS_GiB": 48,
+  "CPU_auxiliary_workers_total": 2,
+  "original_task_start_unix": 1793066677.551649,
+  "original_task_deadline_unix": 1793073877.5516493,
+  "call_caps_unchanged": true,
+  "science_unchanged": true,
+  "previous_ledger": "call_ledger_before_resource_revision1.json"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "outer_predictions_present": 540,
+  "report_links_checked": 10,
+  "missing_links": [],
+  "scientific_decision": "COMPLETE_NO_ELIGIBLE_CANDIDATE",
+  "archive_recovery": "RECOVERED",
+  "new_fits": 0,
+  "new_predictions": 0,
+  "report": "D:\\PyCharm_\\FAD_clean\\docs\\汇报\\固定标签关系表示与排序优化比较报告_20261109.md",
+  "local_synthetic_fits": 8,
+  "local_synthetic_failures": 0
+}

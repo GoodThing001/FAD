@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": 20,
+  "failures": 0,
+  "errors": 0,
+  "fixture_root": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600",
+  "test_body_wall_seconds": 25.046664237976074,
+  "test_body_CPU_seconds": 23.46875,
+  "process_wall_seconds": 25.2276828289032,
+  "process_CPU_seconds": 23.640625,
+  "model_modules_loaded": [],
+  "new_model_calls": 0,
+  "real_label_ingest": 0,
+  "real_R_reveal": 0
+}

@@ -1,0 +1,4 @@
+{
+  "test": "test_binding_versions_preserve_initial_and_frozen_sources",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

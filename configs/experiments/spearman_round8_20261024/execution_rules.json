@@ -1,0 +1,9 @@
+{
+  "applies_to": "spearman_round8_20261024/frozen_plan.json",
+  "failed_fit": "Record every failed or nonconverged inner setting and fold as a FAILED cell. Never exclude it and select from a reduced grid. A family with any failed setting cannot be accepted as a complete flow or promoted.",
+  "failed_outer_refit": "Record as FAILED; the phase is incomplete and cannot be promoted.",
+  "cost_ratio": "For each paired seed compute candidate total seconds divided by the fixed equal-rank fusion total seconds on that exact split. The cost gate uses the median of these per-seed ratios, not a ratio of separate medians.",
+  "candidate_total_seconds": "feature construction + all inner search fits and predictions + outer refit + outer prediction, measured for the family",
+  "fusion_total_seconds": "shared feature construction for P12, P, K, E + fitting/predicting the fixed XGB+P12, CatBoost+PE and RF+PKE members once + rank calculation",
+  "acceptance": "All expected recipe and prediction cells must exist and pass independent audit before applying promotion gates."
+}

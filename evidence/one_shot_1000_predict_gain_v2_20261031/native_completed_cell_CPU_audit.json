@@ -1,0 +1,1 @@
+{"status": "PASS_NATIVE_COMPLETED_CELL_CPU_INTEGRATION", "seed": 221001, "initial_size": 400, "query_budget": 900, "methods_checked": 5, "independent_full_greedy_reselections": 3, "new_model_calls": 0, "model_imports": [], "wall_seconds": 0.4613656997680664, "CPU_seconds": 0.461372565}

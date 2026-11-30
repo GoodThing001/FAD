@@ -1,0 +1,4 @@
+{
+  "test": "test_standard_runner_cannot_restart_or_ingest_v2",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

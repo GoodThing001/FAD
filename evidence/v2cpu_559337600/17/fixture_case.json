@@ -1,0 +1,4 @@
+{
+  "test": "test_prepare_and_same_protocol_are_idempotent",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

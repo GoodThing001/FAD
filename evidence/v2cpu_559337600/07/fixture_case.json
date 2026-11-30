@@ -1,0 +1,4 @@
+{
+  "test": "test_failure_recalculation_revision_chain",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

@@ -1,0 +1,17 @@
+{
+  "time_unix": 1794279085.2423246,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_JENGA_20261110_R1",
+  "available_RAM_GiB": 231.0561866760254,
+  "disk_free_GiB": 25.206371307373047,
+  "load": [
+    0.0087890625,
+    0.0439453125,
+    0.06884765625
+  ],
+  "python": "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+  "epik_path": "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/external/spearman_sequence_research_20261109_r1/epik-08b5755779b27f307a0ed5ee5c2a1e9c4beb71ad",
+  "gpu": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 32095, 0\n",
+  "gpu_processes": "",
+  "files": 55,
+  "bytes": 1903567
+}

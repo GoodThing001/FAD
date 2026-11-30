@@ -1,0 +1,18 @@
+{
+  "status": "FAILED",
+  "phase": "TRANSFER",
+  "source_files": 369,
+  "source_bytes": 4149384262,
+  "completed_files": 6,
+  "completed_source_bytes": 40653951,
+  "transferred_bytes": 0,
+  "archive": "C:\\Users\\mmc\\.codex\\visualizations\\2026\\10\\21\\01a15c07-d5f9-7d43-aadb-cb836c379edb\\research_archives\\rna_round16_columns_3080_recovery1_20261028\\rna_round16_columns_3080_recovery1_20261028_delivery_20261030_retransfer1.tar.gz",
+  "beijing_time": "2026-10-30T21:34:44.173383+08:00",
+  "pid": 29352,
+  "new_model_calls": 0,
+  "current_file": "reports/rna_round16_columns_3080_recovery1_20261028/background/seeds/171001/distance_metrics.csv",
+  "current_file_received": 0,
+  "error_type": "TypeError",
+  "error": "SFTPClient.getfo() got an unexpected keyword argument 'max_concurrent_prefetch_requests'",
+  "wall_seconds": 6.929505600000994
+}

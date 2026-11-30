@@ -1,0 +1,30 @@
+--- run_experiment.py.before
++++ run_experiment.py
+@@ -424,6 +424,13 @@
+ 
+     config_path = run_dir / "config.json"
+     config = json.loads(config_path.read_text(encoding="utf-8"))
++    if (config.get("name") == "one_shot_1000_design_v1_20261030"
++            and config.get("entrypoint") ==
++            "scripts/reproduction/one_shot_1000_design_v1_20261030/entrypoint.py"):
++        if str(PROJECT_ROOT) not in sys.path:
++            sys.path.insert(0, str(PROJECT_ROOT))
++        from scripts.reproduction.one_shot_1000_design_v1_20261030.protocol_binding import bind_protocol
++        return bind_protocol(PROJECT_ROOT, run_dir.name, new_protocol)
+     arguments = dict(config.get("arguments", {}) or {})
+     old_protocol = arguments.get("protocol-id", "unassigned")
+     old_approved = arguments.get("approved-protocols", "")
+@@ -524,6 +531,13 @@
+     if not config_path.is_file():
+         raise FileNotFoundError(f"{run_dir} has no config.json; cannot resume safely")
+     config = json.loads(config_path.read_text(encoding="utf-8"))
++    if (config.get("name") == "one_shot_1000_design_v1_20261030"
++            and config.get("entrypoint") ==
++            "scripts/reproduction/one_shot_1000_design_v1_20261030/entrypoint.py"):
++        if str(PROJECT_ROOT) not in sys.path:
++            sys.path.insert(0, str(PROJECT_ROOT))
++        from scripts.reproduction.one_shot_1000_design_v1_20261030.protocol_binding import resume_metadata
++        return resume_metadata(PROJECT_ROOT, run_id, pin, ingest)
+     entrypoint = (PROJECT_ROOT / config["entrypoint"]).resolve()
+     if not entrypoint.is_file():
+         raise FileNotFoundError(f"entrypoint is missing: {entrypoint}")

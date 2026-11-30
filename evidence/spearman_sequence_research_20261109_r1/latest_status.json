@@ -1,0 +1,171 @@
+{
+  "time_unix": 1794233782.0644548,
+  "markers": [
+    "FAILED"
+  ],
+  "launch": {
+    "pid": 2119840,
+    "launch_unix": 1794221334.6395814,
+    "workspace": "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1",
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "other_GPU_processes": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 2118940, 792\n",
+    "available_MiB": "31295",
+    "command": [
+      "nohup",
+      "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/run_experiment.py",
+      "configs/experiments/spearman_sequence_research_20261109_r1/execute.json",
+      "--run-id",
+      "spearman_sequence_research_20261109_r1_env1"
+    ]
+  },
+  "progress": {
+    "phase": "repeat",
+    "task": "A_GROUP",
+    "seed": 61309001,
+    "arm": "S_RANDOM",
+    "counts": {
+      "pfn_context": 93,
+      "outer_predict": 650,
+      "pfn_predict": 93,
+      "pfn_view": 744,
+      "kernel_fit": 186,
+      "kernel_step": 37200,
+      "rna_prefix_batch": 1159,
+      "rna_prefix_rows": 36933,
+      "rna_frozen_batch": 356,
+      "rna_frozen_rows": 11343,
+      "rna_stage": 742,
+      "rna_epoch": 6199,
+      "rna_train_batch": 439847,
+      "rna_train_rows": 13946607,
+      "rna_validation": 4027,
+      "rna_validation_batch": 65723,
+      "rna_validation_rows": 2027789,
+      "rna_query_batch": 3102,
+      "rna_query_rows": 94311
+    },
+    "time_unix": 1794233635.8228989
+  },
+  "controller_budget": {
+    "active_stage": null,
+    "completed_model_seconds": 12369.441615104675
+  },
+  "budget_admission": {
+    "stage": "development",
+    "estimated_remaining_model_seconds": 16622.77626668045,
+    "remaining_model_seconds": 85492.2263481617,
+    "remaining_active_seconds": 127805.53845334053,
+    "reserve_seconds": 1800,
+    "per_task_arm_seconds": {
+      "OLD/P_B": 13.579666438046843,
+      "OLD/K_SHARED": 57.722435439005494,
+      "OLD/K_SITE": 19.069517177995294,
+      "OLD/S_FROZEN": 17.31050094170496,
+      "OLD/S_TUNE": 26.705495851114392,
+      "OLD/S_RANK": 20.444277883972973,
+      "OLD/S_RANDOM": 33.085478191729635,
+      "NEW/P_B": 9.028519570827484,
+      "NEW/K_SHARED": 25.599607187323272,
+      "NEW/K_SITE": 25.721492148004472,
+      "NEW/S_FROZEN": 3.091608648188412,
+      "NEW/S_TUNE": 19.03948664199561,
+      "NEW/S_RANK": 29.177687902003527,
+      "NEW/S_RANDOM": 15.481250984594226,
+      "A_GROUP/P_B": 8.354046690743417,
+      "A_GROUP/K_SHARED": 21.142477551009506,
+      "A_GROUP/K_SITE": 21.079561641905457,
+      "A_GROUP/S_FROZEN": 3.040820658672601,
+      "A_GROUP/S_TUNE": 16.88584531703964,
+      "A_GROUP/S_RANK": 30.189875029027462,
+      "A_GROUP/S_RANDOM": 42.80969339283183
+    },
+    "PASS": true
+  },
+  "failure": {
+    "status": "NOT_COMPLETE",
+    "error": "AssertionError()",
+    "model_process_wall_seconds": 12369.441615104675,
+    "traceback": "Traceback (most recent call last):\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 192, in main\n    result = controller.execute()\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 144, in execute\n    review(repeats,ARMS,'repeat',self.plan,compare=False)\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/analysis.py\", line 114, in review\n    assert np.array_equal(validation['rows'],v) and np.array_equal(validation['truth'],truths[v])\nAssertionError\n"
+  },
+  "preflight_complete": {
+    "status": "PASS",
+    "counts": {
+      "pfn_context": 1,
+      "outer_predict": 35,
+      "pfn_predict": 5,
+      "pfn_view": 40,
+      "kernel_fit": 2,
+      "kernel_step": 40,
+      "rna_prefix_batch": 256,
+      "rna_prefix_rows": 8142,
+      "rna_frozen_batch": 128,
+      "rna_frozen_rows": 4071,
+      "rna_stage": 8,
+      "rna_epoch": 12,
+      "rna_train_batch": 896,
+      "rna_train_rows": 28444,
+      "rna_validation": 8,
+      "rna_validation_batch": 144,
+      "rna_validation_rows": 4376,
+      "rna_query_batch": 292,
+      "rna_query_rows": 9092
+    }
+  },
+  "completed": {
+    "preflight": 7,
+    "development": 630,
+    "repeat": 21,
+    "confirmation": 0
+  },
+  "call_counts": {
+    "calls_preflight": {
+      "pfn_context": 1,
+      "outer_predict": 35,
+      "pfn_predict": 5,
+      "pfn_view": 40,
+      "kernel_fit": 2,
+      "kernel_step": 40,
+      "rna_prefix_batch": 256,
+      "rna_prefix_rows": 8142,
+      "rna_frozen_batch": 128,
+      "rna_frozen_rows": 4071,
+      "rna_stage": 8,
+      "rna_epoch": 12,
+      "rna_train_batch": 896,
+      "rna_train_rows": 28444,
+      "rna_validation": 8,
+      "rna_validation_batch": 144,
+      "rna_validation_rows": 4376,
+      "rna_query_batch": 292,
+      "rna_query_rows": 9092
+    },
+    "calls_development": {
+      "pfn_context": 93,
+      "outer_predict": 651,
+      "pfn_predict": 93,
+      "pfn_view": 744,
+      "kernel_fit": 186,
+      "kernel_step": 37200,
+      "rna_prefix_batch": 1242,
+      "rna_prefix_rows": 39564,
+      "rna_frozen_batch": 356,
+      "rna_frozen_rows": 11343,
+      "rna_stage": 744,
+      "rna_epoch": 6236,
+      "rna_train_batch": 442507,
+      "rna_train_rows": 14031106,
+      "rna_validation": 4048,
+      "rna_validation_batch": 65933,
+      "rna_validation_rows": 2034236,
+      "rna_query_batch": 3108,
+      "rna_query_rows": 94484
+    }
+  },
+  "console.log": "[run] spearman_sequence_research_20261109_r1_env1\n[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634\n[output] /home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/runs/spearman_sequence_research_20261109_r1_env1\nTraceback (most recent call last):\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 205, in <module>\n    main()\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 192, in main\n    result = controller.execute()\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 144, in execute\n    review(repeats,ARMS,'repeat',self.plan,compare=False)\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/analysis.py\", line 114, in review\n    assert np.array_equal(validation['rows'],v) and np.array_equal(validation['truth'],truths[v])\nAssertionError\n[FAILED] return_code=1\n",
+  "cold_A_GROUP_S_RANDOM.log": "",
+  "running": false
+}

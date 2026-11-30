@@ -1,0 +1,87 @@
+{
+  "sample_unix": 1793621955.522342,
+  "source_run": {
+    "FAILED": {
+      "completed_at": "2026-11-02T20:10:03.981416",
+      "return_code": -2,
+      "metrics_exists": false,
+      "metrics_rows": null,
+      "expected_rows": 1,
+      "acceptance_ok": false,
+      "parked": false,
+      "parked_detail": null,
+      "terminal_state_ok": true,
+      "checkpoint_status": null,
+      "expected_marker": "PARKED",
+      "expected_exit_code": 3
+    }
+  },
+  "authoritative_delivery_run": {
+    "PARKED": {
+      "completed_at": "2026-11-02T20:10:04.339540",
+      "return_code": 3,
+      "metrics_exists": true,
+      "metrics_rows": 1,
+      "expected_rows": 1,
+      "acceptance_ok": true,
+      "parked": true,
+      "parked_detail": {
+        "status": "awaiting_labels",
+        "batch_id": "rna_vns_ils_1000_20261102",
+        "protocol_id": "PENDING_PROTOCOL",
+        "pending": 1000,
+        "new_real_labels": 0,
+        "measurement_submissions": 0,
+        "R_revealed": false,
+        "handoff_directory": "/home/hzeng/project/FAD_VNS_ILS_20261102/reports/rna_vns_ils_1000_20261102/main",
+        "authoritative_delivery_run": "rna_vns_ils_1000_20261102_cpu_finalize",
+        "source_inference_run": "rna_vns_ils_1000_20261102",
+        "model_calls_added_by_completion": 0
+      },
+      "terminal_state_ok": true,
+      "checkpoint_status": "awaiting_labels",
+      "expected_marker": "PARKED",
+      "expected_exit_code": 3
+    }
+  },
+  "ready": {
+    "status": "awaiting_labels",
+    "batch_id": "rna_vns_ils_1000_20261102",
+    "protocol_id": "PENDING_PROTOCOL",
+    "pending": 1000,
+    "new_real_labels": 0,
+    "measurement_submissions": 0,
+    "R_revealed": false,
+    "handoff_directory": "/home/hzeng/project/FAD_VNS_ILS_20261102/reports/rna_vns_ils_1000_20261102/main",
+    "authoritative_delivery_run": "rna_vns_ils_1000_20261102_cpu_finalize",
+    "source_inference_run": "rna_vns_ils_1000_20261102",
+    "model_calls_added_by_completion": 0
+  },
+  "model": {
+    "GPU_name": "NVIDIA GeForce RTX 5090",
+    "GPU_limit_GiB": 11.5,
+    "model_loads": 1,
+    "contexts": 1,
+    "ledger": {
+      "model_loads_attempted": 1,
+      "model_loads_completed": 1,
+      "contexts_attempted": 1,
+      "contexts_completed": 1,
+      "predicts_attempted": 599,
+      "predicts_completed": 599,
+      "views_charged": 4792,
+      "views_completed": 4792
+    },
+    "weight_updates": 0,
+    "query_rows": 153137,
+    "R_predictions": 0,
+    "GPU_total_GiB": 31.35888671875,
+    "GPU_free_at_admission_GiB": 13.50482177734375,
+    "Torch_peak_allocated_GiB": 0.7007269859313965,
+    "Torch_peak_reserved_GiB": 0.998046875,
+    "body_CPU_seconds": 628.004598481,
+    "body_wall_seconds": 628.0389475980774,
+    "scope": "model worker body; per-block costs are nested; interpreter startup not independently metered"
+  },
+  "controller_still_reported": false
+}

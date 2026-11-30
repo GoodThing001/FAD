@@ -1,0 +1,73 @@
+{
+  "tag": "rna_round16_columns_3080_recovery1_20261028",
+  "original_report_tag": "rna_round16_columns_3080_20261027",
+  "original_run_id": "rna_round16_columns_3080_20261027_background_recording1",
+  "new_run_id": "rna_round16_columns_3080_recovery1_20261028_background",
+  "original_start_unix": 1793074726.1437025,
+  "original_deadline_unix": 1793894356.1437025,
+  "initial_worker_ledgers": {
+    "0": {
+      "contexts_attempted": 39838,
+      "contexts_completed": 39838,
+      "predicts_attempted": 39838,
+      "predicts_completed": 39837,
+      "views_charged": 318704,
+      "views_completed": 318696,
+      "inherited": 7892,
+      "accepted": 47729
+    },
+    "1": {
+      "contexts_attempted": 39854,
+      "contexts_completed": 39854,
+      "predicts_attempted": 39854,
+      "predicts_completed": 39853,
+      "views_charged": 318832,
+      "views_completed": 318824,
+      "inherited": 7869,
+      "accepted": 47722
+    }
+  },
+  "initial_peaks": {
+    "wall_seconds": 67030.29058861732,
+    "peak_combined_RSS_GiB": 3.052715301513672,
+    "peak_device_used_GiB": 2.42578125,
+    "memory_includes_windows_venv_redirector_descendants": true,
+    "per_process_NVML_memory_GiB": null,
+    "per_process_memory_source": "worker Torch allocated/reserved records; WDDM process NVML unavailable"
+  },
+  "reuse_outputs_expected": 95451,
+  "reuse_complete_seeds_expected": 18,
+  "recovery_source": "reports/rna_round16_columns_3080_20261027/background",
+  "same_source_and_numeric_configuration_required": true,
+  "data_identity": {
+    "dataset_id": "fad_latest_20261021",
+    "path": "data/latest_20261021/dataset.csv",
+    "sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+    "manifest": "data/latest_20261021/manifest.json"
+  },
+  "preexisting_saved_record_review": {
+    "status": "PASS_SAVED_RECORDS_PARTIAL_RUN",
+    "accepted_saved_records_recovered": 95451,
+    "newly_recomputed_partial_arrays": 5541,
+    "existing_completed_seed_audits_reused": 18,
+    "exact_5090_outer_index_matches": 60,
+    "candidate_ids_and_raw_truth_verified": true,
+    "partial_units_eight_view_mean_and_five_metrics_recomputed": true,
+    "identical_filtered_input_reuse_verified": 15761,
+    "all_partial_CIs_missing_not_zero": true,
+    "full_3080_batch_complete": false,
+    "additional_model_calls": 0
+  },
+  "record_replace_delays_seconds": [
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32,
+    0.64
+  ],
+  "model_retry_allowed": false,
+  "model_calls_for_recording_checks": 0,
+  "automatic_confirmation": false
+}

@@ -1,0 +1,19 @@
+{
+  "pid": 2102572,
+  "launch_unix": 1794209154.9308693,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1",
+  "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/run_experiment.py",
+    "configs/experiments/spearman_relations_20261109_r1/execute.json",
+    "--run-id",
+    "spearman_relations_20261109_r1"
+  ],
+  "frozen_started_unix": 1794208311.428,
+  "frozen_deadline_unix": 1794337911.428
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "test_count": 4,
+  "test_body_seconds": 0.754,
+  "tool_wall_seconds": 3.0086081,
+  "new_contexts": 0,
+  "new_predicts": 0,
+  "command": "python -X utf8 -B -m scripts.reproduction.spearman_pb_localrank_20261109_r1.cpu_tests"
+}

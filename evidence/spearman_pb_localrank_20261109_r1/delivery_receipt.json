@@ -1,0 +1,16 @@
+{
+  "archive": "/home/hzeng/project/FAD_SPEARMAN_PB_LOCALRANK_20261109_R1/delivery.tar.gz",
+  "bytes": 2286254418,
+  "run_markers": [
+    "DONE"
+  ],
+  "files_copied": 6410,
+  "identical_existing_files": 14,
+  "different_existing_files_preserved": [],
+  "configuration_conflicts": [],
+  "recovered_path": "D:\\PyCharm_\\FAD_clean\\evidence\\spearman_pb_localrank_20261109_r1\\recovered",
+  "wall_seconds": 248.91282930003945,
+  "R_truth_included": false,
+  "S_included": false,
+  "status": "RECOVERED"
+}

@@ -1,0 +1,11 @@
+{
+  "batch_id": "one_shot_1000_design_v1_20261030",
+  "protocol_id": "PENDING_PROTOCOL",
+  "received_total": 0,
+  "pending_total": 1000,
+  "nonR_received": 0,
+  "R_sealed_received": 0,
+  "receipt_sequence": 0,
+  "model_calls_added": 0,
+  "measurement_submissions": 0
+}

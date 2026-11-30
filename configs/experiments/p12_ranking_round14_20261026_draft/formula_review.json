@@ -1,0 +1,31 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "scope": "synthetic NumPy formulas only",
+  "checks": {
+    "correct_lower_score_direction": true,
+    "simultaneous_permutation_invariant": true,
+    "score_offset_invariant": true,
+    "exact_ties_excluded": true,
+    "near_ties_not_rounded": true,
+    "all_tie_zero_data_loss": true,
+    "single_row_no_pairs": true,
+    "large_margin_finite": true,
+    "batch_boundary_unique_unordered_8128": true,
+    "worsening_preferred_score_increases_loss": true,
+    "parameter_formula_14593": true,
+    "dense_mac_formula_14400": true,
+    "development_call_arithmetic": true
+  },
+  "values": {
+    "ordered_loss": 0.16292568337831248,
+    "reversed_loss": 2.162925683378312,
+    "finite_difference_dloss_dpreferred_score": 0.26894142132749543
+  },
+  "not_evaluated": [
+    "torch autograd",
+    "network construction/forward/fit",
+    "real-label metrics",
+    "runtime/memory",
+    "experiment acceptance"
+  ]
+}

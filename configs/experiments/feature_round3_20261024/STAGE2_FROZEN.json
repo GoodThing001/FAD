@@ -1,0 +1,9 @@
+{
+  "selected_group_recipe": null,
+  "decision_source": "reports/feature_round3_20261024/group_development_summary.json",
+  "fusion_variants": [
+    "F_EQ",
+    "F_W3"
+  ],
+  "weight_grid_and_gate": "configs/experiments/feature_round3_20261024/frozen_plan.json"
+}

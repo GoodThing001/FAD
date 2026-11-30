@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "synthetic",
+    "account": "preflight",
+    "arms": [
+      "P_B",
+      "K_SHARED",
+      "K_SITE",
+      "S_FROZEN",
+      "S_TUNE",
+      "S_RANK",
+      "S_RANDOM"
+    ],
+    "units": 0,
+    "wall_seconds": 7.56793475151062,
+    "exit_code": 1,
+    "failure": null,
+    "peak_RSS_bytes": 751394816,
+    "peak_GPU_MiB": 498.0,
+    "CPU_seconds_sampled": 6.26
+  }
+]

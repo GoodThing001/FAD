@@ -1,0 +1,13 @@
+{
+  "admitted_unix": 1793460676.2248273,
+  "load_average": [
+    12.529296875,
+    12.5322265625,
+    14.7275390625
+  ],
+  "CPU_count": 96,
+  "available_RAM_GiB": 196.85950088500977,
+  "disk_free_GiB": 175.6810188293457,
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 11854, 100\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 26791, 53\n",
+  "GPU_processes": "2737363, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, 20184\n2783301, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 5296\n"
+}

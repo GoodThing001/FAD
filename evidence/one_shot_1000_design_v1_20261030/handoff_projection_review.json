@@ -1,0 +1,11 @@
+{
+  "status": "PASS_CPU_HANDOFF_PROJECTIONS",
+  "candidate_rows": 1000,
+  "mechanism_rows": 200,
+  "family_rows": 174,
+  "pool_rows": 104162,
+  "prediction_rows": 106266,
+  "model_calls_added": 0,
+  "wall_seconds": 2.1609885692596436,
+  "CPU_seconds": 2.15625
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_CPU_RECOMPUTATION",
+  "anchors": 5,
+  "mechanism_relations": 200,
+  "coverage_steps": 333,
+  "families": 58,
+  "unique_new": 1000,
+  "pool_unique": 104162,
+  "prediction_rows": 106266,
+  "blocks": 417,
+  "max_native_mean_absolute_difference": 0.0,
+  "tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "model_calls_added": 0,
+  "wall_seconds": 8.824387311935425,
+  "CPU_seconds": 8.75
+}

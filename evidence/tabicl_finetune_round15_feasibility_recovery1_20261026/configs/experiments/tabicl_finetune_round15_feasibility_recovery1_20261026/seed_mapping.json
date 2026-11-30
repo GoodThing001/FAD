@@ -1,0 +1,23 @@
+{
+  "group_check": {
+    "logical_seed": 202610261503,
+    "derived_uint32": 438461350,
+    "algorithm": "int(np.random.SeedSequence(logical_seed).generate_state(1,dtype=np.uint32)[0])",
+    "uses": [
+      "GroupShuffleSplit.random_state"
+    ]
+  },
+  "training_deployment": {
+    "logical_seed": 202610261504,
+    "derived_uint32": 3434022677,
+    "algorithm": "int(np.random.SeedSequence(logical_seed).generate_state(1,dtype=np.uint32)[0])",
+    "uses": [
+      "random.seed",
+      "np.random.seed",
+      "torch.manual_seed",
+      "torch.cuda.manual_seed_all",
+      "FinetunedTabICLRegressor.random_state",
+      "TabICLRegressor.random_state for fit1/fit2/T/zero"
+    ]
+  }
+}

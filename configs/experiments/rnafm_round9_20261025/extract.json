@@ -1,0 +1,15 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "name": "rnafm_round9_20261025_cache",
+  "entrypoint": "scripts/reproduction/rnafm_round9_20261025/extract.py",
+  "arguments": {
+    "plan": "configs/experiments/rnafm_round9_20261025/frozen_plan.json",
+    "data": "data/latest_20261021/dataset.csv"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 2
+  }
+}

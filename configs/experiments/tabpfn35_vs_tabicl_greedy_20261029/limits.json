@@ -1,0 +1,14 @@
+{
+  "started_unix": 1793242380.2429917,
+  "original_deadline_unix": 1793371980.2429917,
+  "GPU_stage_cap_seconds": 86400,
+  "active_wall_cap_seconds": 129600,
+  "contexts_cap": 468,
+  "predicts_cap": 810,
+  "logical_views_cap": 6480,
+  "GPU_process_cap_GiB": 28,
+  "host_tree_RSS_cap_GiB": 24,
+  "GPU_processes": 1,
+  "CPU_auxiliary_threads": 2,
+  "time_basis": "fixed start before environment CPU verification, implementation, model actions and delivery; no reset; unmeasured pre-start reading time separate"
+}

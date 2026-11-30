@@ -1,0 +1,5930 @@
+[
+  {
+    "id": "synthetic_T_200",
+    "stage": "synthetic",
+    "seed": 191000,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout",
+      "single",
+      "changed_pool"
+    ],
+    "model_uint32": 2614517211
+  },
+  {
+    "id": "synthetic_T_220",
+    "stage": "synthetic",
+    "seed": 191000,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool"
+    ],
+    "model_uint32": 2614517211
+  },
+  {
+    "id": "synthetic_C_200",
+    "stage": "synthetic",
+    "seed": 191000,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout",
+      "single",
+      "changed_pool"
+    ],
+    "model_uint32": 1742406498
+  },
+  {
+    "id": "synthetic_C_220",
+    "stage": "synthetic",
+    "seed": 191000,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool"
+    ],
+    "model_uint32": 1742406498
+  },
+  {
+    "id": "main_191001_T_200",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_T_220",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_T_240",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_T_260",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_T_280",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_T_300",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_C_200",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_C_220",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_C_240",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_C_260",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_C_280",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_C_300",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191001_T_on_C",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "main_191001_C_on_T",
+    "stage": "main",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "main_191002_C_200",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_C_220",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_C_240",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_C_260",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_C_280",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_C_300",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_T_200",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_T_220",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_T_240",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_T_260",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_T_280",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_T_300",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191002_C_on_T",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 189556666
+  },
+  {
+    "id": "main_191002_T_on_C",
+    "stage": "main",
+    "seed": 191002,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2608246381
+  },
+  {
+    "id": "main_191003_T_200",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_T_220",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_T_240",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_T_260",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_T_280",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_T_300",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_C_200",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_C_220",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_C_240",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_C_260",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_C_280",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_C_300",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191003_T_on_C",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1812488386
+  },
+  {
+    "id": "main_191003_C_on_T",
+    "stage": "main",
+    "seed": 191003,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1834330300
+  },
+  {
+    "id": "main_191004_C_200",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_C_220",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_C_240",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_C_260",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_C_280",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_C_300",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_T_200",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_T_220",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_T_240",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_T_260",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_T_280",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_T_300",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191004_C_on_T",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2830976793
+  },
+  {
+    "id": "main_191004_T_on_C",
+    "stage": "main",
+    "seed": 191004,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2129448006
+  },
+  {
+    "id": "main_191005_T_200",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_T_220",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_T_240",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_T_260",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_T_280",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_T_300",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_C_200",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_C_220",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_C_240",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_C_260",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_C_280",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_C_300",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191005_T_on_C",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 780973595
+  },
+  {
+    "id": "main_191005_C_on_T",
+    "stage": "main",
+    "seed": 191005,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1273472730
+  },
+  {
+    "id": "main_191006_C_200",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_C_220",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_C_240",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_C_260",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_C_280",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_C_300",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_T_200",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_T_220",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_T_240",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_T_260",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_T_280",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_T_300",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191006_C_on_T",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3778700857
+  },
+  {
+    "id": "main_191006_T_on_C",
+    "stage": "main",
+    "seed": 191006,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 994009889
+  },
+  {
+    "id": "main_191007_T_200",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_T_220",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_T_240",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_T_260",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_T_280",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_T_300",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_C_200",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_C_220",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_C_240",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_C_260",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_C_280",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_C_300",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191007_T_on_C",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1008639472
+  },
+  {
+    "id": "main_191007_C_on_T",
+    "stage": "main",
+    "seed": 191007,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2371244055
+  },
+  {
+    "id": "main_191008_C_200",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_C_220",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_C_240",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_C_260",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_C_280",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_C_300",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_T_200",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_T_220",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_T_240",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_T_260",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_T_280",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_T_300",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191008_C_on_T",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1123404837
+  },
+  {
+    "id": "main_191008_T_on_C",
+    "stage": "main",
+    "seed": 191008,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 679898967
+  },
+  {
+    "id": "main_191009_T_200",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_T_220",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_T_240",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_T_260",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_T_280",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_T_300",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_C_200",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_C_220",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_C_240",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_C_260",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_C_280",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_C_300",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191009_T_on_C",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1076219111
+  },
+  {
+    "id": "main_191009_C_on_T",
+    "stage": "main",
+    "seed": 191009,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1744394840
+  },
+  {
+    "id": "main_191010_C_200",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_C_220",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_C_240",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_C_260",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_C_280",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_C_300",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_T_200",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_T_220",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_T_240",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_T_260",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_T_280",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_T_300",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191010_C_on_T",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1450845690
+  },
+  {
+    "id": "main_191010_T_on_C",
+    "stage": "main",
+    "seed": 191010,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2217780679
+  },
+  {
+    "id": "main_191011_T_200",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_T_220",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_T_240",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_T_260",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_T_280",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_T_300",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_C_200",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_C_220",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_C_240",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_C_260",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_C_280",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_C_300",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191011_T_on_C",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4055591978
+  },
+  {
+    "id": "main_191011_C_on_T",
+    "stage": "main",
+    "seed": 191011,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 291869485
+  },
+  {
+    "id": "main_191012_C_200",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_C_220",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_C_240",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_C_260",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_C_280",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_C_300",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_T_200",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_T_220",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_T_240",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_T_260",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_T_280",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_T_300",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191012_C_on_T",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1585106248
+  },
+  {
+    "id": "main_191012_T_on_C",
+    "stage": "main",
+    "seed": 191012,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 395049659
+  },
+  {
+    "id": "main_191013_T_200",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_T_220",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_T_240",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_T_260",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_T_280",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_T_300",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_C_200",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_C_220",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_C_240",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_C_260",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_C_280",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_C_300",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191013_T_on_C",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 286154247
+  },
+  {
+    "id": "main_191013_C_on_T",
+    "stage": "main",
+    "seed": 191013,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1709869403
+  },
+  {
+    "id": "main_191014_C_200",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_C_220",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_C_240",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_C_260",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_C_280",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_C_300",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_T_200",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_T_220",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_T_240",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_T_260",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_T_280",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_T_300",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191014_C_on_T",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2842672154
+  },
+  {
+    "id": "main_191014_T_on_C",
+    "stage": "main",
+    "seed": 191014,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1099488337
+  },
+  {
+    "id": "main_191015_T_200",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_T_220",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_T_240",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_T_260",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_T_280",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_T_300",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_C_200",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_C_220",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_C_240",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_C_260",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_C_280",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_C_300",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191015_T_on_C",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "main_191015_C_on_T",
+    "stage": "main",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "main_191016_C_200",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_C_220",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_C_240",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_C_260",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_C_280",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_C_300",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_T_200",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_T_220",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_T_240",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_T_260",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_T_280",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_T_300",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191016_C_on_T",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1265499277
+  },
+  {
+    "id": "main_191016_T_on_C",
+    "stage": "main",
+    "seed": 191016,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2226146097
+  },
+  {
+    "id": "main_191017_T_200",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_T_220",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_T_240",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_T_260",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_T_280",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_T_300",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_C_200",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_C_220",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_C_240",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_C_260",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_C_280",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_C_300",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191017_T_on_C",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2532788247
+  },
+  {
+    "id": "main_191017_C_on_T",
+    "stage": "main",
+    "seed": 191017,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3534294479
+  },
+  {
+    "id": "main_191018_C_200",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_C_220",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_C_240",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_C_260",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_C_280",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_C_300",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_T_200",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_T_220",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_T_240",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_T_260",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_T_280",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_T_300",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191018_C_on_T",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3835230927
+  },
+  {
+    "id": "main_191018_T_on_C",
+    "stage": "main",
+    "seed": 191018,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 302067481
+  },
+  {
+    "id": "main_191019_T_200",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_T_220",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_T_240",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_T_260",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_T_280",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_T_300",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_C_200",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_C_220",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_C_240",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_C_260",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_C_280",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_C_300",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191019_T_on_C",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3334902225
+  },
+  {
+    "id": "main_191019_C_on_T",
+    "stage": "main",
+    "seed": 191019,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3662060510
+  },
+  {
+    "id": "main_191020_C_200",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_C_220",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_C_240",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_C_260",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_C_280",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_C_300",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_T_200",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_T_220",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_T_240",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_T_260",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_T_280",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_T_300",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191020_C_on_T",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 678676440
+  },
+  {
+    "id": "main_191020_T_on_C",
+    "stage": "main",
+    "seed": 191020,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3190226463
+  },
+  {
+    "id": "main_191021_T_200",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_T_220",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_T_240",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_T_260",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_T_280",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_T_300",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_C_200",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_C_220",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_C_240",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_C_260",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_C_280",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_C_300",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191021_T_on_C",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2669200614
+  },
+  {
+    "id": "main_191021_C_on_T",
+    "stage": "main",
+    "seed": 191021,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1174591298
+  },
+  {
+    "id": "main_191022_C_200",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_C_220",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_C_240",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_C_260",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_C_280",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_C_300",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_T_200",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_T_220",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_T_240",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_T_260",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_T_280",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_T_300",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191022_C_on_T",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4176847462
+  },
+  {
+    "id": "main_191022_T_on_C",
+    "stage": "main",
+    "seed": 191022,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 12567319
+  },
+  {
+    "id": "main_191023_T_200",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_T_220",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_T_240",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_T_260",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_T_280",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_T_300",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_C_200",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_C_220",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_C_240",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_C_260",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_C_280",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_C_300",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191023_T_on_C",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3460470255
+  },
+  {
+    "id": "main_191023_C_on_T",
+    "stage": "main",
+    "seed": 191023,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3293413356
+  },
+  {
+    "id": "main_191024_C_200",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_C_220",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_C_240",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_C_260",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_C_280",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_C_300",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_T_200",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_T_220",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_T_240",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_T_260",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_T_280",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_T_300",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191024_C_on_T",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2334642382
+  },
+  {
+    "id": "main_191024_T_on_C",
+    "stage": "main",
+    "seed": 191024,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1922016588
+  },
+  {
+    "id": "main_191025_T_200",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_T_220",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_T_240",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_T_260",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_T_280",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_T_300",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_C_200",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_C_220",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_C_240",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_C_260",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_C_280",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_C_300",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191025_T_on_C",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 358807288
+  },
+  {
+    "id": "main_191025_C_on_T",
+    "stage": "main",
+    "seed": 191025,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 4181912632
+  },
+  {
+    "id": "main_191026_C_200",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_C_220",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_C_240",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_C_260",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_C_280",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_C_300",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_T_200",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_T_220",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_T_240",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_T_260",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_T_280",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_T_300",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191026_C_on_T",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1624358452
+  },
+  {
+    "id": "main_191026_T_on_C",
+    "stage": "main",
+    "seed": 191026,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 231872714
+  },
+  {
+    "id": "main_191027_T_200",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_T_220",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_T_240",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_T_260",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_T_280",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_T_300",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_C_200",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_C_220",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_C_240",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_C_260",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_C_280",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_C_300",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191027_T_on_C",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3143030733
+  },
+  {
+    "id": "main_191027_C_on_T",
+    "stage": "main",
+    "seed": 191027,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1100525204
+  },
+  {
+    "id": "main_191028_C_200",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_C_220",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_C_240",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_C_260",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_C_280",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_C_300",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_T_200",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_T_220",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_T_240",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_T_260",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_T_280",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_T_300",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191028_C_on_T",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1998059969
+  },
+  {
+    "id": "main_191028_T_on_C",
+    "stage": "main",
+    "seed": 191028,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 237198434
+  },
+  {
+    "id": "main_191029_T_200",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_T_220",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_T_240",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_T_260",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_T_280",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_T_300",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_C_200",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_C_220",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_C_240",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_C_260",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_C_280",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_C_300",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191029_T_on_C",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2593919980
+  },
+  {
+    "id": "main_191029_C_on_T",
+    "stage": "main",
+    "seed": 191029,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1258549279
+  },
+  {
+    "id": "main_191030_C_200",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_C_220",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_C_240",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_C_260",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_C_280",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_C_300",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_T_200",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_T_220",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_T_240",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_T_260",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_T_280",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_T_300",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "main_191030_C_on_T",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "main_191030_T_on_C",
+    "stage": "main",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191001_T_200",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_T_220",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_T_240",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_T_260",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_T_280",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_T_300",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_C_200",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_C_220",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_C_240",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_C_260",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_C_280",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_C_300",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191001_T_on_C",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 862298098
+  },
+  {
+    "id": "repeat_191001_C_on_T",
+    "stage": "repeat",
+    "seed": 191001,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 2411653542
+  },
+  {
+    "id": "repeat_191015_T_200",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_T_220",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_T_240",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_T_260",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_T_280",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_T_300",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_C_200",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_C_220",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_C_240",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_C_260",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_C_280",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_C_300",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191015_T_on_C",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1500788929
+  },
+  {
+    "id": "repeat_191015_C_on_T",
+    "stage": "repeat",
+    "seed": 191015,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1471528229
+  },
+  {
+    "id": "repeat_191030_C_200",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_C_220",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_C_240",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_C_260",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_C_280",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_C_300",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_T_200",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 200,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_T_220",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 220,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_T_240",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 240,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_T_260",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 260,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_T_280",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 280,
+    "predict_kinds": [
+      "pool",
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_T_300",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  },
+  {
+    "id": "repeat_191030_C_on_T",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "C",
+    "selected_by": "T",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 1800730255
+  },
+  {
+    "id": "repeat_191030_T_on_C",
+    "stage": "repeat",
+    "seed": 191030,
+    "arm": "T",
+    "selected_by": "C",
+    "known_rows": 300,
+    "predict_kinds": [
+      "holdout"
+    ],
+    "model_uint32": 3794230557
+  }
+]

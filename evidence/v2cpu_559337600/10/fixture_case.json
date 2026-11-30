@@ -1,0 +1,4 @@
+{
+  "test": "test_incomplete_or_reused_protocol_spec_rejected",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

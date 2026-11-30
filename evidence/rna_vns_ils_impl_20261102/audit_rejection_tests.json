@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_AUDIT_REJECTION_TESTS",
+  "cases": [
+    {
+      "case": "R_identity",
+      "rejected": true
+    },
+    {
+      "case": "prediction_as_label",
+      "rejected": true
+    },
+    {
+      "case": "scaffold",
+      "rejected": true
+    }
+  ],
+  "CPU_seconds": 0.296875,
+  "model_calls_added": 0
+}

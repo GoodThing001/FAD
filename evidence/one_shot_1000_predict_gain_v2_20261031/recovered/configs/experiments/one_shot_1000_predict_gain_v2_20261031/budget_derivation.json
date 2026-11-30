@@ -1,0 +1,20 @@
+{
+  "development": {
+    "cells": 180,
+    "maximum_contexts": 3420,
+    "maximum_predicts": 11043
+  },
+  "confirmation": {
+    "cells": 600,
+    "maximum_contexts": 7200,
+    "maximum_predicts": 31485
+  },
+  "generation": {
+    "maximum_pool_rows": 237104,
+    "maximum_contexts": 9,
+    "maximum_predicts": 1233
+  },
+  "sum_maximum_contexts": 10629,
+  "sum_maximum_predicts": 43761,
+  "sum_maximum_views": 350088
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ernie_round13_B_20261026_random",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/ernie_round13_B_20261026/tabicl.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "mode": "development",
+    "phase": "random"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expected_rows": 120,
+    "expect_exit_code": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "CPU_tests": {
+    "success": true,
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "model_calls": 0,
+    "CPU_seconds": 13.311055424000001,
+    "wall_seconds": 13.315057277679443,
+    "fixture_root": "runs/batch_information_gain_20261103_CPU_remote/CPU_fixture"
+  },
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  },
+  "memory_available_GiB": 191.11102676391602,
+  "disk_free_GiB": 129.95439529418945,
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607 MiB, 11160 MiB, 98 %\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607 MiB, 13287 MiB, 95 %\n",
+  "model_calls_added": 0
+}

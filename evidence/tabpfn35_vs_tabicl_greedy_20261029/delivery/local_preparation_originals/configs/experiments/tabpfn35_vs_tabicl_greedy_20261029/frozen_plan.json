@@ -1,0 +1,164 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "data_path": "data/latest_20261021/dataset.csv",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "target": "gbsa",
+  "direction": "minimize",
+  "TabICL": {
+    "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+    "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+    "inference_kwargs": {
+      "use_amp": false,
+      "use_fa3": false,
+      "kv_cache": false,
+      "batch_size": 1,
+      "offload_mode": false,
+      "n_jobs": 1,
+      "inference_config": {
+        "COL_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ROW_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ICL_CONFIG": {
+          "safety_factor": 0.25
+        }
+      }
+    },
+    "numeric_environment": {
+      "torch": "2.9.1+cu130",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "einops": "0.8.1"
+    }
+  },
+  "TabPFN": {
+    "package_version": "9.0.0",
+    "software_commit": "c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "model_repository": "Prior-Labs/tabpfn_3_5",
+    "model_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+    "weight_filename": "tabpfn-v3.5-20260909.safetensors",
+    "factory": "TabPFNRegressor.create_default_for_version(ModelVersion.V3_5, ...)",
+    "n_estimators": 8,
+    "inference_precision": "torch.float32",
+    "fit_mode": "fit_preprocessors",
+    "tuning_config": null,
+    "output": "original-scale regression mean",
+    "other_parameters": "native V3_5 defaults; save expanded configuration; no V2 InferenceConfig reuse",
+    "source_path": "external/tabpfn35_native_20261028/TabPFN-c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "weight_path": "external/tabpfn35_native_20261028/tabpfn-v3.5-20260909.safetensors",
+    "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+  },
+  "executables": {
+    "T": "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "C": "/home/hzeng/envs/tabpfn35_native_20261028/bin/python"
+  },
+  "repeat_tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "task": "tabpfn35_vs_tabicl_greedy_20261029",
+  "status": "FROZEN_BEFORE_SCORING",
+  "seeds": [
+    191001,
+    191002,
+    191003,
+    191004,
+    191005,
+    191006,
+    191007,
+    191008,
+    191009,
+    191010,
+    191011,
+    191012,
+    191013,
+    191014,
+    191015,
+    191016,
+    191017,
+    191018,
+    191019,
+    191020,
+    191021,
+    191022,
+    191023,
+    191024,
+    191025,
+    191026,
+    191027,
+    191028,
+    191029,
+    191030
+  ],
+  "repeat_seeds": [
+    191001,
+    191015,
+    191030
+  ],
+  "arms": [
+    "T",
+    "C"
+  ],
+  "initial_rows": 200,
+  "pool_rows": 1403,
+  "holdout_rows": 401,
+  "batches": 5,
+  "batch_rows": 20,
+  "known_sizes": [
+    200,
+    220,
+    240,
+    260,
+    280,
+    300
+  ],
+  "seed_derivation": {
+    "algorithm": "SeedSequence([202610291900, seed, stream]).generate_state(1,dtype=uint32)[0]",
+    "split": 0,
+    "T": 1,
+    "C": 2,
+    "tie": "candidate_id ascending, no RNG draws"
+  },
+  "bootstrap": {
+    "logical_seed": 202610291903,
+    "replicates": 10000,
+    "confidence": 0.95
+  },
+  "gates": {
+    "mean_discovery_regret_benefit_min": 0.1,
+    "CI_lower_above": 0,
+    "pool_top10_recall_delta_min": -0.02,
+    "common_T_spearman_delta_min": -0.01,
+    "median_full_replay_C_over_T_max": 5
+  },
+  "no_automatic_confirmation": true,
+  "no_monitoring": true,
+  "arm_order": "T then C for even zero-based seed index; C then T for odd; repeat uses same index rule",
+  "cold_scope": "one fresh process per context; full arm wall includes encoding, scheduling,6 states,5 complete batch submissions/returns,own holdout and records; cross evaluator separately",
+  "history_not_reopened": [
+    "round12",
+    "five_arm_KB",
+    "tabpfn35_native_recovery2_20261028"
+  ],
+  "unknown_categories": "native -1 then supported missing NaN; finite final predictions required"
+}

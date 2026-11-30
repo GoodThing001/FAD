@@ -1,0 +1,8 @@
+{
+  "phase": "preflight",
+  "task": "synthetic",
+  "seed": 2026110919,
+  "arm": "P_B",
+  "counts": {},
+  "time_unix": 1794221260.9096417
+}

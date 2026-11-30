@@ -1,0 +1,12 @@
+{
+  "development_random_run": "surrogate_round4_development_random_20261024",
+  "development_motif_run": "surrogate_round4_development_motif_20261024",
+  "development_audit_status": "PASS",
+  "T01_minus_B02_random_mean_spearman": -0.0016985456915729871,
+  "F_T_minus_F_EQ_random_mean_spearman": 0.0002381574594334764,
+  "promotion": {"T01": false, "F_T": false},
+  "confirmation": "not_run_by_frozen_stop_rule",
+  "model_decision": "retain_fixed_XGB_P12",
+  "fusion_decision": "retain_fixed_equal_rank_three_member_fusion",
+  "summary": "reports/surrogate_round4_20261024/development_summary.json"
+}

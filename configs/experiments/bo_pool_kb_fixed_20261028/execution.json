@@ -1,0 +1,10 @@
+{
+  "name": "bo_pool_kb_fixed_20261028",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/bo_pool_kb_fixed_20261028/launch.py",
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 150
+  }
+}

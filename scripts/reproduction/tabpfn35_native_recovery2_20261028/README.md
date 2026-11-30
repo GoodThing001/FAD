@@ -1,0 +1,9 @@
+# 独立TabPFN35执行层
+
+固定方案：configs/experiments/tabpfn35_native_recovery2_20261028/frozen_plan.json。官方算法保持不变，适配器仅固定接口、采集原生视图和训练统计。worker每进程一个新上下文；driver负责单GPU顺序执行、尝试记账、资源边界与完整预算准入；audit/analysis只读取保存数组，不加载模型。
+
+入口通过scripts/run_experiment.py调用launch.py。有效矩阵为3个合成上下文及9预测、180主开发、18独立重复、18完整冷计时：219个有效动作、225个验收预测、1800个验收视图。原T合成上下文只接收一次；另保留原P与续跑1的P两个失败动作，物理账为221行，累计221上下文、227预测尝试、1816计费视图。既有调用和时间不退款。
+
+state_record.py、budget_contract.py复用CPU验证包。适配器每次预测后以attach_validation_aliases产生同一组事件供差异解释和保存；common使用实际限制，audit校验累计预算契约，analysis分别读取两份历史失败成本。原模型、表示、权重、FP32、8视图、划分和门槛固定。
+
+失败停止，已有action目录不自动重试。环境安装和权重下载与科学矩阵分列；一份通用权重供各独立进程只读加载。交付复算仅读取保存记录，完整模型重复与冷计时均已包含在上述调用中。

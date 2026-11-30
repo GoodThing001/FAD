@@ -1,0 +1,16 @@
+{
+  "implementation": "scripts/reproduction/rna_vns_ils_20261102",
+  "source_plan": "reports/rna_vns_ils_plan_20261102/study_plan.json",
+  "query_domain": "X, including measured D0 support; original R100 excluded",
+  "recommendation_domain": "P = X minus D0",
+  "neighborhood_support": "measured D0 neighbors are queryable prediction support and charged normally, never new recommendations",
+  "single_search": "best strictly improving queried single, tie by ACGU code",
+  "double_screen": "all X distance2 candidates, charged and truncated in code order; random landing fixed before scores",
+  "archive_scope": "restart source only; identical final nomination rule in all arms",
+  "auxiliary_test": "10000 paired seed sign flips, two-sided, add-one p; Holm across four auxiliary contrasts",
+  "physical_model_budget": {"loads": 1, "contexts": 1, "prediction_attempts": 599, "views": 4792},
+  "search_physical_model_calls": 0,
+  "final_packet_status": "PENDING_PROTOCOL/PARKED",
+  "label_intake_and_R_reveal": "not enabled for this new batch; generic runner routes reject these actions",
+  "current_task": "implementation_CPU_tests_and_independent_audit_only"
+}

@@ -1,0 +1,903 @@
+{
+  "started_unix": 1793098211.3629084,
+  "started_BJT": "2026-10-27T18:50:11.362908+08:00",
+  "remote_root": "C:\\Users\\zh\\project\\FMN_R16_COLUMNS_20261027",
+  "run_id": "rna_round16_columns_3080_20261027_background_recording1",
+  "new_model_calls": 0,
+  "remote_files_written": 0,
+  "observation": {
+    "worker0_progress.json": {
+      "pid": 11036,
+      "time_unix": 1793098211.0097628,
+      "seed": 171007,
+      "phase": "random",
+      "unit": "ADD_1586",
+      "ledger": {
+        "contexts_attempted": 13923,
+        "contexts_completed": 13923,
+        "predicts_attempted": 13923,
+        "predicts_completed": 13922,
+        "views_charged": 111384,
+        "views_completed": 111376,
+        "inherited": 2650,
+        "accepted": 16572
+      }
+    },
+    "worker1_progress.json": {
+      "pid": 7472,
+      "time_unix": 1793098209.9063437,
+      "seed": 171008,
+      "phase": "random",
+      "unit": "ADD_1619",
+      "ledger": {
+        "contexts_attempted": 13928,
+        "contexts_completed": 13928,
+        "predicts_attempted": 13928,
+        "predicts_completed": 13927,
+        "views_charged": 111424,
+        "views_completed": 111416,
+        "inherited": 2678,
+        "accepted": 16605
+      }
+    },
+    "resources.json": {
+      "wall_seconds": 23481.40959072113,
+      "peak_combined_RSS_GiB": 3.052715301513672,
+      "peak_device_used_GiB": 2.42578125,
+      "memory_includes_windows_venv_redirector_descendants": true,
+      "per_process_NVML_memory_GiB": null,
+      "per_process_memory_source": "worker Torch allocated/reserved records; WDDM process NVML unavailable"
+    },
+    "processes.json": {
+      "pids": [
+        22412,
+        15920
+      ],
+      "workers": 2,
+      "start_unix": 1793074726.1437025,
+      "deadline_unix": 1793894356.1437025
+    },
+    "FAILED.json": null,
+    "worker0_FAILED.json": null,
+    "worker1_FAILED.json": null,
+    "worker0_DONE.json": null,
+    "worker1_DONE.json": null,
+    "COMPLETE.json": null
+  },
+  "processes": [
+    {
+      "pid": 7472,
+      "name": "pythonw.exe",
+      "command": "D:\\anaconda\\envs\\fad\\pythonw.exe -B -m scripts.reproduction.rna_round16_columns_3080_20261027.background_worker --shard 1",
+      "created_unix": 1793074726.1583805,
+      "RSS_bytes": 1466662912,
+      "threads": 5,
+      "CPU_times": {
+        "user": 19865.40625,
+        "system": 2478.984375,
+        "children_user": 0.0,
+        "children_system": 0.0
+      }
+    },
+    {
+      "pid": 11036,
+      "name": "pythonw.exe",
+      "command": "D:\\anaconda\\envs\\fad\\pythonw.exe -B -m scripts.reproduction.rna_round16_columns_3080_20261027.background_worker --shard 0",
+      "created_unix": 1793074726.1544976,
+      "RSS_bytes": 1463525376,
+      "threads": 5,
+      "CPU_times": {
+        "user": 19776.828125,
+        "system": 2540.875,
+        "children_user": 0.0,
+        "children_system": 0.0
+      }
+    },
+    {
+      "pid": 15920,
+      "name": "pythonw.exe",
+      "command": "C:\\Users\\zh\\project\\FMN_R16_COLUMNS_20261027\\.venv_tabicl\\Scripts\\pythonw.exe -B -m scripts.reproduction.rna_round16_columns_3080_20261027.background_worker --shard 1",
+      "created_unix": 1793074726.151855,
+      "RSS_bytes": 4440064,
+      "threads": 1,
+      "CPU_times": {
+        "user": 0.0,
+        "system": 0.0,
+        "children_user": 0.0,
+        "children_system": 0.0
+      }
+    },
+    {
+      "pid": 22412,
+      "name": "pythonw.exe",
+      "command": "C:\\Users\\zh\\project\\FMN_R16_COLUMNS_20261027\\.venv_tabicl\\Scripts\\pythonw.exe -B -m scripts.reproduction.rna_round16_columns_3080_20261027.background_worker --shard 0",
+      "created_unix": 1793074726.1478653,
+      "RSS_bytes": 4444160,
+      "threads": 1,
+      "CPU_times": {
+        "user": 0.0,
+        "system": 0.0,
+        "children_user": 0.0,
+        "children_system": 0.0
+      }
+    }
+  ],
+  "sqlite_snapshots": [
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/predictions.sql",
+      "started_BJT": "2026-10-27T18:50:12.741912+08:00",
+      "finished_BJT": "2026-10-27T18:50:13.165321+08:00",
+      "states": {
+        "COMPLETE": 4172,
+        "INHERITED_IDENTICAL_PIPELINE": 823
+      },
+      "bytes": 123203636,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/predictions.sql",
+      "started_BJT": "2026-10-27T18:50:22.420360+08:00",
+      "finished_BJT": "2026-10-27T18:50:22.836247+08:00",
+      "states": {
+        "COMPLETE": 4172,
+        "INHERITED_IDENTICAL_PIPELINE": 823
+      },
+      "bytes": 123560054,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/predictions.sql",
+      "started_BJT": "2026-10-27T18:50:37.469941+08:00",
+      "finished_BJT": "2026-10-27T18:50:37.890814+08:00",
+      "states": {
+        "COMPLETE": 4173,
+        "INHERITED_IDENTICAL_PIPELINE": 822
+      },
+      "bytes": 123152176,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/predictions.sql",
+      "started_BJT": "2026-10-27T18:50:47.228965+08:00",
+      "finished_BJT": "2026-10-27T18:50:47.652801+08:00",
+      "states": {
+        "COMPLETE": 4172,
+        "INHERITED_IDENTICAL_PIPELINE": 823
+      },
+      "bytes": 123053728,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/predictions.sql",
+      "started_BJT": "2026-10-27T18:50:58.832429+08:00",
+      "finished_BJT": "2026-10-27T18:50:59.262610+08:00",
+      "states": {
+        "COMPLETE": 4174,
+        "INHERITED_IDENTICAL_PIPELINE": 821
+      },
+      "bytes": 124155653,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/predictions.sql",
+      "started_BJT": "2026-10-27T18:51:10.722353+08:00",
+      "finished_BJT": "2026-10-27T18:51:11.156755+08:00",
+      "states": {
+        "COMPLETE": 4147,
+        "INHERITED_IDENTICAL_PIPELINE": 848
+      },
+      "bytes": 123925067,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171007/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171007/predictions.sql",
+      "started_BJT": "2026-10-27T18:51:18.879077+08:00",
+      "finished_BJT": "2026-10-27T18:51:19.012719+08:00",
+      "states": {
+        "ATTEMPTED": 1,
+        "COMPLETE": 1443,
+        "INHERITED_IDENTICAL_PIPELINE": 184
+      },
+      "bytes": 39841899,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171008/predictions.sqlite",
+      "archive_path": "reports/rna_round16_columns_3080_20261027/background/seeds/171008/predictions.sql",
+      "started_BJT": "2026-10-27T18:51:21.638565+08:00",
+      "finished_BJT": "2026-10-27T18:51:21.771239+08:00",
+      "states": {
+        "ATTEMPTED": 1,
+        "COMPLETE": 1478,
+        "INHERITED_IDENTICAL_PIPELINE": 184
+      },
+      "bytes": 40775206,
+      "method": "mode=ro source backup into memory; SQL dump of consistent memory database; no remote destination file"
+    }
+  ],
+  "file_inventory": [
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/README.md",
+      "bytes": 940,
+      "read_started_BJT": "2026-10-27T18:50:11.437737+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.444746+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/background.json",
+      "bytes": 393,
+      "read_started_BJT": "2026-10-27T18:50:11.444746+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.449705+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/background_active.json",
+      "bytes": 123159,
+      "read_started_BJT": "2026-10-27T18:50:11.449705+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.464637+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/background_frozen.json",
+      "bytes": 123119,
+      "read_started_BJT": "2026-10-27T18:50:11.464637+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.481620+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/background_recording1.json",
+      "bytes": 424,
+      "read_started_BJT": "2026-10-27T18:50:11.481620+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.486606+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/plan.json",
+      "bytes": 3026,
+      "read_started_BJT": "2026-10-27T18:50:11.486606+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.487603+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/saved_review_recording1.json",
+      "bytes": 432,
+      "read_started_BJT": "2026-10-27T18:50:11.487603+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.492592+08:00"
+    },
+    {
+      "path": "configs/experiments/rna_round16_columns_3080_20261027/technical.json",
+      "bytes": 341,
+      "read_started_BJT": "2026-10-27T18:50:11.492592+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.497548+08:00"
+    },
+    {
+      "path": "data/active_dataset.json",
+      "bytes": 224,
+      "read_started_BJT": "2026-10-27T18:50:11.497548+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.503532+08:00"
+    },
+    {
+      "path": "data/registry.csv",
+      "bytes": 2354,
+      "read_started_BJT": "2026-10-27T18:50:11.503532+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:11.510542+08:00"
+    },
+    {
+      "path": "reports/rna_feature_adaptation_round16_20261027/features_canonical.npz",
+      "bytes": 5791818,
+      "read_started_BJT": "2026-10-27T18:50:11.510542+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.626251+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/processes.json",
+      "bytes": 139,
+      "read_started_BJT": "2026-10-27T18:50:12.626251+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.627248+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/resources.json",
+      "bytes": 337,
+      "read_started_BJT": "2026-10-27T18:50:12.627248+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.627248+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:50:12.627248+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.634200+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:50:12.634200+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.640184+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/distance_metrics.csv",
+      "bytes": 1621573,
+      "read_started_BJT": "2026-10-27T18:50:12.640184+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:12.741912+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/predictions.sql",
+      "bytes": 123203636,
+      "read_started_BJT": "2026-10-27T18:50:12.741912+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:22.297678+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171001/split.json",
+      "bytes": 43892,
+      "read_started_BJT": "2026-10-27T18:50:22.297678+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:22.319629+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:50:22.319629+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:22.320626+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:50:22.320626+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:22.321624+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/distance_metrics.csv",
+      "bytes": 1881195,
+      "read_started_BJT": "2026-10-27T18:50:22.321624+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:22.420360+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/predictions.sql",
+      "bytes": 123560054,
+      "read_started_BJT": "2026-10-27T18:50:22.420360+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:37.351258+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171002/split.json",
+      "bytes": 43895,
+      "read_started_BJT": "2026-10-27T18:50:37.351258+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:37.375194+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:50:37.375194+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:37.376191+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:50:37.376191+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:37.376191+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/distance_metrics.csv",
+      "bytes": 1674655,
+      "read_started_BJT": "2026-10-27T18:50:37.376191+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:37.469941+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/predictions.sql",
+      "bytes": 123152176,
+      "read_started_BJT": "2026-10-27T18:50:37.469941+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:47.121219+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171003/split.json",
+      "bytes": 43893,
+      "read_started_BJT": "2026-10-27T18:50:47.121219+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:47.136179+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:50:47.136179+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:47.136179+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:50:47.136179+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:47.136179+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/distance_metrics.csv",
+      "bytes": 1769125,
+      "read_started_BJT": "2026-10-27T18:50:47.136179+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:47.228965+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/predictions.sql",
+      "bytes": 123053728,
+      "read_started_BJT": "2026-10-27T18:50:47.228965+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:58.713776+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171004/split.json",
+      "bytes": 43893,
+      "read_started_BJT": "2026-10-27T18:50:58.713776+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:58.738681+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:50:58.738681+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:58.738681+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:50:58.738681+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:58.738681+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/distance_metrics.csv",
+      "bytes": 1862285,
+      "read_started_BJT": "2026-10-27T18:50:58.738681+08:00",
+      "read_finished_BJT": "2026-10-27T18:50:58.832429+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/predictions.sql",
+      "bytes": 124155653,
+      "read_started_BJT": "2026-10-27T18:50:58.832429+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:10.607660+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171005/split.json",
+      "bytes": 43897,
+      "read_started_BJT": "2026-10-27T18:51:10.607660+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:10.622620+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/COMPLETE.json",
+      "bytes": 59,
+      "read_started_BJT": "2026-10-27T18:51:10.622620+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:10.622620+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/array_audit.json",
+      "bytes": 200,
+      "read_started_BJT": "2026-10-27T18:51:10.622620+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:10.623618+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/distance_metrics.csv",
+      "bytes": 1678491,
+      "read_started_BJT": "2026-10-27T18:51:10.623618+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:10.722353+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/predictions.sql",
+      "bytes": 123925067,
+      "read_started_BJT": "2026-10-27T18:51:10.722353+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:18.864117+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171006/split.json",
+      "bytes": 43906,
+      "read_started_BJT": "2026-10-27T18:51:18.864117+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:18.879077+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171007/predictions.sql",
+      "bytes": 39841899,
+      "read_started_BJT": "2026-10-27T18:51:18.879077+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:21.628592+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171007/split.json",
+      "bytes": 43895,
+      "read_started_BJT": "2026-10-27T18:51:21.628592+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:21.638565+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171008/predictions.sql",
+      "bytes": 40775206,
+      "read_started_BJT": "2026-10-27T18:51:21.638565+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.628505+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/seeds/171008/split.json",
+      "bytes": 43888,
+      "read_started_BJT": "2026-10-27T18:51:24.628505+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.640475+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/worker0.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.640475+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.640475+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/worker0_progress.json",
+      "bytes": 386,
+      "read_started_BJT": "2026-10-27T18:51:24.640475+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.640475+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/worker1.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.640475+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.640475+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background/worker1_progress.json",
+      "bytes": 385,
+      "read_started_BJT": "2026-10-27T18:51:24.640475+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.641470+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/background_recording1_runner.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.641470+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.641470+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_launcher.err",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.641470+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.641470+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_launcher.out",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.641470+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.641470+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_ready.json",
+      "bytes": 1198,
+      "read_started_BJT": "2026-10-27T18:51:24.641470+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.648452+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_step_0.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:24.648452+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.648452+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_step_1.log",
+      "bytes": 5321,
+      "read_started_BJT": "2026-10-27T18:51:24.648452+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.660420+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/environment_step_2.log",
+      "bytes": 4339,
+      "read_started_BJT": "2026-10-27T18:51:24.660420+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.671390+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/freeze_decision.json",
+      "bytes": 419,
+      "read_started_BJT": "2026-10-27T18:51:24.671390+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.671390+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/main_shared_split_reference.json",
+      "bytes": 300627,
+      "read_started_BJT": "2026-10-27T18:51:24.671390+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.798051+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/pipeline_failed.json",
+      "bytes": 1191,
+      "read_started_BJT": "2026-10-27T18:51:24.798051+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.805032+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/recording1/admission.json",
+      "bytes": 1010,
+      "read_started_BJT": "2026-10-27T18:51:24.805032+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.811046+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/resource_probe.json",
+      "bytes": 2346,
+      "read_started_BJT": "2026-10-27T18:51:24.811046+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.817997+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/saved_review_recording1_runner.log",
+      "bytes": 278,
+      "read_started_BJT": "2026-10-27T18:51:24.817997+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:24.822984+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/shared_splits.json",
+      "bytes": 1503093,
+      "read_started_BJT": "2026-10-27T18:51:24.822984+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.096781+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/FAILED.json",
+      "bytes": 471,
+      "read_started_BJT": "2026-10-27T18:51:25.096781+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.101768+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/decision.json",
+      "bytes": 4738,
+      "read_started_BJT": "2026-10-27T18:51:25.101768+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.110744+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_P.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:25.110744+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.110744+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_P.npz",
+      "bytes": 13857,
+      "read_started_BJT": "2026-10-27T18:51:25.110744+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.117725+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_P_ledger.json",
+      "bytes": 225,
+      "read_started_BJT": "2026-10-27T18:51:25.117725+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.124707+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_P_ready.json",
+      "bytes": 96,
+      "read_started_BJT": "2026-10-27T18:51:25.124707+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.129694+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_P_result.json",
+      "bytes": 843,
+      "read_started_BJT": "2026-10-27T18:51:25.129694+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.136675+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_go.json",
+      "bytes": 38,
+      "read_started_BJT": "2026-10-27T18:51:25.136675+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.141661+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_single.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:25.141661+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.141661+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_single.npz",
+      "bytes": 13875,
+      "read_started_BJT": "2026-10-27T18:51:25.141661+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.148643+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_single_ledger.json",
+      "bytes": 225,
+      "read_started_BJT": "2026-10-27T18:51:25.148643+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.149640+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_single_ready.json",
+      "bytes": 95,
+      "read_started_BJT": "2026-10-27T18:51:25.149640+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.155624+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/parallel_single_result.json",
+      "bytes": 843,
+      "read_started_BJT": "2026-10-27T18:51:25.155624+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.160611+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_P.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:25.160611+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.160611+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_P.npz",
+      "bytes": 13856,
+      "read_started_BJT": "2026-10-27T18:51:25.160611+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.168590+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_P_ledger.json",
+      "bytes": 225,
+      "read_started_BJT": "2026-10-27T18:51:25.168590+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.169587+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_P_ready.json",
+      "bytes": 97,
+      "read_started_BJT": "2026-10-27T18:51:25.169587+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.176568+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_P_result.json",
+      "bytes": 847,
+      "read_started_BJT": "2026-10-27T18:51:25.176568+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.181554+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_single.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:25.181554+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.181554+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_single.npz",
+      "bytes": 13875,
+      "read_started_BJT": "2026-10-27T18:51:25.181554+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.187539+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_single_ledger.json",
+      "bytes": 225,
+      "read_started_BJT": "2026-10-27T18:51:25.187539+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.188536+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_single_ready.json",
+      "bytes": 96,
+      "read_started_BJT": "2026-10-27T18:51:25.188536+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.194520+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical/serial_single_result.json",
+      "bytes": 845,
+      "read_started_BJT": "2026-10-27T18:51:25.194520+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.199506+08:00"
+    },
+    {
+      "path": "reports/rna_round16_columns_3080_20261027/technical_runner.log",
+      "bytes": 746,
+      "read_started_BJT": "2026-10-27T18:51:25.199506+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.205491+08:00"
+    },
+    {
+      "path": "runs/rna_round16_columns_3080_20261027_background_recording1/config.json",
+      "bytes": 614,
+      "read_started_BJT": "2026-10-27T18:51:25.205491+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.212472+08:00"
+    },
+    {
+      "path": "runs/rna_round16_columns_3080_20261027_background_recording1/run_manifest.json",
+      "bytes": 4557,
+      "read_started_BJT": "2026-10-27T18:51:25.212472+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.221448+08:00"
+    },
+    {
+      "path": "runs/rna_round16_columns_3080_20261027_background_recording1/stdout.log",
+      "bytes": 0,
+      "read_started_BJT": "2026-10-27T18:51:25.221448+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.221448+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/README.md",
+      "bytes": 483,
+      "read_started_BJT": "2026-10-27T18:51:25.221448+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.227432+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/audit.py",
+      "bytes": 2931,
+      "read_started_BJT": "2026-10-27T18:51:25.227432+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.237405+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/background_driver.py",
+      "bytes": 3385,
+      "read_started_BJT": "2026-10-27T18:51:25.237405+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.245384+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/background_worker.py",
+      "bytes": 4973,
+      "read_started_BJT": "2026-10-27T18:51:25.245384+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.255359+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/bootstrap.py",
+      "bytes": 1875,
+      "read_started_BJT": "2026-10-27T18:51:25.255359+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.263337+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/common.py",
+      "bytes": 4275,
+      "read_started_BJT": "2026-10-27T18:51:25.263337+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.273310+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/freeze.py",
+      "bytes": 3533,
+      "read_started_BJT": "2026-10-27T18:51:25.273310+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.282286+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/launch_background.py",
+      "bytes": 282,
+      "read_started_BJT": "2026-10-27T18:51:25.282286+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.288269+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/launch_technical.py",
+      "bytes": 278,
+      "read_started_BJT": "2026-10-27T18:51:25.288269+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.295251+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/pipeline.py",
+      "bytes": 1887,
+      "read_started_BJT": "2026-10-27T18:51:25.295251+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.302232+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/pipeline_local_wheel.py",
+      "bytes": 1753,
+      "read_started_BJT": "2026-10-27T18:51:25.302232+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.309214+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/prepare_local_wheel.py",
+      "bytes": 2051,
+      "read_started_BJT": "2026-10-27T18:51:25.309214+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.317192+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/summarize.py",
+      "bytes": 5503,
+      "read_started_BJT": "2026-10-27T18:51:25.317192+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.329239+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/technical_driver.py",
+      "bytes": 5261,
+      "read_started_BJT": "2026-10-27T18:51:25.329239+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.338215+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_20261027/technical_worker.py",
+      "bytes": 2340,
+      "read_started_BJT": "2026-10-27T18:51:25.338215+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.346194+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/README.md",
+      "bytes": 486,
+      "read_started_BJT": "2026-10-27T18:51:25.346194+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.351181+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/background_driver.py",
+      "bytes": 3791,
+      "read_started_BJT": "2026-10-27T18:51:25.351181+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.359159+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/launch.py",
+      "bytes": 305,
+      "read_started_BJT": "2026-10-27T18:51:25.359159+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.368135+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/pipeline.py",
+      "bytes": 1289,
+      "read_started_BJT": "2026-10-27T18:51:25.368135+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.376114+08:00"
+    },
+    {
+      "path": "scripts/reproduction/rna_round16_columns_3080_recording1_20261027/review_saved.py",
+      "bytes": 3583,
+      "read_started_BJT": "2026-10-27T18:51:25.376114+08:00",
+      "read_finished_BJT": "2026-10-27T18:51:25.383095+08:00"
+    }
+  ],
+  "gpu_csv": "0, NVIDIA GeForce RTX 3080 Ti, 83, 1654, 12288",
+  "finished_unix": 1793098285.383095,
+  "finished_BJT": "2026-10-27T18:51:25.383095+08:00",
+  "scope": "each SQLite is transactionally consistent; changing logs/status files have individual read timestamps, not one global atomic instant"
+}

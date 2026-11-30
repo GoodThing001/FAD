@@ -1,0 +1,10 @@
+{
+  "status": "awaiting_labels",
+  "candidate_package_status": "READY_FOR_REVIEW",
+  "batch_id": "one_shot_1000_design_v1_20261030",
+  "pending": 1000,
+  "protocol_id": "PENDING_PROTOCOL",
+  "measurement_submissions": 0,
+  "new_labels": 0,
+  "post_label_model_calls": 0
+}

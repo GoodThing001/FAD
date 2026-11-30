@@ -1,0 +1,54 @@
+[
+  {
+    "path": "docs\\项目记录\\一次性1000条MMGBSA候选设计_冻结方案_20261030.md",
+    "bytes_read": 21328
+  },
+  {
+    "path": "reports\\one_shot_1000_design_v1_20261030\\交付报告.md",
+    "bytes_read": 6940
+  },
+  {
+    "path": "reports\\one_shot_1000_design_v1_20261030\\evaluation_protocol.md",
+    "bytes_read": 2534
+  },
+  {
+    "path": "docs\\汇报\\03_专项比较\\选样与标签量\\TabPFN_C12与TabICL动态贪心同预算比较报告_20261029.md",
+    "bytes_read": 20218
+  },
+  {
+    "path": "docs\\汇报\\03_专项比较\\选样与标签量\\五臂有限池选样KB修订比较与完整成本报告_20261028.md",
+    "bytes_read": 12363
+  },
+  {
+    "path": "docs\\汇报\\03_专项比较\\选样与标签量\\固定TabICL标签量与覆盖学习曲线报告_20261027.md",
+    "bytes_read": 9190
+  },
+  {
+    "path": "docs\\汇报\\03_专项比较\\选样与标签量\\深度集成不确定性与TabICL贪心有限池离线比较_20261028_保存记录独立复算.md",
+    "bytes_read": 11055
+  },
+  {
+    "path": "reports/one_shot_1000_design_v1_20261030/predictions.json",
+    "predictions_read": 106266
+  },
+  {
+    "path": "reports/one_shot_1000_design_v1_20261030/selection.json",
+    "selection_fields": [
+      "R",
+      "G",
+      "M",
+      "C",
+      "owner",
+      "selection_order",
+      "mechanism",
+      "coverage_trace",
+      "families",
+      "family_schedule",
+      "family_steps",
+      "backgrounds",
+      "source_order",
+      "new_A_permutations",
+      "quotas"
+    ]
+  }
+]

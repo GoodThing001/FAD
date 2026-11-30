@@ -1,0 +1,16 @@
+{
+  "status": "PASS_INDEPENDENT_HANDOFF_AND_RETURN_AUDIT",
+  "checks": 48,
+  "failed_checks": [],
+  "scientific_checks_reused": 478,
+  "scientific_checks_rerun": 0,
+  "model_calls_added": 0,
+  "actual_received_labels": 0,
+  "actual_R_revealed": false,
+  "protocol_id": "PENDING_PROTOCOL",
+  "run_marker": "PARKED",
+  "audit_body_wall_seconds": 0.1065974235534668,
+  "audit_body_CPU_seconds": 0.09375,
+  "process_start_to_receipt_wall_seconds": 0.22657561302185059,
+  "self_CPU_seconds_through_receipt": 0.234375
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS_INDEPENDENT_PROTOCOL_AND_DELIVERY_AUDIT",
+  "scientific_checks_passed": 478,
+  "metadata_checks_total": 40,
+  "failed_checks": [],
+  "model_calls_added": 0,
+  "measurement_submissions": 0,
+  "protocol_id": "PENDING_PROTOCOL",
+  "run_marker": "PARKED",
+  "candidate_count": 1000,
+  "external_holdout_count": 100,
+  "original_call_ledger": {
+    "model_loads_attempted": 1,
+    "model_loads_completed": 1,
+    "contexts_attempted": 1,
+    "contexts_completed": 1,
+    "predicts_attempted": 417,
+    "predicts_returned": 417,
+    "predicts_completed": 417,
+    "views_charged": 3336,
+    "views_completed": 3336
+  },
+  "protocol_binding_gap_closed": true,
+  "full_CPU_cost_qualified": false,
+  "wall_seconds": 11.63422441482544,
+  "CPU_seconds": 10.734375
+}

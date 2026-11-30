@@ -1,0 +1,196 @@
+{
+  "sample_unix": 1794215497.9664297,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_PB_LOCALRANK_20261109_R1",
+  "launch": {
+    "pid": 2108054,
+    "launch_unix": 1794214255.8537972,
+    "workspace": "/home/hzeng/project/FAD_SPEARMAN_PB_LOCALRANK_20261109_R1",
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "command": [
+      "nohup",
+      "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/run_experiment.py",
+      "configs/experiments/spearman_pb_localrank_20261109_r1/execute.json",
+      "--run-id",
+      "spearman_pb_localrank_20261109_r1"
+    ],
+    "frozen_started_unix": 1794213837.7728977,
+    "frozen_deadline_unix": 1794343437.7728977
+  },
+  "resource_admission": {
+    "sample_unix": 1794214255.8522022,
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "nvidia_smi": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 31382, 9\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 31431, 0\n",
+    "other_GPU_processes": "GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, 2107895, 656\nGPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 2107929, 656\n",
+    "distinct_existing_GPU_PIDs": [
+      2107895,
+      2107929
+    ],
+    "admitted_total_GPU_workers": 3,
+    "logical_cpus": 96,
+    "load": [
+      2.009765625,
+      2.478515625,
+      3.95068359375
+    ],
+    "free_RAM_bytes": 245391572992,
+    "free_disk_bytes": 42269904896,
+    "model_workers": 1,
+    "BLAS_threads": 1,
+    "allocator_cap_GiB": 25,
+    "GPU_process_cap_GiB": 28,
+    "tree_RSS_cap_GiB": 24
+  },
+  "progress": {
+    "status": "RUNNING",
+    "phase": "development",
+    "task": "OLD",
+    "seed": 51109025,
+    "arm": "P_B_B2",
+    "time_unix": 1794215497.213961,
+    "contexts": 88,
+    "predictions": 94,
+    "views": 752
+  },
+  "active_process": {
+    "name": "development",
+    "pid": 2109230,
+    "start_unix": 1794214584.6590679
+  },
+  "call_ledger": {
+    "contexts": 89,
+    "predictions": 94,
+    "views": 752,
+    "contexts_completed": 88,
+    "predictions_completed": 94,
+    "views_completed": 752,
+    "model_wall_seconds": 1207.7635357747786,
+    "CPU_seconds": 1208.3320178979995,
+    "action_count": 93
+  },
+  "controller_budget": {
+    "completed_process_seconds": 324.0560598373413,
+    "active_process_start_unix": 1794214584.6590679
+  },
+  "budget_admission": {
+    "status": "PASS",
+    "pilot_splits": 6,
+    "pilot_predictions": 18,
+    "remaining_splits": 84,
+    "remaining_predictions": 252,
+    "slow_complete_cell_seconds": 45.75524099031463,
+    "per_task_slowest_seconds": {
+      "OLD": 45.75524099031463,
+      "NEW": 27.309839146677405,
+      "A_GROUP": 28.25020265765488
+    },
+    "consumed_process_seconds": 324.0560598373413,
+    "safety_multiplier": 1.25,
+    "audit_delivery_reserve_seconds": 1800,
+    "estimated_remaining_seconds": 6604.300303983036,
+    "available_seconds": 86075.94394016266,
+    "shortfall_seconds": 0,
+    "frozen_limits": {
+      "contexts_attempted": 273,
+      "predicts_attempted": 279,
+      "views_charged": 2232
+    },
+    "conditional_confirmation": false
+  },
+  "process_costs": [
+    {
+      "name": "CPU_preflight",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_pb_localrank_20261109_r1.cpu_tests"
+      ],
+      "started_unix": 1794214259.4369133,
+      "wall_seconds": 6.146234512329102,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 4.13,
+      "peak_tree_RSS_bytes_sampled": 198144000,
+      "GPU_process_peak_bytes_sampled": null,
+      "GPU_samples": 0,
+      "GPU_query_timeouts": 0,
+      "sampling_seconds": 2,
+      "includes": "process startup imports encoding context prediction output and shutdown"
+    },
+    {
+      "name": "synthetic",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_pb_localrank_20261109_r1.worker",
+        "--synthetic"
+      ],
+      "started_unix": 1794214265.5842345,
+      "wall_seconds": 117.31160593032837,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 115.06,
+      "peak_tree_RSS_bytes_sampled": 4371865600,
+      "GPU_process_peak_bytes_sampled": 2061500416.0,
+      "GPU_samples": 52,
+      "GPU_query_timeouts": 0,
+      "sampling_seconds": 2,
+      "includes": "process startup imports encoding context prediction output and shutdown"
+    },
+    {
+      "name": "pilot",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_pb_localrank_20261109_r1.worker",
+        "--schedule",
+        "/home/hzeng/project/FAD_SPEARMAN_PB_LOCALRANK_20261109_R1/reports/spearman_pb_localrank_20261109_r1/schedules/pilot.json"
+      ],
+      "started_unix": 1794214382.9760563,
+      "wall_seconds": 200.59821939468384,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 198.60999999999999,
+      "peak_tree_RSS_bytes_sampled": 4274638848,
+      "GPU_process_peak_bytes_sampled": 2074083328.0,
+      "GPU_samples": 93,
+      "GPU_query_timeouts": 0,
+      "sampling_seconds": 2,
+      "includes": "process startup imports encoding context prediction output and shutdown"
+    }
+  ],
+  "preflight_complete": {
+    "status": "PASS",
+    "contexts": 3,
+    "predictions": 9,
+    "views": 72
+  },
+  "markers": [],
+  "report_markers": [],
+  "processes": [
+    {
+      "pid": 2108054,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 106991616
+    },
+    {
+      "pid": 2108062,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 201142272
+    },
+    {
+      "pid": 2109230,
+      "status": "running",
+      "name": "python",
+      "RSS_bytes": 3867709440
+    }
+  ],
+  "console_tail": "[run] spearman_pb_localrank_20261109_r1\n[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634\n[output] /home/hzeng/project/FAD_SPEARMAN_PB_LOCALRANK_20261109_R1/runs/spearman_pb_localrank_20261109_r1\n",
+  "log_tails": {
+    "development.log": "",
+    "pilot.log": "",
+    "synthetic.log": ""
+  }
+}

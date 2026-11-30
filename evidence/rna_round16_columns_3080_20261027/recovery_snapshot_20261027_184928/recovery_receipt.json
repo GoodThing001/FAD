@@ -1,0 +1,12 @@
+{
+  "status": "RECOVERY_BLOCKED_OR_FAILED",
+  "started_BJT": "2026-10-27T18:49:28.463682+08:00",
+  "destination": "evidence\\rna_round16_columns_3080_20261027\\recovery_snapshot_20261027_184928",
+  "new_model_calls": 0,
+  "remote_files_written": 0,
+  "one_time_observation": true,
+  "transport_exit_code": 1,
+  "archive_bytes": 21,
+  "elapsed_seconds": 2.898263931274414,
+  "error": "AssertionError('Traceback (most recent call last):\\r\\n  File \"<string>\", line 1, in <module>\\r\\n  File \"<string>\", line 41, in <module>\\r\\n  File \"D:\\\\anaconda\\\\envs\\\\fad\\\\lib\\\\tarfile.py\", line 1914, in open\\r\\n    t = cls(name, filemode, stream, **kwargs)\\r\\nTypeError: TarFile.__init__() got an unexpected keyword argument \\'compresslevel\\'\\r\\n')"
+}

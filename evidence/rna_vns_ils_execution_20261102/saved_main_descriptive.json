@@ -1,0 +1,60 @@
+{
+  "status": "SAVED_MAIN_DESCRIPTIVE_ONLY_AUDIT_PENDING",
+  "mechanism_directed_flags": {
+    "QUALIFIED": 33,
+    "FALLBACK_NO_PREDICTED_BARRIER": 23
+  },
+  "mechanism_support": {
+    "NEW": 396,
+    "D0": 4
+  },
+  "nomination_union": 91,
+  "G_D1_nomination_overlap": 74,
+  "R1_D1_nomination_overlap": 75,
+  "nonR_A_types": 545,
+  "nonR_B_types": 689,
+  "anchors": [
+    {
+      "anchor_block": 0,
+      "predicted_single_improvement": 0.0,
+      "predicted_N1_stall": true
+    },
+    {
+      "anchor_block": 1,
+      "predicted_single_improvement": 1.8440895080566406,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 2,
+      "predicted_single_improvement": 0.14427566528320312,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 3,
+      "predicted_single_improvement": 1.0473823547363281,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 4,
+      "predicted_single_improvement": 0.032695770263671875,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 5,
+      "predicted_single_improvement": 0.770111083984375,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 6,
+      "predicted_single_improvement": 1.0963592529296875,
+      "predicted_N1_stall": false
+    },
+    {
+      "anchor_block": 7,
+      "predicted_single_improvement": 2.4521331787109375,
+      "predicted_N1_stall": false
+    }
+  ],
+  "real_labels_received": 0,
+  "model_calls_added": 0
+}

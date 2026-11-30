@@ -1,0 +1,41 @@
+{
+  "plan_id": "surrogate_round7_20261024",
+  "data": "data/latest_20261021/dataset.csv",
+  "target": "gbsa",
+  "direction": "minimize",
+  "design_positions_1based": [115,116,117,118,119,133,134,135,136,137,138,139],
+  "split": "train_test_split canonical indices with integer test_size=401 and random_state=seed; permute remaining 1603 with default_rng(seed+600000); first 200 known, next 1403 P0",
+  "batch_size": 20,
+  "batches": 5,
+  "arms": {
+    "A_random": "sixth-round uniform without replacement: default_rng(seed+900000+batch).choice(remaining_pool,20,replace=False)",
+    "B_xgb_dynamic": "fixed XGB+P12 raw squared-error, fit initial 200; after each returned batch refit with all known labels; select 20 lowest current predictions",
+    "C_xgb_static": "same initial XGB+P12 fit as B, rank all P0 once; batches are consecutive rank positions 1-20 through 81-100; returned labels never alter ranking",
+    "D_rf_dynamic": "fixed RF+P raw squared-error, fit initial 200; after each returned batch refit with all known labels; select 20 lowest current predictions"
+  },
+  "model_source": "scripts/reproduction/refresh_benchmark_20261021.py make_model, unchanged frozen XGB and RF parameters",
+  "features": "XGB=P12 48 one-hot columns; RF=P 596 one-hot columns; current149nt sequence blocks only; nonconstant columns and StandardScaler fit on current known training portion",
+  "final_holdout_evaluator": "fresh fixed XGB+P12 raw squared-error fitted on each arm's 300 returned+initial labels after batch 5; same specification all arms; never influences selection",
+  "tie_rule": "prediction rounded to 12 decimals then canonical index ascending; holdout Spearman uses unrounded predictions",
+  "pool_top_count": "ceil(0.10*actual P0 size)=141; oracle labels for evaluation only",
+  "primary_endpoint": "min gbsa among 100 newly queried P0 members minus min gbsa in P0; lower is better; exclude initial 200",
+  "primary_comparisons": {
+    "feedback_B_vs_C": "C_xgb_static regret minus B_xgb_dynamic regret; positive means feedback value; diagnostic only",
+    "proxy_D_vs_B": "B_xgb_dynamic regret minus D_rf_dynamic regret; positive means RF discovery gain"
+  },
+  "multiplicity": "two-sided paired bootstrap 97.5% intervals for each of two primary development comparisons, Bonferroni FWER 0.05; 10000 seed-level resamples, fixed RNG 20261024; 1e-12 win/tie/loss tolerance",
+  "development_rf_promotion_gate": {
+    "mean_regret_benefit_at_least": 0.5,
+    "adjusted_ci_lower_above": 0.0,
+    "pool_top10_recall_delta_at_least": 0.02,
+    "final_common_xgb_holdout_spearman_delta_at_least": -0.02,
+    "final_common_xgb_holdout_top10_recall_delta_at_least": -0.02,
+    "median_selection_plus_feedback_cost_ratio_at_most": 8.0,
+    "wins_greater_than_losses": true
+  },
+  "confirmation_rf_adoption_gate": "100 fresh paired seeds: mean discovery regret benefit D vs B >=0.5, two-sided paired 95% CI lower >0, pool top10 recall delta >=0.02, final common-XGB holdout Spearman and top10 recall deltas each >=-0.02, median selection+feedback cost ratio <=8, wins>losses. Otherwise retain B.",
+  "feedback_interpretation": "B vs C is a diagnostic; CI crossing zero is inconclusive, not equivalence and does not automatically select static C",
+  "seeds": {"development":{"start":81001,"count":30},"conditional_confirmation":{"start":82001,"count":100},"smoke":{"start":89999,"count":1}},
+  "max_training_workers": 7,
+  "stop_rule": "Only D can enter confirmation. No additional arms, hyperparameter search, batch-size or budget expansion; if D fails development gate stop and retain current B dynamic XGB greedy."
+}

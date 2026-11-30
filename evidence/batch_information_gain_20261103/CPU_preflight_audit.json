@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "methods": [
+    "v2_R",
+    "IVR",
+    "LCMD",
+    "greedy"
+  ],
+  "selected_rows_each": 900,
+  "synthetic_predictions_only": true,
+  "model_calls": 0,
+  "CPU_seconds": 1.515625,
+  "wall_seconds": 1.5672814846038818
+}

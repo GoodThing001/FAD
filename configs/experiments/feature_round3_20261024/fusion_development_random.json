@@ -1,0 +1,21 @@
+{
+  "name": "feature_round3_fusion_development_random",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/feature_round3_fusion_20261024.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "plan": "configs/experiments/feature_round3_20261024/frozen_plan.json",
+    "data": "data/latest_20261021/dataset.csv",
+    "source-run": "runs/feature_round3_group_development_random_20261024",
+    "phase": "random",
+    "seed-start": 41001,
+    "seeds": 30,
+    "workers": 6
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 60
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-09",
+  "batch_id": "one_shot_1000_predict_gain_v2_20261031",
+  "status": "STAGED_AWAITING_EXPERIMENT_APPROVAL",
+  "source_path": "D:\\xwechat_files\\wxid_oc640zlokypg22_2d51\\msg\\file\\2026-11\\待测数据.xlsx",
+  "source_copy": "restricted_source/待测数据.xlsx",
+  "source_headers": [
+    "源文件",
+    "r_i_docking_score",
+    "Sequence",
+    "LEN",
+    "r_psp_MMGBSA_dG_Bind"
+  ],
+  "field_mapping": {
+    "r_psp_MMGBSA_dG_Bind": "gbsa",
+    "r_i_docking_score": "dock",
+    "Sequence": "Sequence",
+    "LEN": "length"
+  },
+  "source_rows": 1000,
+  "unique_sequences": 1000,
+  "matched_frozen_candidates": 1000,
+  "missing_candidates": 0,
+  "unknown_candidates": 0,
+  "duplicate_candidates": 0,
+  "overlap_D0": 0,
+  "rows_with_finite_gbsa": 1000,
+  "sequence_length": 149,
+  "scaffold_check": "PASS",
+  "length_handling": "All LEN(Crow) formulas and cached values agree with independently computed length 149.",
+  "nonR_rows": 900,
+  "R_sealed_rows": 100,
+  "base_rows": 2004,
+  "prepared_training_rows": 2904,
+  "compatibility": {
+    "status": "USER_CONFIRMED_SAME_AS_FAD_LATEST_20261021",
+    "confirmation": "是的 沿用之前的数据集",
+    "date": "2026-11-09",
+    "scope": "Same MMGBSA calculation workflow, units and aggregation as original 2004 rows."
+  },
+  "numeric_and_identity_QC": "PASS",
+  "measurement_QC_document": null,
+  "formal_intake_completed": false,
+  "protocol_binding": "PENDING_PROTOCOL",
+  "formal_protocol_note": "The existing batch binding is unchanged. User compatibility confirmation is retained for the approved intake step.",
+  "training_allowed_now": false,
+  "R_labels_revealed": false,
+  "R_statistics_published": false,
+  "model_calls_added": 0,
+  "active_dataset_changed": false,
+  "fields_excluded_from_model_inputs": [
+    "gbsa",
+    "dock",
+    "source_file",
+    "length"
+  ]
+}

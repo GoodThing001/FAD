@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "report": "docs/汇报/P_B紧凑B片段关系与训练内秩目标比较报告_20261109.md",
+  "formal_predictions": 270,
+  "source_audit_status": "PASS",
+  "scientific_audit_repeated": false,
+  "new_contexts": 0,
+  "new_predicts": 0,
+  "cost_scope": {
+    "frozen_start_to_initial_delivery_seconds": 4183.142023324966,
+    "context_CUDA_event_seconds": 1428.2432360839844,
+    "prediction_CUDA_event_seconds": 418.0450469970703,
+    "remote_archive_build_seconds": null,
+    "full_cold_deployment_seconds": null
+  },
+  "checks": [
+    "saved decision and report numeric correspondence",
+    "paired process cost scope",
+    "rank score and inverse mapping distinction",
+    "secondary metric tradeoffs",
+    "linked evidence exists"
+  ]
+}

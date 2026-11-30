@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "test_body_wall_seconds": 12.184457302093506,
+  "test_body_CPU_seconds": 11.375,
+  "process_start_to_receipt_wall_seconds": 12.361894607543945,
+  "self_CPU_seconds_through_receipt": 11.578125,
+  "fixture_root": "D:\\PyCharm_\\FAD_clean\\evidence\\lr_cpu_69217700",
+  "model_modules_loaded": [],
+  "model_calls_added": 0,
+  "real_measurement_ingest": 0,
+  "real_R_reveal": 0
+}

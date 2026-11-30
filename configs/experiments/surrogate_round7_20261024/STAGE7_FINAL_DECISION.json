@@ -1,0 +1,21 @@
+{
+  "plan_id": "surrogate_round7_20261024",
+  "development_run": "surrogate_round7_development_20261024",
+  "development_prediction_query_audit": "PASS",
+  "feedback_B_vs_C_mean_regret_benefit": 0.7601616766594901,
+  "feedback_B_vs_C_adjusted_ci97_5": [0.18526675175222404, 1.3547292911727271],
+  "feedback_B_vs_C_win_tie_loss": [16, 11, 3],
+  "rf_D_vs_B_mean_regret_benefit": 0.5275551451287707,
+  "rf_D_vs_B_adjusted_ci97_5": [0.09785779165449653, 1.0291859290529037],
+  "rf_D_vs_B_pool_top10_recall_delta": 0.0018912529550827414,
+  "rf_D_vs_B_required_recall_delta": 0.02,
+  "rf_D_vs_B_win_tie_loss": [9, 18, 3],
+  "rf_development_gate_passed": false,
+  "conditional_100_seed_confirmation": "not_started_by_frozen_stop_rule",
+  "adopted_selection": "B_xgb_dynamic",
+  "adopted_proxy": "fixed_XGB_P12_raw_squared_error",
+  "adopted_retraining": "after_every_returned_20_query_batch_including_final_batch",
+  "external_validation": false,
+  "summary": "reports/surrogate_round7_20261024/development_summary.json",
+  "report": "docs/汇报/第七轮反馈重训价值与低标签代理选择实验报告_20261024.md"
+}

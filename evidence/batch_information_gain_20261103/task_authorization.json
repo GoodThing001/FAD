@@ -1,0 +1,9 @@
+{
+  "authorized_unix": 1793686284.1289527,
+  "request": "5090 IVR LCMD v2 paired replay; CPU tests first; 24h task limit; new batch only after confirmed gain",
+  "calendar_limit_seconds": 86400,
+  "numeric_cutoff_seconds": 64800,
+  "reserve_for_audit_delivery_seconds": 21600,
+  "preserve_v2_and_R100": true,
+  "measurement_submission": false
+}

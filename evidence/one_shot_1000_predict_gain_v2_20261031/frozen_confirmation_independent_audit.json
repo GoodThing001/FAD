@@ -1,0 +1,14 @@
+{
+  "status": "PASS_INDEPENDENT_CPU_REPLAY",
+  "stage": "confirmation",
+  "cells": 600,
+  "final_units": 1800,
+  "exact_geometry_reselections": 600,
+  "independent_context_records": 5400,
+  "physical_predict_blocks": 10765,
+  "queried_rows": 1935459,
+  "maximum_native_view_mean_error": 0.0,
+  "wall_seconds": 223.37155037606135,
+  "CPU_seconds": 224.16680814400024,
+  "new_model_calls": 0
+}

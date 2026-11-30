@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "D0": "data/latest_20261021/dataset.csv",
+    "N": "data/experiments/real_label_gain_20261109/N.csv",
+    "S": "data/measurement_returns/facs_supplement_20261109/new_unique_379.csv",
+    "R": "data/experiments/real_label_gain_20261109/R_identities.csv"
+  },
+  "sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "S": "4d87a3365dd9dc1ec20e97b321be1b226353ddc276feb74733f152162f8a4ecd",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "counts": {
+    "D0": 2004,
+    "N": 900,
+    "S": 379,
+    "R": 100
+  },
+  "old_splits_exact": 30,
+  "reference_scaffold_verified": true,
+  "prepared_tables_match": true,
+  "R_truth_accessed": false
+}

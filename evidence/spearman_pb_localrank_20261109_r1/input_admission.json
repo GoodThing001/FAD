@@ -1,0 +1,676 @@
+{
+  "status": "PASS",
+  "task": "spearman_pb_localrank_20261109_r1",
+  "input_sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "rows": {
+    "D0": 2004,
+    "N": 900,
+    "R_identity_only": 100
+  },
+  "source_disjoint": true,
+  "reference_scaffold": "PASS",
+  "R_labels_read": false,
+  "S_labels_read": false,
+  "seed_occupancy": {
+    "status": "PASS",
+    "scope": "configs/experiments",
+    "scanned_files": 485,
+    "requested_count": 90,
+    "starts": {
+      "OLD": 51109001,
+      "NEW": 51209001,
+      "A_GROUP": 51309001
+    },
+    "matches": []
+  },
+  "exact_split_checks": "PASS",
+  "split_counts": {
+    "OLD": [
+      {
+        "seed": 51109001,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109002,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109003,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109004,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109005,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109006,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109007,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109008,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109009,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109010,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109011,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109012,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109013,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109014,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109015,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109016,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109017,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109018,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109019,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109020,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109021,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109022,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109023,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109024,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109025,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109026,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109027,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109028,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109029,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      },
+      {
+        "seed": 51109030,
+        "train": 2503,
+        "test": 401,
+        "D0_train": 1603,
+        "N_train": 900
+      }
+    ],
+    "NEW": [
+      {
+        "seed": 51209001,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209002,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209003,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209004,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209005,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209006,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209007,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209008,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209009,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209010,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209011,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209012,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209013,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209014,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209015,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209016,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209017,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209018,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209019,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209020,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209021,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209022,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209023,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209024,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209025,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209026,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209027,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209028,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209029,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      },
+      {
+        "seed": 51209030,
+        "train": 2724,
+        "test": 180,
+        "D0_train": 2004,
+        "N_train": 720
+      }
+    ],
+    "A_GROUP": [
+      {
+        "seed": 51309001,
+        "train": 2516,
+        "test": 196,
+        "D0_train": 1812,
+        "N_train": 704
+      },
+      {
+        "seed": 51309002,
+        "train": 2623,
+        "test": 179,
+        "D0_train": 1902,
+        "N_train": 721
+      },
+      {
+        "seed": 51309003,
+        "train": 2734,
+        "test": 169,
+        "D0_train": 2003,
+        "N_train": 731
+      },
+      {
+        "seed": 51309004,
+        "train": 2623,
+        "test": 178,
+        "D0_train": 1901,
+        "N_train": 722
+      },
+      {
+        "seed": 51309005,
+        "train": 2447,
+        "test": 187,
+        "D0_train": 1734,
+        "N_train": 713
+      },
+      {
+        "seed": 51309006,
+        "train": 2618,
+        "test": 175,
+        "D0_train": 1893,
+        "N_train": 725
+      },
+      {
+        "seed": 51309007,
+        "train": 2640,
+        "test": 182,
+        "D0_train": 1922,
+        "N_train": 718
+      },
+      {
+        "seed": 51309008,
+        "train": 2519,
+        "test": 181,
+        "D0_train": 1800,
+        "N_train": 719
+      },
+      {
+        "seed": 51309009,
+        "train": 2509,
+        "test": 182,
+        "D0_train": 1791,
+        "N_train": 718
+      },
+      {
+        "seed": 51309010,
+        "train": 2331,
+        "test": 184,
+        "D0_train": 1615,
+        "N_train": 716
+      },
+      {
+        "seed": 51309011,
+        "train": 2365,
+        "test": 173,
+        "D0_train": 1638,
+        "N_train": 727
+      },
+      {
+        "seed": 51309012,
+        "train": 2541,
+        "test": 179,
+        "D0_train": 1820,
+        "N_train": 721
+      },
+      {
+        "seed": 51309013,
+        "train": 2509,
+        "test": 191,
+        "D0_train": 1800,
+        "N_train": 709
+      },
+      {
+        "seed": 51309014,
+        "train": 2623,
+        "test": 181,
+        "D0_train": 1904,
+        "N_train": 719
+      },
+      {
+        "seed": 51309015,
+        "train": 2507,
+        "test": 192,
+        "D0_train": 1799,
+        "N_train": 708
+      },
+      {
+        "seed": 51309016,
+        "train": 2442,
+        "test": 176,
+        "D0_train": 1718,
+        "N_train": 724
+      },
+      {
+        "seed": 51309017,
+        "train": 2729,
+        "test": 175,
+        "D0_train": 2004,
+        "N_train": 725
+      },
+      {
+        "seed": 51309018,
+        "train": 2134,
+        "test": 184,
+        "D0_train": 1418,
+        "N_train": 716
+      },
+      {
+        "seed": 51309019,
+        "train": 2418,
+        "test": 187,
+        "D0_train": 1705,
+        "N_train": 713
+      },
+      {
+        "seed": 51309020,
+        "train": 2618,
+        "test": 193,
+        "D0_train": 1911,
+        "N_train": 707
+      },
+      {
+        "seed": 51309021,
+        "train": 2637,
+        "test": 185,
+        "D0_train": 1922,
+        "N_train": 715
+      },
+      {
+        "seed": 51309022,
+        "train": 2552,
+        "test": 163,
+        "D0_train": 1815,
+        "N_train": 737
+      },
+      {
+        "seed": 51309023,
+        "train": 2642,
+        "test": 180,
+        "D0_train": 1922,
+        "N_train": 720
+      },
+      {
+        "seed": 51309024,
+        "train": 2356,
+        "test": 158,
+        "D0_train": 1614,
+        "N_train": 742
+      },
+      {
+        "seed": 51309025,
+        "train": 2539,
+        "test": 181,
+        "D0_train": 1820,
+        "N_train": 719
+      },
+      {
+        "seed": 51309026,
+        "train": 2538,
+        "test": 182,
+        "D0_train": 1820,
+        "N_train": 718
+      },
+      {
+        "seed": 51309027,
+        "train": 2544,
+        "test": 181,
+        "D0_train": 1825,
+        "N_train": 719
+      },
+      {
+        "seed": 51309028,
+        "train": 2319,
+        "test": 176,
+        "D0_train": 1595,
+        "N_train": 724
+      },
+      {
+        "seed": 51309029,
+        "train": 2523,
+        "test": 188,
+        "D0_train": 1811,
+        "N_train": 712
+      },
+      {
+        "seed": 51309030,
+        "train": 2723,
+        "test": 181,
+        "D0_train": 2004,
+        "N_train": 719
+      }
+    ]
+  },
+  "representation_widths": {
+    "P_B": 12,
+    "P_B_B2": 18,
+    "P_B_RANK": 12
+  },
+  "model_calls": 0,
+  "started_unix": 1794213837.7728977
+}

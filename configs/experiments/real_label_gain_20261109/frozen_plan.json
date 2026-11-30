@@ -1,0 +1,68 @@
+{
+  "tag": "real_label_gain_20261109",
+  "status": "APPROVED_FROZEN_BEFORE_MODEL",
+  "date": "2026-11-09",
+  "created_unix": 1794189332.1875873,
+  "authorization": "User approved 30-seed validation plus three final contexts on RTX5090.",
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "limits": {
+    "model_loads_attempted": 1,
+    "model_loads_completed": 1,
+    "contexts_attempted": 93,
+    "contexts_completed": 93,
+    "predicts_attempted": 93,
+    "predicts_returned": 93,
+    "predicts_completed": 93,
+    "views_charged": 744,
+    "views_completed": 744
+  },
+  "model_process_wall_seconds": 7200,
+  "numeric_cutoff_seconds": 72000,
+  "total_calendar_seconds": 86400,
+  "automatic_retry": false,
+  "inputs": {
+    "D0": "data/experiments/real_label_gain_20261109/D0.csv",
+    "N": "data/experiments/real_label_gain_20261109/N.csv",
+    "S": "data/experiments/real_label_gain_20261109/S.csv",
+    "R": "data/experiments/real_label_gain_20261109/R_identities.csv"
+  },
+  "input_sources": {
+    "D0": "data/latest_20261021/dataset.csv",
+    "N": "data/measurement_returns/v2_20261109/nonR/returned_900.csv",
+    "S": "data/measurement_returns/facs_supplement_20261109/new_unique_379.csv"
+  },
+  "model_seed": 20261030,
+  "n_views": 8,
+  "internal": {
+    "seeds": 30,
+    "train_N": 720,
+    "validation_N": 180,
+    "arms": {
+      "A": 2004,
+      "B": 2724,
+      "C": 3103
+    },
+    "splits_depend_on": "candidate IDs and preregistered RNG only",
+    "inference": "Descriptive paired differences across overlapping splits; no independent-seed inferential CI."
+  },
+  "final": {
+    "arms": {
+      "A": 2004,
+      "B": 2904,
+      "C": 3283
+    },
+    "query_rows": 100,
+    "all_predictions_frozen_before_R_reveal": true,
+    "bootstrap_seed": 2026103005,
+    "bootstrap_draws": 10000,
+    "minimum_valid_bootstrap": 9500,
+    "formal_contrasts": [
+      "B-A",
+      "C-B"
+    ],
+    "formal_spearman_CI_level": 0.975,
+    "descriptive_CI_level": 0.95
+  },
+  "post_result_tuning": false,
+  "selection_or_measurement_after_evaluation": false
+}

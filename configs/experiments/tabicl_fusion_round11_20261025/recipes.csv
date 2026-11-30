@@ -1,0 +1,8 @@
+recipe_id,kind,members,coefficients,score_unit,promotable
+T_TABICL,energy_member,T_TABICL,1,gbsa,False
+B_XGB,energy_member,B_XGB,1,gbsa,False
+B_CAT,energy_member,B_CAT,1,gbsa,False
+B_RF,energy_member,B_RF,1,gbsa,False
+B_FUSION,rank_fusion_reference,B_XGB;B_CAT;B_RF,0.3333333333333333;0.3333333333333333;0.3333333333333333,normalized_rank,False
+F_TX,rank_fusion_candidate,T_TABICL;B_XGB,0.5;0.5,normalized_rank,True
+F_T3,rank_fusion_candidate,T_TABICL;B_XGB;B_CAT;B_RF,0.25;0.25;0.25;0.25,normalized_rank,True

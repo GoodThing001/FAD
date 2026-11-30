@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "preparation_fixture_tests": {
+    "status": "PASS",
+    "checks": 8,
+    "fixture_only": true,
+    "model_calls_added": 0
+  },
+  "statistics_fixture_tests": {
+    "status": "PASS",
+    "checks": 7,
+    "fixture_only": true,
+    "model_calls_added": 0
+  },
+  "negative_release_checks": {
+    "changed_C_prediction": true,
+    "changed_C_training_ID": true,
+    "failed_audit_blocks_release": true,
+    "incomplete_93_contexts_blocks_release": true
+  },
+  "R_labels_read": false,
+  "model_calls_added": 0
+}

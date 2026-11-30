@@ -1,0 +1,12 @@
+﻿figure,title,source
+01_three_stage_metrics,三个阶段四项关键指标,第一轮确认与融合补充；第九轮RNA-FM汇总；第十六轮T0保存结果
+02_base_frequency,参考碱基与样本频率,旧2000条与新2004条逐位点计数
+03_method_route,三阶段学习方式,已完成的树模型、RNA-FM与TabICL实验定义
+04_rnafm_controls,RNA-FM与同头、随机编码器、树模型比较,reports/rnafm_round9_20261025/development_mean_metrics.csv
+05_tabicl_same_splits,TabICL同一拆分比较,reports/tabicl_round10_20261025/execution/summary.csv; paired_results.csv
+06_current_adjustments,当前固定模型、选组与微调,reports/rna_round16_24h_r1_20261027/three_arm_per_seed.csv
+07_more_labels,训练样本量与TabICL排序,reports/tabicl_label_coverage_20261027/learning_curve_summary.csv
+08_ranknet,匹配MLP中的RankNet,第十四轮P12排序目标适配实验报告
+09_split_design,随机划分与第一片段分组划分示意,"schematic; saved split definitions, not sample counts"
+10_feedback_loop,同流程MMGBSA主动学习协作闭环,"prospective workflow, no new candidate evaluation performed"
+11_pool_replay,新数据上已完成的有限池发现与反馈重训,round6 confirmation_discovery_curve.csv; round7 development_discovery_curve.csv

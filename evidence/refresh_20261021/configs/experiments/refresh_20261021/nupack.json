@@ -1,0 +1,17 @@
+{
+  "name": "refresh_nupack",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/refresh_nupack_20261021.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "celsius": 30,
+    "workers": 3
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 2004
+  }
+}

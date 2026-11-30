@@ -1,0 +1,17 @@
+{
+  "name": "ernie_round13_B_20261026_timing_141030_M_B_PRIOR_401_predict",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/ernie_round13_B_20261026/tabicl.py",
+  "arguments": {
+    "mode": "deploy",
+    "seed": 141030,
+    "arm": "M_B_PRIOR",
+    "query": "reports/ernie_round13_B_20261026/queries/timing_141030_M_B_PRIOR_401.json"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 1
+  }
+}

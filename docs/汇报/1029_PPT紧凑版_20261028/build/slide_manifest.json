@@ -1,0 +1,47 @@
+[
+  {
+    "slide": 2,
+    "title": "数据｜模板、突变位点与评分分布均发生变化",
+    "source": "合并用户PPT第2、3页。数据：data/latest_20261021/dataset.csv、reference.json、旧归档proxy2000_v2。原始序列来自FMN核糖开关突变信息.docx。旧新均值来自已保存数据统计。分布为分箱概率密度，gbsa箱宽5、dock箱宽0.5。Dock仅描述，不作为当前代理输入。"
+  },
+  {
+    "slide": 3,
+    "title": "数据｜逐位点碱基分布与实际覆盖空间",
+    "source": "合并用户PPT第4页数据与覆盖结论。频率来源docs/汇报/新数据集完整汇总_20261027/tables/23_25个变化坐标逐碱基计数.csv。旧2000、新2004为分母；坐标按各自完整序列1-based。新第一片段24种、第二片段1885种。115G为1条；116/117逐行相同。"
+  },
+  {
+    "slide": 4,
+    "title": "方法｜树模型建立基线，RNA-FM检验外部知识增量",
+    "source": "合并用户PPT第7–9页。树确认：reports/dataset_refresh_20261021/final_20261024/main_confirmation_and_motif.json。RNAFM：reports/rnafm_round9_20261025/development_mean_metrics.csv；docs/汇报/02_各轮实验/第九轮/第九轮冻结RNA预训练表示与条件收益实验报告_20261025.md。来源：Random Forests Breiman2001；XGBoost Chen&Guestrin KDD2016；CatBoost Prokhorenkova NeurIPS2018；RNA-FM Chen et al.2022 https://arxiv.org/abs/2204.00300 https://github.com/ml4bio/RNA-FM 。第12层640维/位点，12位7680维，训练内PCA64＋岭回归三折选参。编码器冻结，不是微调。"
+  },
+  {
+    "slide": 5,
+    "title": "方法｜转向TabICL：改变预测机制，保留全部变异信息",
+    "source": "合并用户PPT第5、10、11页。TabICLv2 Qu/Holzmüller/Varoquaux/Le Morvan ICML2026 https://proceedings.mlr.press/v306/qu26a.html https://github.com/soda-inria/tabicl 。软件2.2.0，tabicl-regressor-v2-20260212.ckpt。TabPFNv2 Hollmann et al Nature637:319–326 2025 https://www.nature.com/articles/s41586-024-08328-6 https://github.com/PriorLabs/TabPFN 。同划分数据reports/tabicl_round10_20261025/execution/summary.csv、paired_results.csv；TabICL-fusion+0.0100145568，97.5%CI[0.0062851482,0.0137644154]，27/0/3。固定XGBoost全149one-hot与P12逐预测一致。"
+  },
+  {
+    "slide": 6,
+    "title": "结果｜三阶段指标：排序、顶部召回与候选发现",
+    "source": "合并用户PPT第6、18页。来源brief_tables/01_三个阶段代表结果.csv。树随机100确认，RNAFM和TabICL随机30开发，分组各30开发；不同批次不可当配对。Top10召回为真实最低ceil(0.1n)覆盖率。best10 regret为预测最低10条中的最低真实gbsa减测试集最低gbsa。分组按115–119第一片段完整组合分组。"
+  },
+  {
+    "slide": 7,
+    "title": "结果｜加特征、微调与排序目标的增量比较",
+    "source": "合并用户PPT第12、15页。T0/TF/A0：reports/rna_round16_24h_r1_20261027/three_arm_per_seed.csv，30随机+30分组。TF组级选择，原完整逐列矩阵未全部完成。RankNet：docs/汇报/02_各轮实验/第十四轮/第十四轮P12排序目标适配实验报告_20261026.md；MSE0.441619，RankNet0.455765，匹配TabICL0.510586。R-M+0.014146，97.5%CI[0.009257,0.019063]；R-T-0.054822。RankNet并非作用在TabICL上。"
+  },
+  {
+    "slide": 8,
+    "title": "结果｜增加标签仍有收益，片段泛化仍是重点",
+    "source": "合并用户PPT第13、14页。reports/tabicl_label_coverage_20261027/learning_curve_summary.csv；固定48列，每个种子固定测试集，训练量嵌套。随机Full1603，分组Full1519–1699；随机800→Full+0.032463，95%CI[0.026783,0.038086]，30/0/0。RNAFM内部3折、TF内部两次划分、A0约1442/161；T0固定配置建立上下文。"
+  },
+  {
+    "slide": 9,
+    "title": "后续｜从预测排序推进到有限标签下的选样效率",
+    "source": "合并用户PPT第17页和后续核心问题。reports/surrogate_round6_20261024/confirmation_discovery_curve.csv：100种子，发现regret随机4.798、贪心0.760，平均收益4.03795%CI[3.437,4.616]；holdout rho约-0.013。reports/surrogate_round7_20261024/development_discovery_curve.csv：30种子动态0.927静态1.687，收益0.76097.5%CI[0.185,1.355]。这是已有表真值回放。下一轮参考Kelvin et al NAR2026 gkag145 https://pmc.ncbi.nlm.nih.gov/articles/PMC12956344/ ，具体执行方案docs/汇报/新数据集完整汇总_20261027/Codex执行端_新数据贝叶斯选样离线比较_20261028.md。"
+  },
+  {
+    "slide": 10,
+    "title": "后续｜有序优化、数据协作与阶段结论",
+    "source": "合并用户PPT第16、18页，保留用户新增的主动选样或随机补充新序列两种后续方式。周期为排期估计。当前仅授权新数据贝叶斯有限池离线比较，无新增MMGBSA。30种子200初始/1403池/401holdout，每批20共5批，1GPU24h硬预算；该执行细节来源完整指令。原有100种子rho>=.60的新搜索阶段条件未达到。"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "rna_round16_24h_20261027",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/rna_round16_24h_20261027/formal_driver.py",
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 1
+  },
+  "scope": "24h reduced protocol; original full-column round remains not complete"
+}

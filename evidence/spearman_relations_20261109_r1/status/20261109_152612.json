@@ -1,0 +1,107 @@
+{
+  "sample_unix": 1794209172.622166,
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1",
+  "launch": {
+    "pid": 2102572,
+    "launch_unix": 1794209154.9308693,
+    "workspace": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1",
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "command": [
+      "nohup",
+      "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+      "-X",
+      "utf8",
+      "-B",
+      "scripts/run_experiment.py",
+      "configs/experiments/spearman_relations_20261109_r1/execute.json",
+      "--run-id",
+      "spearman_relations_20261109_r1"
+    ],
+    "frozen_started_unix": 1794208311.428,
+    "frozen_deadline_unix": 1794337911.428
+  },
+  "resource_admission": {
+    "sample_unix": 1794209154.9295506,
+    "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+    "nvidia_smi": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 31295, 4\n",
+    "other_GPU_processes": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, 2096538, 792\n",
+    "distinct_existing_GPU_PIDs": [
+      2096538
+    ],
+    "admitted_total_GPU_workers": 2,
+    "logical_cpus": 96,
+    "load": [
+      1.11376953125,
+      1.46044921875,
+      2.89404296875
+    ],
+    "free_RAM_bytes": 247383171072,
+    "free_disk_bytes": 43819409408,
+    "model_workers": 1,
+    "BLAS_threads": 1,
+    "allocator_cap_GiB": 25,
+    "tree_RSS_cap_GiB": 24
+  },
+  "active_process": {
+    "name": "synthetic_ICL",
+    "pid": 2102582,
+    "start_unix": 1794209160.845626
+  },
+  "call_ledger": {
+    "contexts": 1,
+    "predictions": 1,
+    "views": 8,
+    "cpu_fits": 12,
+    "model_wall_seconds": 4.309145992621779,
+    "CPU_seconds": 4.319553932,
+    "action_count": 2
+  },
+  "controller_budget": {
+    "completed_process_seconds": 2.0267322063446045,
+    "active_process_start_unix": 1794209160.845626
+  },
+  "process_costs": [
+    {
+      "name": "CPU_preflight",
+      "command": [
+        "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+        "-m",
+        "scripts.reproduction.spearman_relations_20261109_r1.cpu_tests"
+      ],
+      "started_unix": 1794209158.8178709,
+      "wall_seconds": 2.0267322063446045,
+      "exit_code": 0,
+      "CPU_seconds_sampled": 0.01,
+      "peak_tree_RSS_bytes_sampled": 8392704,
+      "sampling_seconds": 2,
+      "includes": "process startup imports model stages computation output and shutdown"
+    }
+  ],
+  "markers": [],
+  "report_markers": [],
+  "processes": [
+    {
+      "pid": 2102572,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 107286528
+    },
+    {
+      "pid": 2102578,
+      "status": "sleeping",
+      "name": "python",
+      "RSS_bytes": 421445632
+    },
+    {
+      "pid": 2102582,
+      "status": "zombie",
+      "name": "python",
+      "RSS_bytes": 0
+    }
+  ],
+  "console_tail": "[run] spearman_relations_20261109_r1\n[data] 8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634\n[output] /home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/runs/spearman_relations_20261109_r1\n",
+  "log_tails": {
+    "synthetic_ICL.log": "",
+    "CPU_preflight.log": "test_helmert_and_feature_order (__main__.RelationModelsAcceptance) ... ok\ntest_pair_gradient_finite_difference (__main__.RelationModelsAcceptance) ... ok\ntest_pair_sampling_excludes_ties_and_is_reproducible (__main__.RelationModelsAcceptance) ... ok\ntest_rank_direction_calibration_and_query_isolation (__main__.RelationModelsAcceptance) ... ok\ntest_train_only_scaling_ridge_and_reconstruction (__main__.RelationModelsAcceptance) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.018s\n\nOK\n"
+  }
+}

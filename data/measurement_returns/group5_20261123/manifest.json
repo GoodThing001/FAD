@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-23",
+  "dataset_id": "group5_20261123",
+  "status": "INGESTED_CONFIRMED_EVALUATED",
+  "source_path": "data/_incoming_review_20261123/group5-gbsa.xlsx",
+  "source_sha256": "ba6bc0288752ad716610b947a32c4cdc354ebce24e1e999d7cce7923b4172659",
+  "source_copy": "source/group5-gbsa.xlsx",
+  "source_headers": [
+    "源文件夹",
+    "源文件",
+    "MMGBSA",
+    "Seqence",
+    "len"
+  ],
+  "field_mapping": {
+    "MMGBSA": "gbsa",
+    "Seqence": "Sequence",
+    "len": "length"
+  },
+  "rows": 2361,
+  "unique_sequences": 2361,
+  "new_unique_rows": 2361,
+  "excluded_rows": 0,
+  "duplicate_sequences_in_source": 0,
+  "overlap_existing": 0,
+  "sequence_length": 149,
+  "scaffold_check": "PASS",
+  "numeric_identity_QC": "PASS",
+  "label_consistency": "PASS_CONSISTENT_WITH_D0_SCALE",
+  "audit": "audit.json",
+  "compatibility": {
+    "status": "USER_CONFIRMED_SAME_AS_FAD_LATEST_20261021",
+    "confirmation": "是的 授权",
+    "date": "2026-11-23",
+    "scope": "Same MMGBSA calculation workflow, units and aggregation as the original 2004 rows, plus authorization for the frozen paired comparison."
+  },
+  "measurement_QC_document": null,
+  "formal_intake_completed": true,
+  "training_allowed_now": true,
+  "active_dataset_changed": false,
+  "R_labels_read": false,
+  "model_calls_added": 0,
+  "prepared_dataset": "data/prepared/fad_5265_d0n_g5_20261123/dataset.csv",
+  "evaluation": {
+    "tag": "group5_added_20261123",
+    "report": "docs/汇报/group5接入3383主线的同划分对照_20261123.md",
+    "local_analysis": "reports/group5_added_model_20261123/analysis.json",
+    "server_report": "reports/spearman055_20261110/group5_added_20261123",
+    "scope": "pooled 3383 train+valid context versus the same context plus these 2361 rows; 30 saved splits; identical 508 row test sets"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "stdout": "[KeOps] Warning : CUDA was detected, but driver API could not be initialized. Switching to CPU only.\n{'status': 'PASS', 'units_checked': 90, 'repeat_partitions_checked': 3, 'query_sizes': [401, 535, 668], 'synthetic_training_rows': 2724, 'initial_covariance_max_abs_difference': 2.7755575615628914e-16, 'site_formula_max_abs_difference': 2.220446049250313e-16, 'gradient_analytic': -0.3742097445582685, 'gradient_finite_difference': -0.37420974763335835, 'finite_kernel_gradient': True, 'C12_mapping': 'ACGU', 'legal_unknown_encoding': 'NaN; final prediction must be finite', 'R_labels_read': False, 'model_contexts_added': 0, 'model_predictions_added': 0, 'python': '/home/hzeng/envs/tabpfn35_native_20261028/bin/python', 'torch': '2.9.1+cu130', 'tabpfn': '9.0.0', 'wall_seconds': 1.0419995109550655, 'CPU_seconds': 0.9796153129999998}\n\n",
+  "model_calls": 0
+}

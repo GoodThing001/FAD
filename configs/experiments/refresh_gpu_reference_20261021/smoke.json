@@ -1,0 +1,19 @@
+{
+  "name": "refresh_gpu_reference_smoke",
+  "dataset_id": "fad_latest_20261021",
+  "status": "smoke",
+  "entrypoint": "scripts/reproduction/refresh_gpu_reference_20261021.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "features": "data/features/refresh_20261021/nupack.csv",
+    "reference": "data/latest_20261021/reference.json",
+    "reference-features": "runs/refresh20261021_reference_features/metrics.csv",
+    "validation": "runs/refresh20261021_reference_features/reference_validation.json",
+    "seeds": 1,
+    "seed-start": 21001,
+    "members": 1,
+    "epochs": 2
+  },
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0, "expected_rows": 5}
+}

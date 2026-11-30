@@ -1,0 +1,113 @@
+{
+  "status": "PINNED_PUBLIC_V2_REGRESSION_ASSET_VERIFIED",
+  "source_repository": "https://github.com/PriorLabs/TabPFN",
+  "source_tag": "v8.2.0",
+  "source_commit": "8c58dfef52c40a7b121a7ae90c23cdeef393afeb",
+  "source_path": "external/tabpfn_round12_20261025/tabpfn-8c58dfef52c40a7b121a7ae90c23cdeef393afeb",
+  "weight_repository": "Prior-Labs/TabPFN-v2-reg",
+  "weight_hf_revision": "a49ec0747ef5c0c5f779e96687893e526448fa6a",
+  "weight_filename": "tabpfn-v2-regressor.ckpt",
+  "weight_url": "https://storage.googleapis.com/tabpfn-v2-model-files/05152025/tabpfn-v2-regressor.ckpt",
+  "weight_path": "external/tabpfn_round12_20261025/tabpfn-v2-regressor.ckpt",
+  "weight_sha256": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736",
+  "weight_bytes": 44390977,
+  "access": "official unauthenticated v2 mirror; no login or gate acceptance",
+  "license": "Prior Labs License v1.1; Apache2-derived with additional attribution",
+  "environment_modified": false,
+  "formal_development_started": false,
+  "family": "TabPFN-v2 regressor",
+  "wrapper_version": "8.2.0",
+  "source_license": "Prior Labs License1.2, Dec2025; retain LICENSE/NOTICE and attribution",
+  "source_license_path": "external/tabpfn_round12_20261025/tabpfn-8c58dfef52c40a7b121a7ae90c23cdeef393afeb/LICENSE",
+  "weight_license_url": "https://huggingface.co/Prior-Labs/TabPFN-v2-reg/blob/a49ec0747ef5c0c5f779e96687893e526448fa6a/LICENSE.txt",
+  "version_choice": "existing compatible8.2.0 official source and one public v2 checkpoint; bounded version-specific study, not a comparison of TabPFN releases",
+  "python_class": "tabpfn.TabPFNRegressor",
+  "checkpoints": 1,
+  "weight_updates": false,
+  "finetuning": false,
+  "constructor_kwargs": {
+    "n_estimators": 8,
+    "auto_scale_n_estimators": false,
+    "softmax_temperature": 0.9,
+    "average_before_softmax": false,
+    "device": "cuda:0",
+    "ignore_pretraining_limits": false,
+    "fit_mode": "fit_with_cache",
+    "memory_saving_mode": false,
+    "keep_cache_on_device": true,
+    "kv_cache_precision": null,
+    "n_preprocessing_jobs": 1,
+    "differentiable_input": false,
+    "show_progress_bar": false
+  },
+  "inference_overrides": {
+    "REGRESSION_Y_PREPROCESS_TRANSFORMS": [
+      null
+    ],
+    "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": 0,
+    "FINGERPRINT_FEATURE": false,
+    "POLYNOMIAL_FEATURES": "no",
+    "SUBSAMPLE_SAMPLES": null
+  },
+  "resolved_inference_config": {
+    "PREPROCESS_TRANSFORMS": [
+      {
+        "name": "quantile_uni",
+        "categorical_name": "ordinal_very_common_categories_shuffled",
+        "append_original": true,
+        "max_features_per_estimator": 500,
+        "global_transformer_name": "svd",
+        "max_onehot_cardinality": null,
+        "differentiable": false
+      },
+      {
+        "name": "safepower",
+        "categorical_name": "onehot",
+        "append_original": false,
+        "max_features_per_estimator": 500,
+        "global_transformer_name": null,
+        "max_onehot_cardinality": null,
+        "differentiable": false
+      }
+    ],
+    "MAX_UNIQUE_FOR_CATEGORICAL_FEATURES": 30,
+    "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": 0,
+    "MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE": 100,
+    "OUTLIER_REMOVAL_STD": "auto",
+    "FEATURE_SHIFT_METHOD": "shuffle",
+    "CLASS_SHIFT_METHOD": "shuffle",
+    "FINGERPRINT_FEATURE": false,
+    "POLYNOMIAL_FEATURES": "no",
+    "SUBSAMPLE_SAMPLES": null,
+    "ENABLE_GPU_PREPROCESSING": false,
+    "FEATURE_SUBSAMPLING_METHOD": "random",
+    "FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT": 50,
+    "FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT": "auto",
+    "REGRESSION_Y_PREPROCESS_TRANSFORMS": [
+      null
+    ],
+    "USE_SKLEARN_16_DECIMAL_PRECISION": false,
+    "MAX_NUMBER_OF_CLASSES": 10,
+    "MAX_NUMBER_OF_FEATURES": 500,
+    "MAX_NUMBER_OF_SAMPLES": 10000,
+    "MAX_CPU_SAMPLES": 1000,
+    "FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM": true,
+    "PASSTHROUGH_INF": false,
+    "_REGRESSION_DEFAULT_OUTLIER_REMOVAL_STD": null,
+    "_CLASSIFICATION_DEFAULT_OUTLIER_REMOVAL_STD": 12.0
+  },
+  "precision": "torch.float32; TF32 disabled; no AMP, KV quantization or torch.compile",
+  "runtime_bindings": {
+    "model_path": "absolute project-root-resolved pinned weight path",
+    "random_state": "integer outer_seed",
+    "inference_precision": "torch.float32",
+    "categorical_features_indices": "[] forP12; list(range(12)) forC12"
+  },
+  "predict_kwargs": {
+    "output_type": "mean"
+  },
+  "ensemble": "exactly8 correlated official preprocessing/permutation views; average_before_softmax=False, temperature0.9; average per-view predictive distributions then return raw-scale distribution mean",
+  "context": "all current outer-training rows only; fresh preprocessing and FP32 KV/feature-statistics cache for each seed and representation; no cross-fold reuse",
+  "automatic_download_or_model_substitution": false,
+  "source_import": "pinned official external src directory prepended in isolated model process; no package install or base-environment edit"
+}

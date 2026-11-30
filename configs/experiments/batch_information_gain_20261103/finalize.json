@@ -1,0 +1,13 @@
+{
+  "name": "batch_information_gain_20261103_finalize",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/batch_information_gain_20261103/entrypoint.py",
+  "arguments": {
+    "stage": "finalize"
+  },
+  "acceptance": {
+    "expect_marker": "PARKED",
+    "expect_exit_code": 3,
+    "expected_rows": 1
+  }
+}

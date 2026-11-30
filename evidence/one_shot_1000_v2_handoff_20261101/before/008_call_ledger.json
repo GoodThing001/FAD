@@ -1,0 +1,13 @@
+{
+  "model_loads_attempted": 3,
+  "model_loads_completed": 3,
+  "contexts_attempted": 8821,
+  "contexts_completed": 8821,
+  "predicts_attempted": 22737,
+  "predicts_returned": 22737,
+  "predicts_completed": 22737,
+  "views_charged": 181896,
+  "views_completed": 181896,
+  "risk_fits_attempted": 780,
+  "risk_fits_completed": 780
+}

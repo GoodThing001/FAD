@@ -1,0 +1,4 @@
+{
+  "test": "test_reveal_needs_frozen_models_and_all_results",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

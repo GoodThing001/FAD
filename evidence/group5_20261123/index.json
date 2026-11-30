@@ -1,0 +1,345 @@
+{
+  "tag": "group5_20261123",
+  "date": "2026-11-23",
+  "status": "INGESTED_CONFIRMED_AND_EVALUATED_ON_CURRENT_MAINLINE",
+  "source": {
+    "file": "group5-gbsa.xlsx",
+    "sha256": "BA6BC0288752AD716610B947A32C4CDC354EBCE24E1E999D7CCE7923B4172659",
+    "bytes": 125971
+  },
+  "artifacts": {
+    "data/measurement_returns/group5_20261123/README.md": {
+      "sha256": "4CB2AEFCF216DC8B8FD2825324087EE8671703EF94BC2EE785BFA4E72744F796",
+      "bytes": 3763
+    },
+    "data/measurement_returns/group5_20261123/audit.json": {
+      "sha256": "399F40729C2D6371FAF81F7D276AC87E84CFD2474D9323550A97B5F8C021FBFD",
+      "bytes": 3828
+    },
+    "data/measurement_returns/group5_20261123/manifest.json": {
+      "sha256": "E4F814107ADEC3EC9B257BEAA51DF5387E03C51A01E5F263497191D9DE6747DB",
+      "bytes": 1821
+    },
+    "data/measurement_returns/group5_20261123/measurement_records_2361.csv": {
+      "sha256": "653066F27B60AFAE69E67B9E88BB7D0574674FD92ACA22A1436B0C7D37B367D1",
+      "bytes": 497042
+    },
+    "data/measurement_returns/group5_20261123/new_unique_2361.csv": {
+      "sha256": "06FF75DB71EB14019B7FDC02611C13E2D32D6D051FCE1CF304E36540D8BDD9AF",
+      "bytes": 429490
+    },
+    "data/measurement_returns/group5_20261123/source/group5-gbsa.xlsx": {
+      "sha256": "BA6BC0288752AD716610B947A32C4CDC354EBCE24E1E999D7CCE7923B4172659",
+      "bytes": 125971
+    },
+    "data/measurement_returns/group5_20261123/source_digests.json": {
+      "sha256": "478968472626E48F1A1FA1B31C3DA486D6EE6465525F5F4C0839043AC9497C64",
+      "bytes": 974
+    },
+    "data/prepared/fad_5265_d0n_g5_20261123/README.md": {
+      "sha256": "B853343024D7F0B5A6AEB0AB6377DFF81D08C39173584D928506A541FE90A33A",
+      "bytes": 1475
+    },
+    "data/prepared/fad_5265_d0n_g5_20261123/dataset.csv": {
+      "sha256": "228D6F35A8E7A0791E888220E2CDA5EB2050406C5A3CE9DCF8B095239E4E390A",
+      "bytes": 1003998
+    },
+    "data/prepared/fad_5265_d0n_g5_20261123/manifest.json": {
+      "sha256": "7D8E340970D80928B6326F936FD40B0931101361174AF8F8887B1E9AF8890D56",
+      "bytes": 555
+    },
+    "data/registry.csv": {
+      "sha256": "75ED8C27B58F8FFC46DFB833C50D86499DD72242AAA45A507400A69F605FB742",
+      "bytes": 3148
+    },
+    "data/dataset_catalog.csv": {
+      "sha256": "1A6E0827381405F2DF9C22D689CE8724E3F9834F2BF291ED83724F5F7E2C4988",
+      "bytes": 17048
+    },
+    "data/README.md": {
+      "sha256": "98B32074ED7793063514503CBE0468674FD314D469FD153D6803D674D80FD25C",
+      "bytes": 5655
+    },
+    "data/current_research_state.json": {
+      "sha256": "217EFEC72FCE525AA472AEADD6343AEF2EAFF028040435E84C4558145AEB3D28",
+      "bytes": 2087
+    },
+    "reports/group5_addition_20261123/split_coverage.csv": {
+      "sha256": "BF073E3242E4AB526D1107D8E2395E48B3BD13C48FF3D8486114616B1654C9EA",
+      "bytes": 120008
+    },
+    "reports/group5_addition_20261123/split_summary.json": {
+      "sha256": "AC139D8A751E837F2BA2F0CC6A62D05A725A2EFA4DA42F87C8E7CD47274FDB2F",
+      "bytes": 17632
+    },
+    "reports/group5_addition_20261123/fragment_space.json": {
+      "sha256": "F47D60E8515C67084C01E854DF10CF45360FEA792CA20277E65DDFFA43550867",
+      "bytes": 463
+    },
+    "reports/group5_addition_20261123/summary.json": {
+      "sha256": "C9B6AC31C1913FA8CD1FC9A967048F254AF7F4EFA3FE84E27BCFC6D87C687E5D",
+      "bytes": 1852
+    },
+    "reports/group5_proxy_gain_20261123/proxy_metrics.csv": {
+      "sha256": "B1142C54342743FA6D939F9F3F38872406AF593C98E5B1114F81B5BB182B2FCE",
+      "bytes": 26033
+    },
+    "reports/group5_proxy_gain_20261123/proxy_strata.csv": {
+      "sha256": "D521ED49F5A3B4E5D2729F1FD87FC53E50702DC831345AB2F43ADB7A79822B23",
+      "bytes": 26538
+    },
+    "reports/group5_proxy_gain_20261123/summary.json": {
+      "sha256": "F76072264F09BE6308C13621667FC802759B5715EAEB964A76F3CF9015165E5F",
+      "bytes": 13743
+    },
+    "reports/group5_proxy_selective_20261123/selective_metrics.csv": {
+      "sha256": "344BB2D09FB49C4C385997E91A927511438E12165F8D71F8B6171C15CB50EA6C",
+      "bytes": 31376
+    },
+    "reports/group5_proxy_selective_20261123/summary.json": {
+      "sha256": "1742CD0EF25A11A94F0AAA5291DF56E209551DD0DE17AB6ECF64A52EF3ED7CA2",
+      "bytes": 24439
+    },
+    "tools/organize_group5_return_20261123.py": {
+      "sha256": "FAB7F293489804AD55B1097034BDA9725BE88EDBE6A747580C50A33331AC58B3",
+      "bytes": 15003
+    },
+    "tools/register_group5_20261123.py": {
+      "sha256": "C674D980CC382326E4915DB2A94AAB1E4523F3323D8A7084CFDCC2652783AD1F",
+      "bytes": 4907
+    },
+    "tools/diagnose_group5_coverage_20261123.py": {
+      "sha256": "6D58690EB895C796971E7BA419B30DF7486535745364D302E8584E66C63850BB",
+      "bytes": 14698
+    },
+    "tools/proxy_group5_gain_20261123.py": {
+      "sha256": "18845218FD8591EB9AF82F47F5474B30FD7113A4B281CEAE148C80A239008994",
+      "bytes": 11159
+    },
+    "tools/proxy_group5_selective_20261123.py": {
+      "sha256": "B95DFD7AFACF4936F955651309E6CAC8585E3170D22E6C0F2884E559067BA093",
+      "bytes": 10296
+    },
+    "docs/汇报/group5新增数据接收与新增收益评估_20261123.md": {
+      "sha256": "C9B8A748FB707566DD9BB87881FCAF47A27273ED041302E949575DE0C91F3A5A",
+      "bytes": 13836
+    },
+    "docs/项目记录/02_数据与参考/group5返回批次接收记录_20261123.md": {
+      "sha256": "519EDEEA9118E93B52A17451EAA750A8005B14EDD8C413F03C4D23AD6401CC68",
+      "bytes": 3584
+    },
+    "docs/汇报/group5接入3383主线的同划分对照_20261123.md": {
+      "sha256": "7700352A1C433536A6410830B08C5C2974680695F42F2689B2BDEEE2F9964008",
+      "bytes": 8705
+    },
+    "reports/group5_added_model_20261123/analysis.json": {
+      "sha256": "36018A6DE5CA51E3666884E71645E42D4A95D98325E4837BAE8E6BB984E13BF5",
+      "bytes": 3563
+    },
+    "reports/group5_added_model_20261123/metrics_recomputed.csv": {
+      "sha256": "2EEB9C430C10C454D75B9979E44F0C354951E31F5E5BD2DB9949E9362A78596A",
+      "bytes": 5110
+    },
+    "reports/group5_added_model_20261123/summary.json": {
+      "sha256": "0FCA03B59AC75A14B932398743A0EA6FBC685ED75A8291C630AC9DC5650665D4",
+      "bytes": 20862
+    },
+    "tools/group5_remote_20261123.py": {
+      "sha256": "9E647C11306AC518D2CA542B14235A98B674564A657851DA24155158D1B5673C",
+      "bytes": 3522
+    },
+    "tools/remote_group5_features_20261123.py": {
+      "sha256": "95EC4AA6BCFFCE790D6655C573999E6C2B37E393D41697CFDBE463E62DA856E3",
+      "bytes": 3211
+    },
+    "tools/remote_group5_pfn_compare_20261123.py": {
+      "sha256": "E58F8834F75AA5274982CA8A7FE3DDE933A7C9BEFC0AF8C89AF1C5F874D5501E",
+      "bytes": 6669
+    },
+    "tools/analyze_group5_pfn_20261123.py": {
+      "sha256": "662A0F0BA079849FD39E8AA109F0FB8FF8E072AEB4995DFEA592143E6BB92618",
+      "bytes": 6121
+    },
+    "docs/汇报/group5收益偏小的归因诊断_20261123.md": {
+      "sha256": "B610E63F860FEAFD059289D19002195E31581DA62D4EA166DDC1EBF15125DE4F",
+      "bytes": 9298
+    },
+    "reports/group5_curve_20261123/analysis.json": {
+      "sha256": "A2F6BDABDC7C802B56B4CC6187B248BFACC679CBF45EBCCEAD44BE3ACEB5F2E0",
+      "bytes": 1819
+    },
+    "reports/group5_added_model_20261123/neighbour_accounting.json": {
+      "sha256": "97C37F3322133EBAAE4AE59487E6858678432A8205AE28D6FD7341A9666C2C57",
+      "bytes": 1538
+    },
+    "reports/group5_added_model_20261123/mechanism.json": {
+      "sha256": "D6C3FDBBC6F39B2C7152B9F86B5A6A95299E61DECE02362708B0A981D7257851",
+      "bytes": 11673
+    },
+    "tools/neighbours_group5_20261123.py": {
+      "sha256": "199AEAF01B180B899EDEE4F8EF16E5D868646D211EC0CFE73D63542CFE167230",
+      "bytes": 4438
+    },
+    "tools/mechanism_group5_20261123.py": {
+      "sha256": "BB2A891B6FCB22F8558DAC7EC74FC0492B3F7653A01A860F4FDF28ED8C6B6CB4",
+      "bytes": 7138
+    },
+    "tools/remote_group5_curve_20261123.py": {
+      "sha256": "B0F8F957C9C969357F93A447CEFD5DADAC2F890D0846F2222885C0C30C8FEEBE",
+      "bytes": 5486
+    },
+    "tools/analyze_group5_curve_20261123.py": {
+      "sha256": "F402A1011DAF0946DD369FC0D48D9C0B35F01C38FFF5166C2A2285063A629520",
+      "bytes": 5387
+    },
+    "reports/group5_icl_20261123/analysis.json": {
+      "sha256": "A8AB0EDF3D3CD9401D52E3B0906692CFA220A648238C0140D81B707B0FC71153",
+      "bytes": 4573
+    },
+    "tools/remote_group5_icl_compare_20261123.py": {
+      "sha256": "BC6AC59C44A95C4908B07FC48F20234989546ED285560344881CB4517DFE529F",
+      "bytes": 5319
+    },
+    "tools/analyze_group5_icl_20261123.py": {
+      "sha256": "D767EBC4586B67B2702ECE2B24A69F3BCF2596C2953E802ACEA7F63AD57CC70B",
+      "bytes": 5843
+    },
+    "docs/汇报/模型侧优化_固定数据_20261123.md": {
+      "sha256": "520DE84755D21A353923D751216796EED64B99DA74734E8B6FBC6BC577C25515",
+      "bytes": 6942
+    },
+    "reports/group5_model_optim_20261123/fusion_analysis.json": {
+      "sha256": "74A7895DE888521B51C088F475EFEC9FE93167662619E392686CC8F15760E631",
+      "bytes": 4414
+    },
+    "reports/group5_model_optim_20261123/arms_analysis.json": {
+      "sha256": "12BCB3B8C495E064B282CFFF847BF0EB3115D9BFE9023551648D3B89A2F8416F",
+      "bytes": 8819
+    },
+    "reports/group5_model_arms_20261123/analysis.json": {
+      "sha256": "D4A49D5C5A3D235350C13B96E26CD907FD0699DA3B955C7139C6AEEC3487F9E5",
+      "bytes": 3385
+    },
+    "reports/group5_model_arms4_20261123/analysis.json": {
+      "sha256": "320BD371B673C75FEAB8E73747142A1B702AE34159AE92DAF4549F5181340676",
+      "bytes": 6212
+    },
+    "reports/group5_model_arms4_confirm_20261123/summary.json": {
+      "sha256": "BDE1B184328D969268853145894981C392749B8762621A010095AD84177A4A9C",
+      "bytes": 15812
+    },
+    "docs/汇报/自主优化第一轮_20261123.md": {
+      "sha256": "02A494018C74CFEB3E58AAFA1F8436609CD86FE9BBD166C2F51F332639E5F085",
+      "bytes": 4405
+    },
+    "reports/group5_screen_20261123/summary.json": {
+      "sha256": "72CE2B8C2C0AF4DA0D7DB7DAA8C933D50F75827D9C94CF62678A68F8CC93B1CA",
+      "bytes": 13574
+    },
+    "reports/group5_interaction_models_20261123/analysis.json": {
+      "sha256": "AE1C08DC01C1D977F3888EA9A77B7886BAD7081406DE53A3374CC12233CA580C",
+      "bytes": 19126
+    },
+    "reports/group5_blend_20261123/analysis.json": {
+      "sha256": "F2E78AED893ADB2FA5B609258A5A3DA0D821873D64EE78D79E39D86E03166067",
+      "bytes": 2505
+    },
+    "reports/group5_screen_rich_20261123/summary.json": {
+      "sha256": "42D41E3D6F87C055C1464BBC9E6774D602529B631BF0733E69A5A232414F8A7A",
+      "bytes": 9064
+    },
+    "reports/group5_relsplit_20261123.json": {
+      "sha256": "46A3DB6A59AE71E150D776776B179E0D33BCA16E94BAC095CE52B998A7BC74F8",
+      "bytes": 7894
+    },
+    "reports/group5_arms5_20261123/summary.json": {
+      "sha256": "231B35DACE41AE0795665104DE8618FD10594683BD517634BD3E8964BBC27A43",
+      "bytes": 19038
+    },
+    "reports/group5_stack_20261123/summary.json": {
+      "sha256": "7A7E5FEF3980C1F876E1ADA20EBB01921ABDA45FCDB0D36ABDF0EA9E1A8D574C",
+      "bytes": 20652
+    },
+    "docs/汇报/自主优化上限结论_20261123.md": {
+      "sha256": "CA0065769CD853594A7B0AAD1456B4FC49260F145752DA3B2C17DEB09AB19DF5",
+      "bytes": 5479
+    },
+    "reports/group5_targetrank_20261123/summary.json": {
+      "sha256": "1FFF7A625D3D7476B0BAF6444F322D9B0139CFF3FE5C2F2435D6502F90BC8A3B",
+      "bytes": 9447
+    },
+    "reports/group5_nn_20261123/summary.json": {
+      "sha256": "C86F5A8B76F6F70A6AA0BEEBA4258D21F63572C935FFED39816EB3930B59596F",
+      "bytes": 11246
+    },
+    "reports/group5_graph_smooth_20261123/analysis.json": {
+      "sha256": "77CCCCB5BA1A7ABCB8F215DCD49E90AFCE87734E4EDA141456D019471991B331",
+      "bytes": 3683
+    },
+    "reports/group5_transductive_20261123/summary.json": {
+      "sha256": "6BD29665C32DB5EEF97FD8A61F2384F8D3D71296D343B70BFD88404C868C8DAF",
+      "bytes": 20353
+    },
+    "docs/汇报/验收口径变更与双指标冻结_20261124.md": {
+      "sha256": "D8DC92210887DF6480B4340C6AF6C64DCFB64C0AF406996ACFBCC51F761BA71F",
+      "bytes": 5160
+    },
+    "reports/group5_acceptance_20261123/acceptance.json": {
+      "sha256": "805B96BDDC9E1D53A8A8CAD2E40B6BE39D8173BEAA12062AD47E76A7E02A8E02",
+      "bytes": 4699
+    },
+    "reports/group5_release_20261124/recipe.json": {
+      "sha256": "2398E733D2ADF119C014F5DD0342116F8E1E36FF3EB53E8DF363B4D0BC6CB8FC",
+      "bytes": 5024
+    },
+    "reports/group5_release_20261124/README.md": {
+      "sha256": "E542DE5BDB49208A09E759934CBF122623C17FAC30563669E6056446B9B9DD87",
+      "bytes": 2662
+    },
+    "tools/score_gbsa_dual_20261124.py": {
+      "sha256": "80B2D2497F7F9476A767188CFDCD2D1C200086BA94A6C7ACC541C0C4E1E64AC7",
+      "bytes": 5220
+    },
+    "tools/acceptance_group5_20261123.py": {
+      "sha256": "CBC63C5D4CDCBE83E31E9EE8CFBEE666A54E089EC2DBC043DCD751750D7C0FD8",
+      "bytes": 8855
+    },
+    "reports/group5_release_smoke_20261124/out.csv": {
+      "sha256": "F852EBE1C6E2E372D4EF816BCEC3D37D6A1C131463C7FEC40972C4E27CCFF3F8",
+      "bytes": 4338
+    },
+    "reports/group5_accept_arms_20261124/summary.json": {
+      "sha256": "FEA68678370F43751E128C4044D1303ADCF979F45A081B2153BF496ACC2F5AAA",
+      "bytes": 14853
+    },
+    "reports/group5_masked_recon_20261124/summary.json": {
+      "sha256": "A23F84F08ADC7287FEFA760408C084CF36C532D537616FD6BC475617967EA072",
+      "bytes": 9616
+    }
+  },
+  "calls": {
+    "model_fits_added": 1345,
+    "model_predictions_added": 1345,
+    "gpu_seconds": 995.3,
+    "real_measurements_added": 0,
+    "candidates_generated": 0,
+    "note_scorer_smoke": "one scorer smoke fit on 800 context rows and 60 queries"
+  },
+  "boundaries": {
+    "active_pointer_changed": false,
+    "training_performed": true,
+    "training_role": "group5 rows used as context only in the paired comparison; never as a query",
+    "formal_comparison_run": true,
+    "R_labels_read": false,
+    "remote_server_touched": true
+  },
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.1",
+    "platform": "win32"
+  },
+  "reproducibility": "python tools/organize_group5_return_20261123.py; python tools/diagnose_group5_coverage_20261123.py; python tools/proxy_group5_gain_20261123.py; python tools/proxy_group5_selective_20261123.py; tools/analyze_group5_pfn_20261123.py"
+}

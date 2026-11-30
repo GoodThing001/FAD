@@ -1,0 +1,31 @@
+{
+  "recipe_ids": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "F08",
+    "F01",
+    "F09"
+  ],
+  "promoted": [
+    {
+      "route": "cost_route_contrasts",
+      "candidate": "F08",
+      "baseline": "F09",
+      "passed": true,
+      "priority": 0.41144978452531256,
+      "width_reduction": 0.8260105448154658,
+      "speed_savings": 0.41144978452531256
+    },
+    {
+      "route": "cost_route_contrasts",
+      "candidate": "F01",
+      "baseline": "B02",
+      "passed": true,
+      "priority": 0.2558706893794507,
+      "width_reduction": 0.9194630872483222,
+      "speed_savings": 0.2558706893794507
+    }
+  ]
+}

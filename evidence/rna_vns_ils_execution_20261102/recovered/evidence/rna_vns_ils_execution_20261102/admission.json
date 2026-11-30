@@ -1,0 +1,17 @@
+{
+  "hostname": "user",
+  "CPU_count": 96,
+  "load": [
+    2.05615234375,
+    2.58154296875,
+    6.10546875
+  ],
+  "available_RAM_GiB": 195.87727737426758,
+  "disk_free_GiB": 169.68780517578125,
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 9272, 100\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 14649, 100\n",
+  "selected_GPU_uuid": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "python": "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+  "workspace": "/home/hzeng/project/FAD_VNS_ILS_20261102",
+  "resource_detector_returncode": 0,
+  "admission_unix": 1793615522.776542
+}

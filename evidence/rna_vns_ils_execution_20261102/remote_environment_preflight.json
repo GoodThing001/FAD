@@ -1,0 +1,13 @@
+{
+  "status": "READY_FOR_EXPLICIT_GPU_RUN",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "environment_mismatches": {},
+  "missing_assets": [],
+  "changed_assets": [],
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "python": "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+  "model_calls_added": 0,
+  "weights_deserialized": false,
+  "GPU_runtime_checked": false,
+  "GPU_runtime_gate": "device headroom and CUDA are checked only inside the explicitly launched model worker"
+}

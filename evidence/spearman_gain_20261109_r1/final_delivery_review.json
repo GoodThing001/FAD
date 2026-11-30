@@ -1,0 +1,79 @@
+{
+  "status": "PASS_DELIVERY_EVIDENCE",
+  "counts": {
+    "bridge": 120,
+    "confirmation": 700,
+    "development": 1470,
+    "final": 1,
+    "preflight": 9
+  },
+  "ledger": {
+    "contexts_attempted": 2120,
+    "contexts_completed": 2120,
+    "predicts_attempted": 2119,
+    "views_charged": 16952,
+    "predicts_completed": 2119,
+    "views_completed": 16952
+  },
+  "GPU_model_worker_wall_seconds": 4887.727725263219,
+  "protocol_wall_seconds": 5300.959164381027,
+  "model_component_totals": {
+    "TabICL": {
+      "contexts": 1726.0,
+      "predicts": 1726.0,
+      "context_seconds_including_any_initialization": 856.0749704386108,
+      "prediction_seconds": 1007.8652644399554,
+      "CPU_seconds": 1888.7315015750014,
+      "CUDA_predict_ms": 1007592.9167785645,
+      "resident_weight_load_seconds": 7.0810727146454155
+    },
+    "TabPFN": {
+      "contexts": 394.0,
+      "predicts": 393.0,
+      "context_seconds_including_any_initialization": 2232.7282627946697,
+      "prediction_seconds": 562.781935384497,
+      "CPU_seconds": 2808.258625737001,
+      "CUDA_predict_ms": 562706.1193847656,
+      "weight_initialization_inside_context_seconds": 2013.6295771067962
+    },
+    "array_fusions": {
+      "wall_seconds": 1.4566262727603316
+    }
+  },
+  "confirmation_same_split": {
+    "OLD": {
+      "mean_spearman": {
+        "T_OLD": 0.5056181346942943,
+        "T_B": 0.5107955430772918,
+        "P_B": 0.5191604603935202
+      },
+      "T_B_unit_median_seconds": 1.0966447114478797,
+      "P_B_unit_median_seconds": 6.925321422284469,
+      "paired_cost_ratio_median": 6.235903260111376
+    },
+    "NEW": {
+      "mean_spearman": {
+        "T_B": 0.4916520693775727,
+        "P_B": 0.4988236932997974
+      },
+      "T_B_unit_median_seconds": 1.1730885391589254,
+      "P_B_unit_median_seconds": 7.032987319398671,
+      "paired_cost_ratio_median": 6.018895666707398
+    },
+    "A_GROUP": {
+      "mean_spearman": {
+        "T_B": 0.49384882320141754,
+        "P_B": 0.4981367696332667
+      },
+      "T_B_unit_median_seconds": 1.135510578751564,
+      "P_B_unit_median_seconds": 7.6748075757641345,
+      "paired_cost_ratio_median": 6.649975538517001
+    }
+  },
+  "peak_torch_reserved_GiB": 1.4609375,
+  "cold_end_to_end_seconds": null,
+  "finish_beijing": "2026-11-09T13:36:03.105336+08:00",
+  "active_pointer": "fad_latest_20261021",
+  "R_truth_used": false,
+  "extra_review_model_calls": 0
+}

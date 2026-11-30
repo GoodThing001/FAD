@@ -1,0 +1,14 @@
+{
+  "plan_id": "surrogate_round6_20261024",
+  "learning_run": "surrogate_round6_development_learning_20261024",
+  "replay_run": "surrogate_round6_development_replay_20261024",
+  "audits": "PASS",
+  "greedy_mean_regret_benefit": 3.838930774281347,
+  "greedy_adjusted_ci97_5": [2.532079814383862, 5.056627872456337],
+  "greedy_diverse_mean_regret_benefit": 2.534528309946472,
+  "greedy_diverse_adjusted_ci97_5": [1.1863077796378547, 3.8061221831413663],
+  "promotion_gate": {"greedy": true, "greedy_diverse": true},
+  "promoted": "greedy",
+  "confirmation_config": "configs/experiments/surrogate_round6_20261024/confirmation_greedy_v2.json",
+  "summary": "reports/surrogate_round6_20261024/development_summary.json"
+}

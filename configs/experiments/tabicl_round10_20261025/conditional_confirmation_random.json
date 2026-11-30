@@ -1,0 +1,22 @@
+{
+  "status": "RESERVED_NOT_AUTHORIZED",
+  "runnable": false,
+  "plan": "configs/experiments/tabicl_round10_20261025/frozen_plan.json",
+  "dataset_id": "fad_latest_20261021",
+  "phase": "conditional_confirmation_random",
+  "split": {
+    "seed_start": 112001,
+    "seed_count": 100,
+    "method": "same 80/20 random protocol"
+  },
+  "arms": [
+    "T_TABICL_P12",
+    "B_XGB",
+    "B_CAT",
+    "B_RF",
+    "B_FUSION"
+  ],
+  "expected_output_rows": 500,
+  "future_run_id": "tabicl_round10_20261025_conditional_confirmation_random",
+  "future_runner": "scripts/run_experiment.py"
+}

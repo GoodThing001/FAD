@@ -1,0 +1,564 @@
+{
+  "date": "2026-11-30",
+  "status": "COMPLETE_AUDITED_5744_FIXED_MODEL",
+  "active_baseline": "data/latest_20261021/dataset.csv",
+  "active_baseline_rows": 2004,
+  "point_in_time": "Latest local evaluation is the fixed TabPFN3.5 C12+MJ recipe on5744 labelled rows. D0 remains the active historical pointer. Earlier pooled3383 and optimisation results retain their historical scopes.",
+  "recommended_research_candidate": "data/prepared/fad_5744_group5_20261129/dataset.csv",
+  "recommended_rows": 5744,
+  "supplement": "data/measurement_returns/facs_supplement_20261109/new_unique_379.csv",
+  "supplement_rows": 379,
+  "group5_return": "data/measurement_returns/group5_20261123/new_unique_2361.csv",
+  "group5_rows": 2361,
+  "group5_status": "INGESTED_CONFIRMED_EVALUATED",
+  "group5_overlap_with_existing": 0,
+  "group5_compatibility": "USER_CONFIRMED_2026-11-23",
+  "combined_evaluated_dataset": "data/prepared/fad_5744_group5_20261129/dataset.csv",
+  "combined_rows": 5744,
+  "group5_combined_prepared": "data/prepared/fad_5265_d0n_g5_20261123/dataset.csv",
+  "group5_combined_rows": 5265,
+  "R_rows": 100,
+  "R_status": "ORDINARY_TRAINING_DATA_PER_2026-11-13_USER_AUTHORIZATION (previously a one-shot external test)",
+  "protocol_id": "FAD_D0_MMGBSA_COMPATIBLE_20261109",
+  "active_pointer_changed": false,
+  "formal_R_spearman_decisions": {
+    "B-A": "INSUFFICIENT_EVIDENCE",
+    "C-B": "INSUFFICIENT_EVIDENCE"
+  },
+  "current_mainline_results": {
+    "workspace": "D:/Codex_Workspaces/worktrees/ef56/FAD_clean",
+    "scorer": "TabPFN/MJ (TabPFN-3.5 native, C12 + NUPACK M/J, 8 views, FP32, model seed 20261030)",
+    "pooled_spearman_85pct": 0.493382,
+    "topk_fixed_budget": "K=20 hits 9.267 versus random 2.008, 30/30 splits (pooled3383_topk_20261113)",
+    "search_replay": "PFN best_first8 hits 8.367 versus random_final 1.787, +1.890 [1.397, 2.393], 28/30",
+    "acquisition": "prediction-directed and hybrid sampling did not beat random; random retained",
+    "goal": "Spearman 0.55 not reached"
+  },
+  "group5_evaluation": {
+    "tag": "group5_added_20261123",
+    "design": "pooled 3383 train+valid 2875 context versus the same context plus 2361 group5 rows (5236), 30 saved splits, identical 508 row test sets, frozen TabPFN/MJ",
+    "spearman_base": 0.493382,
+    "spearman_plus": 0.502739,
+    "spearman_delta": 0.009357,
+    "spearman_interval": [
+      0.006016,
+      0.012584
+    ],
+    "spearman_wins_ties_losses": [
+      24,
+      0,
+      6
+    ],
+    "top10_recall_delta": 0.007843,
+    "top10_recall_interval": [
+      -0.001307,
+      0.016993
+    ],
+    "gate": "PASS on all five pre-registered conditions",
+    "report": "docs/汇报/group5接入3383主线的同划分对照_20261123.md",
+    "analysis": "reports/group5_added_model_20261123/analysis.json",
+    "model_fits": 60,
+    "model_wall_seconds": 303.0,
+    "real_measurements_added": 0,
+    "diagnosis": {
+      "report": "docs/汇报/group5收益偏小的归因诊断_20261123.md",
+      "marginal_curve": "reports/group5_curve_20261123/analysis.json",
+      "neighbour_accounting": "reports/group5_added_model_20261123/neighbour_accounting.json",
+      "mechanism": "reports/group5_added_model_20261123/mechanism.json",
+      "finding": "The small gain is a data-geometry limit, not feature extraction or model choice: only 35 of the 2361 new rows are one substitution away from any prior row, 68 percent are three sites away, the label surface differs by 5.35 kcal/mol at distance 1 against a label sd of 6.03, and the batch saturates after roughly 1000-1500 rows (last 590 rows worth +0.0010). Per-row value is 28 percent of an in-distribution row. All sequence information is already present in the 12 categorical columns; a 1-NN reference scores 0.20 against the model 0.50.",
+      "next_levers": [
+        "local single-mutant design around query regions",
+        "include replicate measurements to separate noise from roughness",
+        "a cross-model check with TabICLv2 on the same two arms"
+      ],
+      "cross_model_check": {
+        "tag": "group5_icl_20261123",
+        "model": "TabICLv2/P12+MJ on the same arms",
+        "spearman_base": 0.480211,
+        "spearman_plus": 0.491289,
+        "delta": 0.011078,
+        "interval": [
+          0.008278,
+          0.013877
+        ],
+        "wins_ties_losses": [
+          27,
+          0,
+          3
+        ],
+        "icl_minus_pfn_delta": 0.001721,
+        "icl_minus_pfn_interval": [
+          -0.001054,
+          0.004456
+        ],
+        "per_split_gain_correlation": 0.597,
+        "analysis": "reports/group5_icl_20261123/analysis.json",
+        "note": "Two different in-context model families gain the same +0.009 to +0.011 from the same batch, so the limit is the data, not the model family."
+      }
+    }
+  },
+  "group5_local_evidence": {
+    "coverage_diagnostic": "reports/group5_addition_20261123/summary.json",
+    "cpu_proxy_all": "reports/group5_proxy_gain_20261123/summary.json",
+    "cpu_proxy_selective": "reports/group5_proxy_selective_20261123/summary.json",
+    "initial_report": "docs/汇报/group5新增数据接收与新增收益评估_20261123.md",
+    "model_calls_added": 0
+  },
+  "group5_headline": "Adding all 2361 group5 rows to the pooled training context raises TabPFN/MJ Spearman from 0.493382 to 0.502739 (+0.009357, CI [0.006016, 0.012584], 24/30 wins) on identical test sets; top-10 recall and precision@20 move in the same direction but their intervals cross zero.",
+  "report": "docs/汇报/5744条数据整理与固定模型最终评估_20261130.md",
+  "scope": "No automatic deployment, no active-pointer change, no post-result tuning. group5 is confirmed compatible and has been used in one single-comparison evaluation.",
+  "model_optimisation_20261123": {
+    "report": "docs/汇报/模型侧优化_固定数据_20261123.md",
+    "constraint": "user cannot add data; context fixed at 2875 pooled + 2361 group5 = 5236 rows",
+    "reference": {
+      "model": "frozen P_B/MJ mean, 8 views, seed 20261030",
+      "spearman_dev": 0.502739,
+      "spearman_confirm": 0.490464,
+      "hits20": 9.533,
+      "top10_recall_dev": 0.3869
+    },
+    "arms_failed": [
+      "equal-weight rank fusion PFN+ICL -0.003326",
+      "A32 32 views +0.000137",
+      "A8x4 seed averaging -0.000331",
+      "R3 additive prior + residual -0.005080",
+      "R2 near-context 615 rows -0.004214",
+      "L1 label smoothing -0.001657",
+      "L2 label smoothing -0.010709",
+      "q10/q25/q75 statistics worse"
+    ],
+    "only_surviving_change": {
+      "change": "rank the final shortlist by the predictive median instead of the mean (same fit, zero extra cost)",
+      "dev": {
+        "spearman_delta": -0.010686,
+        "hits20_delta": 0.6667,
+        "hits20_interval": [
+          0.133,
+          1.167
+        ]
+      },
+      "confirmation": {
+        "splits": "fresh seeds 95113001-95113030",
+        "spearman_delta": -0.0073,
+        "spearman_interval": [
+          -0.0109,
+          -0.0037
+        ],
+        "hits20_delta": 0.6667,
+        "hits20_interval": [
+          0.1,
+          1.2
+        ],
+        "hits20_wins_ties_losses": [
+          18,
+          4,
+          8
+        ],
+        "top10_delta": 0.019,
+        "top10_interval": [
+          0.0092,
+          0.0288
+        ]
+      },
+      "precision20": "mean 0.4767 versus median 0.5100",
+      "recommendation": "report global Spearman with the mean; select the final 20 with the median; report both metrics"
+    },
+    "conclusion": "No model-side arm improves global Spearman on the fixed data. 0.55 is not reachable by modelling alone under this data; the realistic deliverable is about 0.50 global Spearman with roughly 51 percent precision at 20.",
+    "calls": {
+      "model_fits": 270,
+      "gpu_seconds": 1640,
+      "new_measurements": 0
+    }
+  },
+  "optimisation_goal": {
+    "objective": "mean Spearman >= 0.55 on the frozen pooled protocol using only the existing 5744 labelled rows",
+    "protocol": "30 splits 93113001-30, context 2875 pooled train+valid + 2361 group5 = 5236, test 508 per split; confirmation on fresh seeds 95113001-30",
+    "current_global_spearman": 0.502739,
+    "current_d0_scope_spearman": 0.5257,
+    "gap_global": 0.0473,
+    "gap_d0": 0.0243,
+    "note": "the historical 0.55 target was quoted on the D0 query scope, where the model is already at 0.5257",
+    "failed_directions_count": 23,
+    "ceiling_evidence": {
+      "half_context_spearman": [
+        0.476,
+        0.4808
+      ],
+      "full_context_spearman": 0.5027,
+      "half_model_agreement": 0.8814,
+      "interpretation": "two models trained on disjoint data halves agree at 0.88 rank correlation and lose only 0.025 Spearman, so the fitted function is stable and the residual error is unexplained signal, not fitting variance",
+      "data_needed_for_055": "about 13,300 same-distribution context rows (2.3x current) by log-linear extrapolation of the published curve"
+    },
+    "formal_ceiling": {
+      "half_context_models": [
+        0.476,
+        0.4808
+      ],
+      "full_context": 0.5027,
+      "half_agreement": 0.8814,
+      "learning_curve_log_linear": "0.493382 + 0.037181*ln(n/2875) gives n about 13,300 for 0.55",
+      "neighbour_difference": "single-site |dgbsa| 5.355 against label sd 6.041",
+      "conclusion": "0.55 is not reachable by feature, model or decision-rule work on the fixed 5744 rows; the fitted function is stable and about 2.3x more same-distribution labels would be needed."
+    },
+    "withdrawn": {
+      "metric": "global Spearman 0.55",
+      "date": "2026-11-24",
+      "reason": "not reachable at the current label supply; ceiling evidence in docs/汇报/自主优化上限结论_20261123.md"
+    }
+  },
+  "scope_spearman_current_best": {
+    "all": 0.5027,
+    "D0": 0.5257,
+    "N": 0.4944,
+    "S": 0.4392,
+    "R": 0.2508
+  },
+  "optimisation_round1": {
+    "report": "docs/汇报/自主优化第一轮_20261123.md",
+    "representation_screen": "no representation variant beats c12_mj; fragment tokens are worse",
+    "explicit_interactions": {
+      "additive": 0.423209,
+      "pair": 0.461607,
+      "additive_pair": 0.461627,
+      "additive_pair_mj": 0.461686,
+      "note": "all below the TabPFN reference 0.502739; top20 hits equal"
+    },
+    "target_encoding": "catastrophic 0.18-0.29 (LOO context means versus full-context query means)",
+    "surviving_change": "predictive median for the final shortlist only, confirmed on fresh seeds",
+    "next_round": [
+      "D0-scope context weighting using features only",
+      "two-model split of duties",
+      "richer NUPACK position-level features",
+      "closed-form ceiling interval"
+    ],
+    "calls": {
+      "model_fits": 174,
+      "previous_round_fits": 270,
+      "new_measurements": 0
+    }
+  },
+  "optimisation_round2": {
+    "local_blend": "alpha=0.1 +0.0012 (ns) and lower hits20; larger alpha harmful",
+    "rich_nupack_features": {
+      "open_12_site": "-0.004012",
+      "all_19": "-0.008167"
+    },
+    "reliability": {
+      "report": "reports/group5_relsplit_20261123.json"
+    },
+    "next": [
+      "semi-supervised self-distillation",
+      "A-family residualisation",
+      "formal ceiling statement"
+    ]
+  },
+  "optimisation_round3": {
+    "resid_A": {
+      "spearman": 0.481241,
+      "delta": -0.021498,
+      "wlt": [
+        1,
+        0,
+        29
+      ]
+    },
+    "self_distillation": {
+      "spearman": 0.498996,
+      "delta": -0.003742,
+      "wlt": [
+        7,
+        0,
+        23
+      ],
+      "hits20": 9.667
+    },
+    "stacking": {
+      "spearman": 0.500954,
+      "delta": -0.001784,
+      "wlt": [
+        11,
+        0,
+        19
+      ],
+      "hits20": 9.233,
+      "mean_weights": {
+        "tabpfn_mean": 0.673,
+        "tabpfn_median": 0.193,
+        "pair_ridge": 0.073,
+        "knn_local": 0.06
+      }
+    },
+    "conclusion": "20 directions tested, none beats the frozen baseline; the half-data reliability evidence closes the argument that the remaining error is data, not fitting. 0.55 requires about 2.3x more same-distribution labels."
+  },
+  "optimisation_round4": {
+    "rank_normal_target": {
+      "spearman": 0.503765,
+      "delta": 0.001026,
+      "interval": [
+        0.000397,
+        0.001648
+      ],
+      "wlt": [
+        20,
+        0,
+        10
+      ],
+      "verdict": "positive but negligible; not a path to 0.55"
+    },
+    "rank_uniform_target": {
+      "spearman": 0.50214,
+      "delta": -0.000599
+    },
+    "site_embedding_nn": {
+      "nn_e8": 0.434987,
+      "nn_e16": 0.458461,
+      "delta": [
+        -0.067752,
+        -0.044277
+      ],
+      "wlt": [
+        [
+          0,
+          0,
+          30
+        ],
+        [
+          1,
+          0,
+          29
+        ]
+      ]
+    },
+    "delivered": {
+      "global_spearman": 0.5027,
+      "d0_scope": 0.5257,
+      "precision20_with_median": 0.51
+    },
+    "graph_smoothing": {
+      "radius1_alpha0_3": -0.0004,
+      "radius2_alpha0_3": -0.002451,
+      "verdict": "all negative"
+    },
+    "transductive_context": {
+      "radius2": {
+        "spearman": 0.496001,
+        "delta": -0.006738,
+        "kept": 104
+      },
+      "radius3": {
+        "spearman": 0.502282,
+        "delta": -0.000457,
+        "kept": 929
+      },
+      "verdict": "radius 3 equals the full-context result, so the group5 gain is not near-test information"
+    }
+  },
+  "blocked_reason": "No feature representation, model family, target transform or decision rule tested reaches 0.55 on the fixed data; 21 directions all fail and the ceiling evidence (half-context models agree at 0.88 and lose only 0.025, neighbour |dgbsa| 5.355 against sd 6.041, log-linear curve implying n about 13,300) shows the limit is the label supply that the objective forbids expanding.",
+  "acceptance": {
+    "changed_on": "2026-11-24",
+    "authority": "user decision: replace global Spearman 0.55 with the dual metrics that hold",
+    "A1": {
+      "metric": "fixed-budget precision@20",
+      "rule": "predictive median",
+      "threshold": 0.475,
+      "dev": {
+        "hits20": 10.2,
+        "precision20": 0.51,
+        "random": 2.008,
+        "enrichment": 5.08,
+        "paired_vs_mean": [
+          0.1333,
+          1.1667
+        ]
+      },
+      "confirm": {
+        "hits20": 10.2,
+        "precision20": 0.51,
+        "random": 2.008,
+        "enrichment": 5.08,
+        "paired_vs_mean": [
+          0.1,
+          1.2333
+        ],
+        "wlt": [
+          18,
+          4,
+          8
+        ]
+      }
+    },
+    "A2": {
+      "metric": "D0-scope Spearman",
+      "rule": "predictive mean",
+      "threshold": 0.51,
+      "dev": 0.525659,
+      "confirm": 0.513414,
+      "split_std": 0.045
+    },
+    "reference": {
+      "global_spearman_mean": 0.502739,
+      "global_spearman_confirm": 0.490464
+    },
+    "frozen_in": "reports/group5_release_20261124/recipe.json",
+    "report": "docs/汇报/验收口径变更与双指标冻结_20261124.md",
+    "scorer": "tools/score_gbsa_dual_20261124.py",
+    "status": "MET",
+    "post_freeze_attempts": {
+      "elite_probability_rule": {
+        "target": "A1",
+        "hits20": 9.933,
+        "delta": -0.2667,
+        "interval": [
+          -0.6,
+          0.0667
+        ],
+        "wlt": [
+          6,
+          12,
+          12
+        ],
+        "global_delta": -0.1023,
+        "d0_delta": -0.1349,
+        "verdict": "worse than median on the batch and destroys ordering"
+      },
+      "d0_replication_weighting": {
+        "target": "A2",
+        "d0_spearman": 0.5219,
+        "delta": -0.0038,
+        "interval": [
+          -0.0063,
+          -0.0012
+        ],
+        "wlt": [
+          10,
+          0,
+          20
+        ],
+        "global_delta": -0.0029,
+        "hits20": 10.2,
+        "verdict": "no improvement"
+      },
+      "frozen_values_stand": true,
+      "report": "docs/汇报/验收口径变更与双指标冻结_20261124.md",
+      "masked_reconstruction": {
+        "target": "representation",
+        "design": "masked-site autoencoder trained on 5744 real genotypes + 20000 uniform synthetic ones, 16-dim bottleneck appended to C12+M/J as numeric columns",
+        "global_spearman": 0.5001,
+        "global_delta": -0.0026,
+        "global_interval": [
+          -0.0043,
+          -0.001
+        ],
+        "d0_spearman": 0.5254,
+        "d0_delta": -0.0002,
+        "d0_interval": [
+          -0.0019,
+          0.0015
+        ],
+        "hits20": 10.0333,
+        "hits20_delta": -0.1667,
+        "hits20_interval": [
+          -0.5333,
+          0.2333
+        ],
+        "verdict": "neutral to slightly negative; by construction the bottleneck is a deterministic function of the 12 sites, so it cannot add information",
+        "report": "reports/group5_masked_recon_20261124/summary.json"
+      }
+    }
+  },
+  "latest_evaluation_20261129": {
+    "status": "COMPLETE_AUDITED",
+    "tag": "group5_final_20261129",
+    "dataset": "data/prepared/fad_5744_group5_20261129/dataset.csv",
+    "rows": 5744,
+    "group5_is_same_return": true,
+    "model": "frozen TabPFN3.5 C12+MJ8FP32",
+    "protocol": "configs/experiments/group5_final_20261129/protocol.json",
+    "new_measurements": 0,
+    "report": "docs\\汇报\\5744条数据整理与固定模型最终评估_20261130.md",
+    "model_fits": 421,
+    "predictions": 420,
+    "headline_metrics": [
+      {
+        "评估": "历史池训练",
+        "划分数": 100,
+        "测试条数": 508,
+        "Spearman": 0.4959443998429678,
+        "Pearson": 0.48977368507855124,
+        "Kendall": 0.34506371673990527,
+        "MAE": 4.100724771959322,
+        "RMSE": 5.284214170391961,
+        "R2": 0.23778095485180237,
+        "顶部10召回": 0.371764705882353,
+        "均值前20命中率": 0.44799999999999995,
+        "中位数前20命中率": 0.49699999999999994,
+        "best10_regret": 0.9111733378512596
+      },
+      {
+        "评估": "历史池训练＋G5",
+        "划分数": 100,
+        "测试条数": 508,
+        "Spearman": 0.5035176167195342,
+        "Pearson": 0.49850146554926694,
+        "Kendall": 0.35070523520560115,
+        "MAE": 4.0716684950617505,
+        "RMSE": 5.253696478323657,
+        "R2": 0.24653219422964817,
+        "顶部10召回": 0.37960784313725493,
+        "均值前20命中率": 0.4655,
+        "中位数前20命中率": 0.5,
+        "best10_regret": 0.7589459620017851
+      },
+      {
+        "评估": "5744条全来源留出",
+        "划分数": 100,
+        "测试条数": 862,
+        "Spearman": 0.5086001295211655,
+        "Pearson": 0.5062054199720531,
+        "Kendall": 0.355934371307491,
+        "MAE": 4.0072663810400515,
+        "RMSE": 5.206713566049925,
+        "R2": 0.2546427777187038,
+        "顶部10召回": 0.37885057471264366,
+        "均值前20命中率": 0.6114999999999999,
+        "中位数前20命中率": 0.631,
+        "best10_regret": 1.3351501070555971
+      }
+    ],
+    "replay_matched_minus_random": 0.0003578265806709,
+    "saved_model_load_check": {
+      "status": "PASS",
+      "loaded_saved_model": true,
+      "training_context_rows": 5744,
+      "n_estimators": 8,
+      "precision": "torch.float32",
+      "categorical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "model_fits_added": 0,
+      "predictions_added": 0
+    },
+    "frozen_acceptance_100": {
+      "A1_precision20": 0.5,
+      "A1_threshold": 0.475,
+      "A1_hits_above_random_interval": [
+        7.592125984251969,
+        8.402125984251969
+      ],
+      "A2_D0_spearman": 0.523246021607677,
+      "A2_threshold": 0.51,
+      "pass": true
+    }
+  }
+}

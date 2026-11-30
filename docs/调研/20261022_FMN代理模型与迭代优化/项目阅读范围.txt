@@ -1,0 +1,381 @@
+{
+  "files": 89690,
+  "bytes": 19521465119,
+  "coverage": {
+    "full_text_scanned": 34060,
+    "inventory_only": 23136,
+    "docx_text_extracted": 4,
+    "csv_inventory_only": 32490
+  },
+  "top_level": {
+    ".claude": 2,
+    ".cursor": 1,
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    ".vscode": 1,
+    "AGENTS.md": 1,
+    "CHANGELOG.md": 1,
+    "configs": 74,
+    "data": 91,
+    "docs": 171,
+    "environments": 4,
+    "evidence": 28920,
+    "experiments": 14,
+    "legacy": 1,
+    "lit_review_noisy_al_bo.md": 1,
+    "literature_mmgbsa_survey.md": 1,
+    "PROJECT_STATUS.md": 1,
+    "pyproject.toml": 1,
+    "README.md": 1,
+    "reports": 49,
+    "runs": 60177,
+    "scripts": 84,
+    "src": 2,
+    "tests": 18,
+    "tools": 72
+  },
+  "corpus_chars": 4984910,
+  "python_modules": 172,
+  "ast_errors": []
+}
+
+补充文档提取
+[
+  {
+    "path": "data/data0721.xlsx",
+    "type": ".xlsx",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 2002,
+        "cols": 35,
+        "first_rows": [
+          [
+            null,
+            null,
+            null,
+            null,
+            "更改后的输入",
+            null,
+            "列D-列B",
+            null,
+            null,
+            null,
+            "0.961列J+0.039列G",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Full",
+            "MFE",
+            "Pre",
+            "Aft",
+            "Sequence",
+            "Gap1",
+            "Gap2",
+            "Gap3",
+            "dock",
+            "gbsa",
+            "label",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "UAUCCUUCGGGGCAGGGUGGAAAUCCCGACAAACGGUAGUAAAGCACAUUUGCUUUAGAGCCCGUGACCCGUGUGCAUAAGCACGCGGUCUGUUCAGUUUAAGCUGAAGCCGACAGUGAAAGUCUGACAAUGAGAAGGAUGAUGAGCCGCUAUGCAAAAUGUUUAAAAAUGCAUAGUGUUAUUUCCUAUUGCGUAAAAUACCUAAAGCCCCGAAUUUUUUAUAAAUUCGGGGCUUU",
+            -79.6341934204101,
+            -13.0710319577988,
+            -42.5882285614355,
+            "UAUCCUUCGGGGCAGGGUGGAAAUCCCGACAAACGGUAGUAAAGCACAUUUGCUUUAGAGCCCGUGACCCGUGUGCAUAAGCACGCGGUCUGUUCAGUUUAAGCUGAAGCCGACAGUGAAAGUCUGACAAUGAGAAGGAUG",
+            66.5631614626113,
+            37.0459648589746,
+            -29.5171966036367,
+            -6.07116,
+            -5.94630000275356,
+            35.3692665293672,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "UAUCCUUCGGGGCAGGGUGGAAAUCCCGACCAACGGUAGUAAAGCACAUUUGCUUUAGAGCCCGUGACCCGUGUGCAUAAGCACGCGGCGGAUUCAGUUUAAGCUGAAGCCGACAGUGAAAGUCUGGAGUGGAGAAGGAUGAUGAGCCGCUAUGCAAAAUGUUUAAAAAUGCAUAGUGUUAUUUCCUAUUGCGUAAAAUACCUAAAGCCCCGAAUUUUUUAUAAAUUCGGGGCUUU",
+            -87.301399230957,
+            -13.2030750058176,
+            -42.7202716094543,
+            "UAUCCUUCGGGGCAGGGUGGAAAUCCCGACCAACGGUAGUAAAGCACAUUUGCUUUAGAGCCCGUGACCCGUGUGCAUAAGCACGCGGCGGAUUCAGUUUAAGCUGAAGCCGACAGUGAAAGUCUGGAGUGGAGAAGGAUG",
+            74.0983242251394,
+            44.5811276215027,
+            -29.5171966036367,
+            -8.62015,
+            -0.128988702253992,
+            42.8374330848762,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      }
+    ],
+    "status": "extracted"
+  },
+  {
+    "path": "data/latest_20261021/data.xlsx",
+    "type": ".xlsx",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 2005,
+        "cols": 4,
+        "first_rows": [
+          [
+            "Docking Score",
+            "MMGBSA",
+            "Sequence",
+            "LEN"
+          ],
+          [
+            -12.326,
+            -60.1138961670695,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+            149
+          ],
+          [
+            -12.7454,
+            -59.4708066038766,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGAAAAACGGUUAGAGUCCGAAAUCCGGAGAGUAACG",
+            149
+          ],
+          [
+            -12.6752,
+            -56.7839810945261,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGAAAAACGGUUAGAGUCCGAAAUCUGGAGAGUAACG",
+            149
+          ]
+        ]
+      }
+    ],
+    "status": "extracted"
+  },
+  {
+    "path": "data/latest_20261021/source.xlsx",
+    "type": ".xlsx",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 2005,
+        "cols": 4,
+        "first_rows": [
+          [
+            "Docking Score",
+            "MMGBSA",
+            "Sequence",
+            "LEN"
+          ],
+          [
+            -12.326,
+            -60.1138961670695,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+            149
+          ],
+          [
+            -12.7454,
+            -59.4708066038766,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGAAAAACGGUUAGAGUCCGAAAUCCGGAGAGUAACG",
+            149
+          ],
+          [
+            -12.6752,
+            -56.7839810945261,
+            "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGAAAAACGGUUAGAGUCCGAAAUCUGGAGAGUAACG",
+            149
+          ]
+        ]
+      }
+    ],
+    "status": "extracted"
+  },
+  {
+    "path": "data/序列结构信息.xlsx",
+    "type": ".xlsx",
+    "sheets": [
+      {
+        "name": "序列",
+        "rows": 12,
+        "cols": 7,
+        "first_rows": [
+          [
+            null,
+            "一级",
+            "二级(结合前)",
+            "二级(结合后)",
+            "长度",
+            null,
+            null
+          ],
+          [
+            "原始序列",
+            "UAUCCUUCGGGGCAGGGUGGAAAUCCCGACCGGCGGUAGUAAAGCACAUUUGCUUUAGAGCCCGUGACCCGUGUGCAUAAGCACGCGGUGGAUUCAGUUUAAGCUGAAGCCGACAGUGAAAGUCUGGAUGGGAGAAGGAUGAUGAGCCGCUAUGCAAAAUGUUUAAAAAUGCAUAGUGUUAUUUCCUAUUGCGUAAAAUACCUAAAGCCCCGAAUUUUUUAUAAAUUCGGGGCUUU",
+            ".....((((((((.(((.......)))......(((...((((((......))))))....)))....(((.(((......))).)))....(((((......))))).....(((.......)))................................................................................))))))))......................",
+            ".(((((((......(((.......)))......(((...((((((......))))))....)))....(((.(((......))).)))....(((((......))))).....(((.......))).......)))))))...............................................................((((((((((((((.....))))))))))))))",
+            236,
+            236,
+            236
+          ],
+          [
+            null,
+            null,
+            null,
+            "结合后指定结构下的能量暂不用理会",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            "突变位点",
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      }
+    ],
+    "status": "extracted"
+  },
+  {
+    "path": "docs/汇报/8月/FAD_GBSA_生工实验团队对接汇报_详细版.pdf",
+    "type": ".pdf",
+    "pages": 33,
+    "extracted_chars": 37958,
+    "status": "extracted"
+  },
+  {
+    "path": "docs/汇报/8月/面向_GBSA_昂贵标签的主动学习序列优化_逐页详细讲解.pdf",
+    "type": ".pdf",
+    "pages": 61,
+    "extracted_chars": 34179,
+    "status": "extracted"
+  },
+  {
+    "path": "docs/汇报/90_历史阶段/202610_阶段汇报/GBSA项目阶段汇报_论文迁移与七算法搜索_20261007.pptx",
+    "type": ".pptx",
+    "extracted_chars": 189347,
+    "status": "extracted"
+  },
+  {
+    "path": "docs/论文/Generative aptamer discovery using RaptGen.pdf",
+    "type": ".pdf",
+    "pages": 11,
+    "extracted_chars": 61072,
+    "status": "extracted"
+  },
+  {
+    "path": "docs/论文/gkag145(2).pdf",
+    "type": ".pdf",
+    "pages": 20,
+    "extracted_chars": 118679,
+    "status": "extracted"
+  },
+  {
+    "path": "runs/ppt_build_20261007/candidate.pptx",
+    "type": ".pptx",
+    "extracted_chars": 189347,
+    "status": "extracted"
+  },
+  {
+    "path": "runs/ppt_build_20261007/probe.pptx",
+    "type": ".pptx",
+    "extracted_chars": 106,
+    "status": "extracted"
+  }
+]
+
+完整路径清单 reports/research_20261022/project_file_inventory.csv
+代码符号索引 reports/research_20261022/code_symbol_index.json

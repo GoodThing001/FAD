@@ -1,0 +1,33 @@
+{
+  "reference_sequence": "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+  "length": 149,
+  "source_document": "data/latest_20261021/FMN核糖开关突变信息.docx",
+  "source_sha256": "ef778aadff1321d72414dcc8b7e1923be744387c693211bb23812af9c2577958",
+  "source_label": "原始序列",
+  "mutation_positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "mutation_position_count": 12,
+  "matches_candidate_id": "new20261021_0001",
+  "all_sequences_match_reference_outside_design_positions": true,
+  "target": "gbsa",
+  "target_source_column": "MMGBSA",
+  "target_document_description": "结合自由能",
+  "nupack_celsius": null,
+  "nupack_temperature_status": "Document does not specify temperature; existing 30C calculations remain provisional",
+  "theoretical_count_document": 16777316,
+  "theoretical_count_four_bases_independent_including_reference": 16777216,
+  "count_difference_document_minus_calculated": 100,
+  "count_note": "4^12 assumes every site independently allows A/C/G/U; retain document unchanged and confirm actual design restrictions before defining a candidate universe."
+}

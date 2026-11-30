@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "kind": "local_static_seed_reservation_only",
+  "files_read": 458,
+  "structured_seed_ranges_checked": 39,
+  "searched": [
+    "configs/experiments/**/*.json",
+    "runs/*/config.json",
+    "evidence/**/runs/*/config.json",
+    "reports/**/frozen_plan.json"
+  ],
+  "requested_ranges": [
+    [
+      151001,
+      151030
+    ],
+    [
+      153001,
+      153030
+    ],
+    [
+      155001,
+      155100
+    ]
+  ],
+  "overlaps": [],
+  "splits_generated": false,
+  "remote_checked": false,
+  "limitation": "Local records only; recheck occupancy before a separately authorized formal run."
+}

@@ -1,0 +1,549 @@
+{
+  "plan_id": "tabpfn_round12_20261025",
+  "status": "FROZEN_FOR_REVIEW_NO_FORMAL_RUN",
+  "formal_development_authorized": false,
+  "research_question": "Does one fixed public TabPFNv2 regressor onP12 or officially declaredC12 improve paired standalonegbsa ranking over unchanged TabICL?",
+  "previous_round": {
+    "id": "tabicl_fusion_round11_20261025",
+    "status": "COMPLETE_NO_PROMOTION",
+    "audit": "reports/tabicl_fusion_round11_20261025/execution/independent_audit.json",
+    "decision": "retain fixedXGB+P12 and original three-member rank fusion"
+  },
+  "dataset": {
+    "id": "fad_latest_20261021",
+    "active_pointer": "data/active_dataset.json",
+    "registry": "data/registry.csv",
+    "path": "data/latest_20261021/dataset.csv",
+    "sha256": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "rows": 2004,
+    "sequence_length": 149,
+    "target": "gbsa",
+    "direction": "minimize",
+    "positions_1_based": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "inputs_allowed": [
+      "Sequence"
+    ],
+    "candidate_id_role": "alignment only, never a feature",
+    "target_processing": "raw API input; fixed official training-only affine normalization; no nonlinear target transform"
+  },
+  "public_model": {
+    "status": "PINNED_PUBLIC_V2_REGRESSION_ASSET_VERIFIED",
+    "source_repository": "https://github.com/PriorLabs/TabPFN",
+    "source_tag": "v8.2.0",
+    "source_commit": "8c58dfef52c40a7b121a7ae90c23cdeef393afeb",
+    "source_path": "external/tabpfn_round12_20261025/tabpfn-8c58dfef52c40a7b121a7ae90c23cdeef393afeb",
+    "weight_repository": "Prior-Labs/TabPFN-v2-reg",
+    "weight_hf_revision": "a49ec0747ef5c0c5f779e96687893e526448fa6a",
+    "weight_filename": "tabpfn-v2-regressor.ckpt",
+    "weight_url": "https://storage.googleapis.com/tabpfn-v2-model-files/05152025/tabpfn-v2-regressor.ckpt",
+    "weight_path": "external/tabpfn_round12_20261025/tabpfn-v2-regressor.ckpt",
+    "weight_sha256": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736",
+    "weight_bytes": 44390977,
+    "access": "official unauthenticated v2 mirror; no login or gate acceptance",
+    "license": "Prior Labs License v1.1; Apache2-derived with additional attribution",
+    "environment_modified": false,
+    "formal_development_started": false,
+    "family": "TabPFN-v2 regressor",
+    "wrapper_version": "8.2.0",
+    "source_license": "Prior Labs License1.2, Dec2025; retain LICENSE/NOTICE and attribution",
+    "source_license_path": "external/tabpfn_round12_20261025/tabpfn-8c58dfef52c40a7b121a7ae90c23cdeef393afeb/LICENSE",
+    "weight_license_url": "https://huggingface.co/Prior-Labs/TabPFN-v2-reg/blob/a49ec0747ef5c0c5f779e96687893e526448fa6a/LICENSE.txt",
+    "version_choice": "existing compatible8.2.0 official source and one public v2 checkpoint; bounded version-specific study, not a comparison of TabPFN releases",
+    "python_class": "tabpfn.TabPFNRegressor",
+    "checkpoints": 1,
+    "weight_updates": false,
+    "finetuning": false,
+    "constructor_kwargs": {
+      "n_estimators": 8,
+      "auto_scale_n_estimators": false,
+      "softmax_temperature": 0.9,
+      "average_before_softmax": false,
+      "device": "cuda:0",
+      "ignore_pretraining_limits": false,
+      "fit_mode": "fit_with_cache",
+      "memory_saving_mode": false,
+      "keep_cache_on_device": true,
+      "kv_cache_precision": null,
+      "n_preprocessing_jobs": 1,
+      "differentiable_input": false,
+      "show_progress_bar": false
+    },
+    "inference_overrides": {
+      "REGRESSION_Y_PREPROCESS_TRANSFORMS": [
+        null
+      ],
+      "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": 0,
+      "FINGERPRINT_FEATURE": false,
+      "POLYNOMIAL_FEATURES": "no",
+      "SUBSAMPLE_SAMPLES": null
+    },
+    "resolved_inference_config": {
+      "PREPROCESS_TRANSFORMS": [
+        {
+          "name": "quantile_uni",
+          "categorical_name": "ordinal_very_common_categories_shuffled",
+          "append_original": true,
+          "max_features_per_estimator": 500,
+          "global_transformer_name": "svd",
+          "max_onehot_cardinality": null,
+          "differentiable": false
+        },
+        {
+          "name": "safepower",
+          "categorical_name": "onehot",
+          "append_original": false,
+          "max_features_per_estimator": 500,
+          "global_transformer_name": null,
+          "max_onehot_cardinality": null,
+          "differentiable": false
+        }
+      ],
+      "MAX_UNIQUE_FOR_CATEGORICAL_FEATURES": 30,
+      "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": 0,
+      "MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE": 100,
+      "OUTLIER_REMOVAL_STD": "auto",
+      "FEATURE_SHIFT_METHOD": "shuffle",
+      "CLASS_SHIFT_METHOD": "shuffle",
+      "FINGERPRINT_FEATURE": false,
+      "POLYNOMIAL_FEATURES": "no",
+      "SUBSAMPLE_SAMPLES": null,
+      "ENABLE_GPU_PREPROCESSING": false,
+      "FEATURE_SUBSAMPLING_METHOD": "random",
+      "FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT": 50,
+      "FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT": "auto",
+      "REGRESSION_Y_PREPROCESS_TRANSFORMS": [
+        null
+      ],
+      "USE_SKLEARN_16_DECIMAL_PRECISION": false,
+      "MAX_NUMBER_OF_CLASSES": 10,
+      "MAX_NUMBER_OF_FEATURES": 500,
+      "MAX_NUMBER_OF_SAMPLES": 10000,
+      "MAX_CPU_SAMPLES": 1000,
+      "FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM": true,
+      "PASSTHROUGH_INF": false,
+      "_REGRESSION_DEFAULT_OUTLIER_REMOVAL_STD": null,
+      "_CLASSIFICATION_DEFAULT_OUTLIER_REMOVAL_STD": 12.0
+    },
+    "precision": "torch.float32; TF32 disabled; no AMP, KV quantization or torch.compile",
+    "runtime_bindings": {
+      "model_path": "absolute project-root-resolved pinned weight path",
+      "random_state": "integer outer_seed",
+      "inference_precision": "torch.float32",
+      "categorical_features_indices": "[] forP12; list(range(12)) forC12"
+    },
+    "predict_kwargs": {
+      "output_type": "mean"
+    },
+    "ensemble": "exactly8 correlated official preprocessing/permutation views; average_before_softmax=False, temperature0.9; average per-view predictive distributions then return raw-scale distribution mean",
+    "context": "all current outer-training rows only; fresh preprocessing and FP32 KV/feature-statistics cache for each seed and representation; no cross-fold reuse",
+    "automatic_download_or_model_substitution": false,
+    "source_import": "pinned official external src directory prepended in isolated model process; no package install or base-environment edit"
+  },
+  "fixed_members": {
+    "T_TABICL": {
+      "features": "P12",
+      "model": "TabICLv2",
+      "public_model": {
+        "family": "TabICLv2 regressor",
+        "python_class": "tabicl.TabICLRegressor",
+        "wrapper_version": "2.2.0",
+        "source_repository": "https://github.com/soda-inria/tabicl",
+        "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+        "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+        "weight_repository": "jingang/TabICL",
+        "weight_revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+        "weight_url": "https://huggingface.co/jingang/TabICL/resolve/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-regressor-v2-20260212.ckpt",
+        "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+        "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+        "weight_bytes": 114324594,
+        "checkpoints": 1,
+        "weight_updates": false,
+        "finetuning": false,
+        "model_parameters": 28544991,
+        "model_kwargs": {
+          "n_estimators": 8,
+          "norm_methods": [
+            "none",
+            "power"
+          ],
+          "feat_shuffle_method": "latin",
+          "outlier_threshold": 4.0,
+          "batch_size": 1,
+          "kv_cache": false,
+          "allow_auto_download": false,
+          "checkpoint_version": "tabicl-regressor-v2-20260212.ckpt",
+          "device": "cuda:0",
+          "use_amp": false,
+          "use_fa3": false,
+          "offload_mode": false,
+          "disk_offload_dir": null,
+          "n_jobs": 1,
+          "verbose": false,
+          "inference_config": null,
+          "model_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+          "random_state": "outer_seed"
+        },
+        "runtime_bindings": {
+          "random_state": "integer outer_seed, never the literal string",
+          "model_path": "resolve the recorded relative path against the project root"
+        },
+        "predict_kwargs": {
+          "output_type": "mean"
+        },
+        "precision": "float32, TF32 disabled; no AMP or FA3",
+        "runtime_environment": {
+          "PYTHONHASHSEED": "0",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "ensemble_definition": "8 logical views: four feature permutations each under none and power normalization, generated by pinned official code with outer_seed; arithmetic mean of inverse-scaled point means",
+        "batch_size_definition": "ensemble-member batch size 1; primary query batch is the complete outer test set, not one query at a time",
+        "context": "complete current outer training set only; no cross-fold fitted preprocessing or label context reuse; kv_cache disabled"
+      }
+    },
+    "B_XGB": {
+      "features": "P12",
+      "model": "XGB",
+      "parameters": {
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "device": "cpu"
+      }
+    },
+    "B_CAT": {
+      "features": "PE",
+      "model": "CatBoost",
+      "parameters": {
+        "iterations": 500,
+        "depth": 5,
+        "learning_rate": 0.03,
+        "l2_leaf_reg": 5,
+        "thread_count": 1,
+        "task_type": "CPU"
+      }
+    },
+    "B_RF": {
+      "features": "PKE",
+      "model": "RF",
+      "parameters": {
+        "n_estimators": 300,
+        "min_samples_leaf": 3,
+        "max_features": 0.7,
+        "n_jobs": 1
+      }
+    }
+  },
+  "arms": [
+    {
+      "id": "T_PFN_P12",
+      "kind": "energy_candidate",
+      "features": "P12",
+      "promotable": true
+    },
+    {
+      "id": "T_PFN_C12",
+      "kind": "energy_candidate",
+      "features": "C12",
+      "promotable": true
+    },
+    {
+      "id": "T_TABICL",
+      "kind": "energy_reference",
+      "promotable": false
+    },
+    {
+      "id": "B_XGB",
+      "kind": "energy_reference",
+      "promotable": false
+    },
+    {
+      "id": "B_CAT",
+      "kind": "energy_reference",
+      "promotable": false
+    },
+    {
+      "id": "B_RF",
+      "kind": "energy_reference",
+      "promotable": false
+    },
+    {
+      "id": "B_FUSION",
+      "kind": "rank_reference",
+      "members": [
+        "B_XGB",
+        "B_CAT",
+        "B_RF"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "promotable": false
+    }
+  ],
+  "representations": {
+    "P12": {
+      "columns": 48,
+      "definition": "fixed12 design sites ascending, ACGU one-hot float32; categorical_features_indices=[]; automatic low-cardinality numeric inference disabled"
+    },
+    "C12": {
+      "columns": 12,
+      "definition": "raw bases in ascending12 sites as pandas categorical/string columns; categorical_features_indices=0..11; no manually ordered integer base codes",
+      "included": true,
+      "required_fit_schema": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "unseen": "official train-fitted initial encoder=-1, missing=NaN; no fitting to query categories"
+    }
+  },
+  "training_only_processing": {
+    "target": "raw current-training gbsa supplied to fit; fixed official train-only mean/std(ddof0) affine normalization and raw-scale distribution-mean output; REGRESSION_Y_PREPROCESS_TRANSFORMS=[None]",
+    "tabpfn": "official fit_with_cache; CPU category encoding, quantile/power/SVD presets, constant masks, imputation/standard scaling, feature-group scaling and KV context built on current training rows only; query path reuses those states",
+    "tabicl": "unchanged round10/11 eight-view training-only context and processors; no cache or parameter changes",
+    "trees": "unchanged train-only variable-column filter and StandardScaler; same frozen parameters and outer_seed",
+    "query": "features used only for transform/forward/alignment; no queries in fitting statistics or labels in contexts",
+    "categorical_presets": "fixed official shuffled ordinal categorical and onehot paths, not an assertion of exact categorical-code permutation invariance",
+    "no_selection": "no innerHPO, feature/PCA dimension selection, checkpoint/view search, target-transform choice, finetuning or learned fusion"
+  },
+  "selection": {
+    "inner_search": "none; exactly two fixed input flows under one public model specification",
+    "test_labels": "evaluation only after prediction persistence"
+  },
+  "fusion_reference": "(rank_XGB + rank_CAT + rank_RF)/3",
+  "fusion_details": {
+    "formula": "mean(rankdata(member_unrounded_prediction,method='average')/n_query) for XGB,CatBoost,RF; align candidate_id+canonical_index first",
+    "strata": "form original fusion once on full test set then subset; never rerank members within strata",
+    "unit": "ranking_score; no energy MAE/RMSE",
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "splits": {
+    "development_random": {
+      "seed_start": 131001,
+      "seed_count": 30,
+      "method": "train_test_split(test_size=0.2,random_state=outer_seed)",
+      "n_train": 1603,
+      "n_test": 401
+    },
+    "development_motif": {
+      "seed_start": 133001,
+      "seed_count": 30,
+      "method": "GroupShuffleSplit(n_splits=1,test_size=0.2,random_state=outer_seed)",
+      "groups": "Sequence[114:119]",
+      "n_test": "whole-group dependent"
+    },
+    "conditional_confirmation_random": {
+      "seed_start": 132001,
+      "seed_count": 100,
+      "method": "same random80/20; reserved only"
+    }
+  },
+  "evaluation": {
+    "primary_endpoint": "random outer-test paired Spearman gain vs same-split TabICL alone",
+    "primary_comparisons": [
+      [
+        "T_PFN_P12",
+        "T_TABICL"
+      ],
+      [
+        "T_PFN_C12",
+        "T_TABICL"
+      ]
+    ],
+    "multiplicity": {
+      "family_size": 2,
+      "method": "Bonferroni paired percentile-bootstrap intervals",
+      "two_sided_level": 0.975,
+      "resamples": 20000,
+      "rng_seed": 2026102512,
+      "paired_resampling": "same30-seed bootstrap index draws for both candidates"
+    },
+    "spearman": "rankdata+pearsonr on unrounded predictions and original float64 truth; constant prediction=0",
+    "top_ties": "round comparison scores to 12 decimals then canonical_index ascending; lower is better; retain original truth for reported values",
+    "top10_recall": "lowest ceil(0.1*n_test) prediction/truth sets; intersection divided by ceil(0.1*n_test)",
+    "best10_regret": "minimum original gbsa among ten lowest predicted candidates minus test-set minimum",
+    "energy_errors": "MAE/RMSE for both TabPFN outputs, TabICL and individual trees; no energy error for original rank fusion",
+    "distance": "minimum12-site Hamming distance to current training sequences:0,1,2,>=3;0 is a diagnostic bucket expected empty for unique active sequences; fewer than20 queries=>missing with n shown",
+    "paired_reports": "mean, median, adjusted interval, wins/ties/losses; absolute differences<=1e-12 are ties",
+    "secondary": "candidate vs fixed XGB/original fusion; motif, distance and marginal means use descriptive95% intervals, no added promotion endpoint or feature choice",
+    "mean_interval": "marginal95% percentile-bootstrap mean Spearman interval;0.60 threshold is on the arithmetic mean, not on its interval lower bound",
+    "unit": "paired splits of one fixed sequence table; not independent datasets or external validation"
+  },
+  "development_gate": {
+    "all60_splits_and420_outputs_complete_and_independently_audited": true,
+    "random_mean_paired_spearman_gain_vs_TabICL_min": 0.005,
+    "random_adjusted_97_5_ci_lower_gt": 0.0,
+    "random_win_fraction_vs_TabICL_min": 0.6,
+    "random_mean_top10_recall_delta_vs_TabICL_min": -0.01,
+    "random_mean_best10_regret_increase_vs_TabICL_max": 0.5,
+    "motif_mean_spearman_delta_vs_TabICL_min": -0.01,
+    "motif_mean_top10_recall_delta_vs_TabICL_min": -0.02,
+    "motif_mean_best10_regret_increase_vs_TabICL_max": 1.0,
+    "median_random_seedwise_complete_cost_ratio_vs_TabICL_max": 5.0,
+    "median_random_seedwise_complete_cost_ratio_vs_original_fusion_max": 1.25,
+    "median_random_end_to_end_warm401_seconds_max": 10.0,
+    "qualification_additional_random_mean_spearman_min": 0.6
+  },
+  "cost": {
+    "complete_per_flow": "raw sequence feature construction/assembly + constructor/checkpoint read/device transfer + current-training preprocessing/context KV construction or tree fit + first complete outer-test prediction + inverse mapping; fusion additionally includes every tree and exact rank aggregation",
+    "ratios": "compute C_candidate(seed)/C_reference(seed) for every same random split then take median30; never divide separate medians or charge only the fastest member",
+    "reference_ratios": [
+      "TabICL(primary cost ceiling5)",
+      "original fusion(ceiling1.25)",
+      "fixed XGB(descriptive)"
+    ],
+    "warm": "one additional full401-query pipeline per random seed for each model, starting from raw sequences and its training-only fit/cache; include feature creation, transformations, transfers, forward, inverse-scale and aggregation; no previous-query prediction cache",
+    "foundation_cache": "charge FP32 KV/feature-statistics construction completely to context fit; warm query timing alone is not a complete-flow comparison",
+    "fixed_fusion": "share the three physical member fits/predictions but charge the logical reference all three full member costs plus required label-free blocks and ranks; include generatorW overhead when unchanged sequence_blocks computes it",
+    "physical_accounting": "imports/CUDA startup/download and artifact I/O reported separately; per-context weight load remains in fit; CPU self+children, synchronized CUDA event fit+predict, wall time, peakRSS/VRAM, artifact bytes and completed calls all retained",
+    "single_query": "preflight standalone query timings are feasibility only; primary batch is whole outer test, rank reference is defined on that whole query set",
+    "hardware": "fixed RTX5090GPU0 for TabPFN and unchanged TabICL, CPU trees; no hardware-normalized speed claims"
+  },
+  "budget": {
+    "development_outer_splits": 60,
+    "development_outputs": 420,
+    "development_main_member_builds": 360,
+    "development_tabpfn_context_fits": 120,
+    "development_tabicl_context_fits": 60,
+    "development_tree_fits": 180,
+    "development_tabpfn_main_predict_calls": 120,
+    "development_tabpfn_warm_predict_calls": 60,
+    "development_tabpfn_audit_context_fits": 12,
+    "development_tabpfn_predict_calls_max": 192,
+    "development_tabpfn_logical_predict_views_max": 1536,
+    "development_tabpfn_context_view_builds_max": 1056,
+    "development_tabicl_audit_context_fits": 6,
+    "development_tabicl_predict_calls_max": 96,
+    "development_tabicl_logical_predict_views_max": 768,
+    "development_tree_predict_calls_max": 450,
+    "development_tree_saved_model_audit_calls": 180,
+    "views_per_foundation_model": 8,
+    "development_wall_hours_max": 4,
+    "development_cpu_core_hours_max": 8,
+    "development_gpu_cuda_event_seconds_max": 3600,
+    "workers_total_max": 7,
+    "gpu_model_processes_max": 1,
+    "cpu_tree_workers_max": 6,
+    "threads_per_worker": 1,
+    "peak_allocated_or_reserved_gpu_gib_max": 24,
+    "peak_process_rss_gib_max": 16,
+    "new_artifacts_gib_max": 10,
+    "per_main_seed_member_unit_seconds_max": 600,
+    "conditional_confirmation_authorized": false,
+    "conditional_confirmation_selected_candidates_max": 1,
+    "conditional_confirmation_outputs_max": 600,
+    "conditional_confirmation_tabpfn_context_fits": 100,
+    "conditional_confirmation_tabicl_context_fits": 100,
+    "conditional_confirmation_tree_fits": 300,
+    "conditional_confirmation_gpu_audit_context_fits_per_foundation_model": 5,
+    "conditional_confirmation_predict_calls_per_foundation_model_max": 205,
+    "conditional_confirmation_predict_views_per_foundation_model_max": 1640,
+    "conditional_confirmation_tree_predict_calls_max": 900,
+    "conditional_confirmation_wall_hours_max": 4,
+    "conditional_confirmation_cpu_core_hours_max": 12,
+    "conditional_confirmation_gpu_cuda_event_seconds_max": 7200,
+    "preflight_total_context_fits": 4,
+    "preflight_total_predict_calls": 16,
+    "preflight_total_logical_predict_views": 128,
+    "preflight_real_label_scores": 0,
+    "search_configs": 0,
+    "hpo_fits": 0,
+    "finetuning_updates": 0,
+    "execution_order": "random then motif then six fixed independent replays; one GPU model process at a time, no overlap between foundation-model fits",
+    "overload": "defer before launch when project workers>=7, GPU0free<24GiB, RAMfree<32GiB, diskfree<15GiB or1min load>72; no background monitor"
+  },
+  "confirmation": {
+    "authorization": false,
+    "report_qualification_only": true,
+    "maximum_candidates": 1,
+    "entry": "all60 planned splits,420outputs and independent audits complete; candidate passes every frozen gate including random mean>=0.60",
+    "if_two_eligible": "larger random meanSpearman; within0.001 choose smaller median complete cost; if cost tied within1e-12 chooseT_PFN_P12",
+    "further_action": "no automatic100-seed run; require subsequent explicit user authorization; preserve correction family size2 and97.5% paired interval if selected later",
+    "retained_mainline": "fixedXGB+P12 and original fusion until a separately authorized100-new-seed acceptance; development qualification does not open algorithm stage"
+  },
+  "stopping": {
+    "complete_data_required": true,
+    "no_interim_efficacy_selection": true,
+    "failure": "preserve failed/pending units and logs; stop; no smaller-view, different-precision, sampled-context, CPU fallback, different checkpoint, missing-arm substitution or reduced-seed averaging",
+    "no_qualifier": "COMPLETE_NO_PROMOTION; retain current mainline and end this round without more searches",
+    "all_gates_but_mean_below0_60": "COMPLETE_NO_CONFIRMATION_QUALIFICATION; retain current mainline"
+  },
+  "implementation_and_audit": {
+    "future_runner": "scripts/run_experiment.py",
+    "future_source_namespace": "scripts/reproduction/tabpfn_round12_20261025/",
+    "future_execution_configs": "configs/experiments/tabpfn_round12_20261025_execution/",
+    "future_run_prefix": "tabpfn_round12_20261025_",
+    "future_evidence_directory": "evidence/tabpfn_round12_20261025/",
+    "report_directory": "reports/tabpfn_round12_20261025/",
+    "reuse_PASS": "round10/11 unchanged TabICL/tree/label-isolation/fusion tests and member specifications; do not rerun historical experiments",
+    "new_required_checks": [
+      "P12 numeric48 and declaredC12 categorical12 with training-only unseen-category handling",
+      "all official preprocessing and architecture feature-statistics caches fit only training rows; adversarial query values do not refit statistics",
+      "changing heldout labels cannot change state or predictions; model API receives only training labels",
+      "seed-local cache, exact8 views, one weight, no gradient update; no test-context or cross-seed cache reuse",
+      "candidate row permutation and exact IDs align predictions; fit schema and training-state ownership saved",
+      "complete fit_with_cache cost charged before warm speed reporting; CUDA synchronization, CPU children and logical original-fusion all-member costs",
+      "two corrected paired comparisons, ratio-before-median and0.60 qualification boundary"
+    ],
+    "all_prediction_audit": "independently reconstruct exact outer splits and original truth,420 full prediction outputs, all metrics, distance buckets and original member rank fusion; inspect training IDs, fit schemas, resolved configs and cache ownership",
+    "independent_gpu_replay_seeds": [
+      131001,
+      131015,
+      131030,
+      133001,
+      133015,
+      133030
+    ],
+    "gpu_replay": "rebuild both TabPFN contexts and unchangedTabICL at six fixed seeds:18contexts; compare saved raw predictions(atol1e-4,rtol1e-5), original predictions remain score source",
+    "tree_audit": "re-predict all180 saved tree models without refitting",
+    "future_evidence": "per-cell config/data identity/environment/source records, checkpoint/state metadata, raw predictions, complete cost components, stdout and DONE; preserve failure/pending markers"
+  },
+  "scope": {
+    "planning_only": true,
+    "formal_development_started": false,
+    "real_gbsa_precheck_scores": 0,
+    "synthetic_feasibility_completed": true,
+    "base_environment_modified": false,
+    "historical_artifacts_modified": false,
+    "scheduled_monitoring": false,
+    "algorithm_stage_authorized": false,
+    "confirmation_started": false,
+    "new_real_GBSA_MD_wetlab": false,
+    "stage": "surrogate_model;0.60 remains a target without a feasibility promise"
+  }
+}

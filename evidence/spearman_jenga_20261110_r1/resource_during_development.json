@@ -1,0 +1,24 @@
+{
+  "time_unix": 1794280168.7713,
+  "process_tree": [
+    {
+      "pid": 2160068,
+      "name": "python",
+      "RSS_bytes": 107634688
+    },
+    {
+      "pid": 2160075,
+      "name": "python",
+      "RSS_bytes": 233537536
+    },
+    {
+      "pid": 2160845,
+      "name": "python",
+      "RSS_bytes": 4306051072
+    }
+  ],
+  "current_full_tree_RSS_bytes": 4647223296,
+  "report_files": 861,
+  "report_bytes": 374119556,
+  "disk_free_bytes": 26688086016
+}

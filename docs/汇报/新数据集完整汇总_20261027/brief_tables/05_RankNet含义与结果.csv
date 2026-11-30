@@ -1,0 +1,6 @@
+﻿method,spearman
+"MLP
+MSE",0.441619
+"MLP
+RankNet",0.455765
+TabICLv2,0.510586

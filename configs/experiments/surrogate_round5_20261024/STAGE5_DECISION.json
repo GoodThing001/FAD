@@ -1,0 +1,16 @@
+{
+  "plan_id": "surrogate_round5_20261024",
+  "development_random_run": "surrogate_round5_development_random_20261024",
+  "development_motif_run": "surrogate_round5_development_motif_20261024",
+  "development_audits": "PASS",
+  "primary_endpoint": "paired best10 regret benefit, baseline minus candidate",
+  "L1_random_mean_benefit": -0.9801122577001232,
+  "L1_random_adjusted_ci97_5": [-1.8819308062362536, -0.2690094073501934],
+  "L2_random_mean_benefit": -0.4510710203616367,
+  "L2_random_adjusted_ci97_5": [-1.2324332069776531, 0.1885138929029481],
+  "promotion": {"L1": false, "L2": false},
+  "confirmation": "not_run_by_frozen_stop_rule",
+  "model_decision": "retain_fixed_XGB_P12_squarederror",
+  "fusion_decision": "retain_fixed_equal_rank_three_member_fusion",
+  "summary": "reports/surrogate_round5_20261024/development_summary.json"
+}

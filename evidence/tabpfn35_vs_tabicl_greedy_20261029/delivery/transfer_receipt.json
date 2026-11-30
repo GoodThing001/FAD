@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_TRANSFER",
+  "started_unix": 1793257610.7993572,
+  "finished_unix": 1793258153.3951542,
+  "transfer_wall_seconds": 542.5957970619202,
+  "local_self_CPU_seconds": 126.921875,
+  "bytes": 9371979027,
+  "archive": "C:\\Users\\mmc\\.codex\\visualizations\\2026\\10\\21\\01a15c07-d5f9-7d43-aadb-cb836c379edb\\research_archives\\tabpfn35_vs_tabicl_greedy_20261029\\tabpfn35_vs_tabicl_greedy_20261029_delivery.tar.gz",
+  "remote_archive_receipt": {
+    "status": "COMPLETE_ARCHIVE",
+    "started_unix": 1793256479.3868852,
+    "finished_unix": 1793257460.8657985,
+    "full_postprocess_and_archive_wall_seconds": 981.4789142608643,
+    "parent_self_CPU_seconds": 16.861482359,
+    "parent_peak_RSS_GiB": 0.15765762329101562,
+    "tar_CPU_seconds": 10.59543,
+    "gzip_CPU_seconds": 963.648296,
+    "archive": "/tmp/tabpfn35_vs_tabicl_greedy_20261029_delivery.tar.gz",
+    "archive_bytes": 9371979027,
+    "tar_and_gzip_run_in_pipeline_not_additive_wall": true,
+    "model_calls_added": 0
+  },
+  "model_calls_added": 0
+}

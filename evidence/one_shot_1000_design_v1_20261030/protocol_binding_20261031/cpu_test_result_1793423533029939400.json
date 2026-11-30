@@ -1,0 +1,28 @@
+{
+  "status": "PASS_CPU_PROTOCOL_TESTS",
+  "command": "python -X utf8 -B tests/test_one_shot_protocol_binding_20261031.py -v",
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "test_body_wall_seconds_reported": 8.479,
+  "complete_process_CPU_seconds": null,
+  "tests": [
+    "test_prepare_pending_preserves_originals_and_all_R_flags",
+    "test_bind_known_protocol_changes_metadata_only",
+    "test_same_protocol_is_idempotent",
+    "test_rebind_before_labels_keeps_prior_revision",
+    "test_blank_and_pending_downgrade_are_rejected",
+    "test_labels_and_QC_failure_prevent_binding",
+    "test_frozen_R_record_change_is_rejected",
+    "test_handoff_R_marker_change_is_rejected",
+    "test_numeric_label_without_status_prevents_binding",
+    "test_unparked_state_and_dataset_change_are_rejected",
+    "test_runner_dispatch_never_calls_candidate_entrypoint",
+    "test_public_pin_api_and_ingest_rejection",
+    "test_legacy_protocol_pin_still_updates_both_manifests"
+  ],
+  "model_calls_added": 0,
+  "measurement_submissions": 0,
+  "fixture_root": "D:\\PyCharm_\\FAD_clean\\runs\\protocol_cpu_4828814900",
+  "actual_entry_exit_code": 3,
+  "actual_entry_idempotent_repeat": true
+}

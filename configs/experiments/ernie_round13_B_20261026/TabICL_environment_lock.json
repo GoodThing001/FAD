@@ -1,0 +1,29 @@
+{
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "executable": "/home/hzeng/envs/FAD_env/bin/python",
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "catboost": "1.2.10",
+    "einops": "0.8.1",
+    "psutil": "7.2.1",
+    "tqdm": "4.67.1",
+    "huggingface-hub": "1.9.0",
+    "tokenizers": "0.22.2"
+  },
+  "torch_cuda": "13.0",
+  "tabicl_source_version": "2.2.0",
+  "source_import": "pinned external source src directory, not an environment upgrade",
+  "base_environment_modified": false,
+  "precision": "float32, TF32 disabled; no AMP or FA3",
+  "runtime_environment": {
+    "PYTHONHASHSEED": "0",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

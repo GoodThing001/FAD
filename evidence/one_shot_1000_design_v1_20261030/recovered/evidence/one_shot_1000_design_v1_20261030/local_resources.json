@@ -1,0 +1,10 @@
+{
+  "sample_unix": 1793377090.5206215,
+  "hostname": "QY",
+  "python": "D:\\AA_Py\\A_Anaconda\\python.exe",
+  "logical_CPUs": 8,
+  "available_RAM_GiB": 4.788330078125,
+  "project_free_disk_GiB": 9.518836975097656,
+  "GPU_available": false,
+  "role": "CPU preparation and saved-array verification"
+}

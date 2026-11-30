@@ -1,0 +1,9 @@
+{
+  "name": "surrogate_round6_confirmation_greedy",
+  "dataset_id": "fad_latest_20261021",
+  "status": "confirmation",
+  "entrypoint": "scripts/reproduction/surrogate_round6_replay_20261024.py",
+  "supports_log_dir": true,
+  "arguments": {"plan": "configs/experiments/surrogate_round6_20261024/frozen_plan.json", "data": "data/latest_20261021/dataset.csv", "mode": "confirmation", "seed-start": 72001, "seeds": 100, "workers": 6, "promoted": "greedy"},
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0, "expected_rows": 1000}
+}

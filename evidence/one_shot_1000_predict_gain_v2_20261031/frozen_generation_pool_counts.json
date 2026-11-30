@@ -1,0 +1,12 @@
+{
+  "v1_P": 104162,
+  "Q_uniform": 100000,
+  "A_stratified_proposals": 32768,
+  "family_unique": 174,
+  "P2_unique": 235919,
+  "UQ_size": 8192,
+  "UQ_P2_natural_overlap": 112,
+  "excluded_D0": 2004,
+  "excluded_R": 100,
+  "excluded_actual_submissions": 0
+}

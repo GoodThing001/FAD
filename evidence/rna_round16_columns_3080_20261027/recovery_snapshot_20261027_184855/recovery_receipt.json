@@ -1,0 +1,12 @@
+{
+  "status": "RECOVERY_BLOCKED_OR_FAILED",
+  "started_BJT": "2026-10-27T18:48:55.748264+08:00",
+  "destination": "evidence\\rna_round16_columns_3080_20261027\\recovery_snapshot_20261027_184855",
+  "new_model_calls": 0,
+  "remote_files_written": 0,
+  "one_time_observation": true,
+  "transport_exit_code": 1,
+  "archive_bytes": 0,
+  "elapsed_seconds": 1.0157968997955322,
+  "error": "AssertionError('����λ�� ��:1 �ַ�: 80\\r\\n+ ... \\\\FMN_R16_COLUMNS_20261027\\\\.venv_tabicl\\\\Scripts\\\\python.exe\" -X utf8 -B ...\\r\\n+                                                                ~~\\r\\n����ʽ������а�������ı�ǡ�-X����\\r\\n����λ�� ��:1 �ַ�: 83\\r\\n+ ... R16_COLUMNS_20261027\\\\.venv_tabicl\\\\Scripts\\\\python.exe\" -X utf8 -B -c \" ...\\r\\n+                                                              ~~~~\\r\\n����ʽ������а�������ı�ǡ�utf8����\\r\\n    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException\\r\\n    + FullyQualifiedErrorId : UnexpectedToken\\r\\n \\r\\n')"
+}

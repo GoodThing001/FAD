@@ -1,0 +1,21 @@
+{
+  "name": "feature_round2_confirmation",
+  "dataset_id": "fad_latest_20261021",
+  "status": "confirmation",
+  "entrypoint": "scripts/reproduction/feature_round2_benchmark_20261024.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "plan": "configs/experiments/feature_round2_20261024/frozen_plan.json",
+    "data": "data/latest_20261021/dataset.csv",
+    "recipe-ids-file": "configs/experiments/feature_round2_20261024/confirmation_ids.json",
+    "phase": "random",
+    "seed-start": 32001,
+    "seeds": 100,
+    "workers": 6
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 700
+  }
+}

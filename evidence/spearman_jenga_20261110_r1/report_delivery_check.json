@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "report_links_checked": 14,
+  "missing_links": [],
+  "report": "D:\\PyCharm_\\FAD_clean\\docs\\汇报\\Jenga核与K_SITE及P_B三臂比较完整报告_20261110.md",
+  "scope": "COMPLETE_NO_ELIGIBLE_CANDIDATE",
+  "main_outputs": 270,
+  "cold_repeat_outputs": 9,
+  "additional_model_calls": 0,
+  "review_unix": 1794284469.074436
+}

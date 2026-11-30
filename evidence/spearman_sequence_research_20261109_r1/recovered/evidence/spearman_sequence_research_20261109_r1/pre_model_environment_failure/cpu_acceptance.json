@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "positions": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "token_shape": [
+    2904,
+    149
+  ],
+  "design_indices": [
+    114,
+    115,
+    116,
+    117,
+    118,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138
+  ],
+  "scaffold_count": 137,
+  "kernel_source": "/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/external/spearman_sequence_research_20261109_r1/epik-08b5755779b27f307a0ed5ee5c2a1e9c4beb71ad/epik/kernel.py",
+  "kernel_equivalence": true,
+  "matched_readout_gradients": true,
+  "pfn": {
+    "weight": "/home/hzeng/project/FAD_REFRESH_20261021/external/tabpfn35_native_20261028/tabpfn-v3.5-20260909.safetensors",
+    "source_commit": "c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "package_version": "9.0.0",
+    "weight_identity": "PASS"
+  },
+  "synthetic_CPU_forward_rows": 2,
+  "GPU_model_calls": 0,
+  "wall_seconds": 5.00719896145165,
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "transformers": "5.5.0",
+    "gpytorch": "1.14.2",
+    "linear-operator": "0.6",
+    "tabpfn": "9.0.0",
+    "psutil": "7.2.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "frozen_plan": "frozen_plan.json",
+  "formal_development_authorized": true,
+  "frozen_recipes_splits_budgets_and_promotion_unchanged": true,
+  "confirmation": "At most one fully audited workflow that passes the frozen development gates",
+  "algorithm_stage_authorized": false,
+  "minimum_100_new_seed_mean_test_spearman_before_any_future_algorithm_stage": 0.60,
+  "below_0_60": "remain at surrogate-model stage even if the frozen representation adoption gate passes",
+  "at_or_above_0_60": "record the result; algorithm work still requires separate authorization",
+  "scheduled_monitoring": false
+}

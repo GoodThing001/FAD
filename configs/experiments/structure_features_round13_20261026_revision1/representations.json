@@ -1,0 +1,128 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "full_sequence_length": 149,
+  "design_positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "token_sequence_length": 151,
+  "coordinate_rule": "sequence position p maps to zero-based token index p; token 0 is CLS",
+  "encoder_inference": {
+    "dtype": "float32",
+    "eval_mode": true,
+    "autograd": false,
+    "AMP": false,
+    "TF32": false,
+    "dropout": false
+  },
+  "pair_order": "lexicographic i<j in ascending design positions",
+  "columns_per_block": 66,
+  "within_first_pairs": 10,
+  "within_second_pairs": 21,
+  "between_fragment_pairs": 35,
+  "A": {
+    "repository": "https://github.com/KIT-MBS/NucleicBERT",
+    "source_commit": "7beb6b38902ee963a2c514f39b69497fe9201ef9",
+    "weight_record": "https://zenodo.org/records/16989562",
+    "checkpoint": "pretrained.pt",
+    "forbidden_substitutes": [
+      "fitness.ckpt",
+      "contactmap.ckpt",
+      "secstr.ckpt",
+      "shuffle.ckpt"
+    ],
+    "weight_content_inspected": false,
+    "official_architecture": {
+      "layers": 32,
+      "heads": 32,
+      "hidden": 1024,
+      "vocabulary": 25,
+      "max_length": 1024,
+      "position_embedding": "learned"
+    },
+    "tokens": {
+      "CLS": 3,
+      "SEP": 4,
+      "MASK": 2,
+      "PAD": 0,
+      "A": 6,
+      "C": 8,
+      "G": 11,
+      "U": 20
+    },
+    "mask_plan": {
+      "single_masks": 12,
+      "double_masks": 66,
+      "logical_inputs_per_sequence": 78,
+      "native_log_probabilities": 144
+    },
+    "directed_influence": "I[j->i]=log p(x_i | mask i)-log p(x_i | mask i and j)",
+    "readout": "M[i,j]=(I[j->i]+I[i->j])/2, i<j; signed raw values",
+    "softmax_vocabulary": 25,
+    "log_base": "natural",
+    "APC": false,
+    "per_sequence_quantile_normalization": false,
+    "official_MLI_entrypoint_located": false,
+    "implementation_basis": "paper equations (3)-(4) plus official BERT logits API",
+    "backbone_pair_readout": "RESERVE_ONLY_NOT_IN_CANDIDATE_SET",
+    "random_initialization_seed": 2026102631
+  },
+  "B": {
+    "repository": "https://github.com/Bruce-ywj/ERNIE-RNA",
+    "source_commit": "43bc06de1088ed03ffd7de918ad4b2c2a3346a43",
+    "checkpoint": "ERNIE-RNA_pretrain.pt",
+    "official_pointer": "https://github.com/Bruce-ywj/ERNIE-RNA/blob/43bc06de1088ed03ffd7de918ad4b2c2a3346a43/checkpoint/ERNIE-RNA_checkpoint/ERNIE-RNA_checkpoint.txt",
+    "weight_file_id": "1CmNxJxgjDhRoBdlDODFFjDNNzJMHVzmO",
+    "weight_content_inspected": false,
+    "official_architecture": {
+      "transformer_layers": 12,
+      "heads": 12,
+      "hidden": 768,
+      "map_slices_including_initial_bias": 13
+    },
+    "tokens": {
+      "CLS": 0,
+      "EOS": 2,
+      "PAD": 1,
+      "UNK": 3,
+      "A": 5,
+      "C": 7,
+      "G": 4,
+      "U": 6
+    },
+    "input_pair_prior": {
+      "base_range": 1,
+      "AU_UA": 2.0,
+      "CG_GC": 3.0,
+      "GU_UG": 0.8,
+      "other": 0.0
+    },
+    "selected_interface": "ErnieRNAOnestage(...,return_attn_map=True,i=12,j=5)",
+    "selection_basis": "published supplied-checkpoint final layer sixth head, not FMN test performance",
+    "raw_map_semantics": "cumulative QK/sqrt(d)+previous layer bias, returned before softmax",
+    "readout": "symmetrize selected raw score map and retain 66 design-position pairs",
+    "postprocessing": "none; no softmax/sigmoid/E2Efold/APC",
+    "physical_pair_probability": false,
+    "all_layers_heads_still_executed": true,
+    "random_initialization_seed": 2026102632
+  },
+  "transforms": {
+    "P12": 48,
+    "joint_columns": 114,
+    "PCA": null,
+    "external_scaler": null,
+    "inner_search": null,
+    "tabicl_training_only_adaptation": "unchanged official fixed preprocessing in every outer fit",
+    "future_supervised_selection_or_reduction": "requires revised reviewed plan; every inner-training subset must refit"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "wall_seconds": 10210.899389505386,
+  "self_CPU_seconds": 10233.404079297,
+  "scope": "stage entry process including inference, selection and output",
+  "ledger": {
+    "model_loads_attempted": 1,
+    "model_loads_completed": 1,
+    "contexts_attempted": 3420,
+    "contexts_completed": 3420,
+    "predicts_attempted": 11043,
+    "predicts_returned": 11043,
+    "predicts_completed": 11043,
+    "views_charged": 88344,
+    "views_completed": 88344,
+    "risk_fits_attempted": 180,
+    "risk_fits_completed": 180
+  }
+}

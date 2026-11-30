@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_READ_ONLY_SNAPSHOT_RECOVERY",
+  "started_BJT": "2026-10-27T18:50:07.866946+08:00",
+  "destination": "evidence\\rna_round16_columns_3080_20261027\\recovery_snapshot_20261027_185007",
+  "new_model_calls": 0,
+  "remote_files_written": 0,
+  "one_time_observation": true,
+  "transport_exit_code": 0,
+  "archive_bytes": 405143758,
+  "elapsed_seconds": 94.63998556137085,
+  "snapshot_started_BJT": "2026-10-27T18:50:11.362908+08:00",
+  "snapshot_finished_BJT": "2026-10-27T18:51:25.383095+08:00",
+  "files": 112
+}

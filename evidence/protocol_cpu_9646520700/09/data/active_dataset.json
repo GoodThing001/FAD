@@ -1,0 +1,6 @@
+{
+  "dataset_id": "retired_fixture",
+  "path": "data/latest_20261021/dataset.csv",
+  "sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "manifest": "data/latest_20261021/manifest.json"
+}

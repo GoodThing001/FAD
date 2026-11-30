@@ -1,0 +1,21 @@
+{
+  "task": "tabpfn35_native_20261028",
+  "started_unix": 1793177214.6371996,
+  "active_wall_cap_seconds": 129600,
+  "GPU_stage_cap_seconds": 86400,
+  "GPU_seconds_used": 0,
+  "contexts_cap": 219,
+  "predicts_cap": 225,
+  "logical_views_cap": 1800,
+  "model_calls_at_admission": 0,
+  "GPU_process_cap_GiB": 28,
+  "host_tree_RSS_cap_GiB": 24,
+  "GPU_processes": 1,
+  "CPU_auxiliary_threads": 2,
+  "historical_runs_unchanged": true,
+  "old_round12_budget_not_reused": true,
+  "human_wait_seconds": 0,
+  "download_wait_seconds": null,
+  "queue_wait_seconds": 0,
+  "time_basis": "fixed task start; record preparation/download/model/wait intervals separately; no budget reset"
+}

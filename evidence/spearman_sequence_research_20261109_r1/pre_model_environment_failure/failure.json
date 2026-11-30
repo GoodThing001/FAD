@@ -1,0 +1,6 @@
+{
+  "status": "NOT_COMPLETE",
+  "error": "RuntimeError('synthetic: worker exit 1, None. See synthetic.log')",
+  "model_process_wall_seconds": 7.56793475151062,
+  "traceback": "Traceback (most recent call last):\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 185, in main\n    result = controller.execute()\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 123, in execute\n    self.worker('synthetic',ARMS,[],'preflight')\n  File \"/home/hzeng/project/FAD_SPEARMAN_SEQUENCE_RESEARCH_20261109_R1/scripts/reproduction/spearman_sequence_research_20261109_r1/driver.py\", line 97, in worker\n    raise RuntimeError(f'{name}: worker exit {code}, {failure}. See {log.name}')\nRuntimeError: synthetic: worker exit 1, None. See synthetic.log\n"
+}

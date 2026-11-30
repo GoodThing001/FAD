@@ -1,0 +1,19 @@
+{
+  "status": "NOT_COMPLETE",
+  "failures": [
+    {
+      "stage": "features",
+      "return_code": 1,
+      "log": "reports/spearman_gain_20261109_r1/logs/features.log",
+      "tail": "Traceback (most recent call last):\n  File \"/home/hzeng/envs/nupack_env_py39/lib/python3.9/runpy.py\", line 197, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/home/hzeng/envs/nupack_env_py39/lib/python3.9/runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/feature_data.py\", line 91, in <module>\n    main()\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/feature_data.py\", line 44, in main\n    validation = read(reference_source)\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/real_label_gain_20261109/common.py\", line 22, in read\n    return json.loads(Path(path).read_text(encoding='utf-8-sig'))\n  File \"/home/hzeng/envs/nupack_env_py39/lib/python3.9/pathlib.py\", line 1194, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/home/hzeng/envs/nupack_env_py39/lib/python3.9/pathlib.py\", line 1180, in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n  File \"/home/hzeng/envs/nupack_env_py39/lib/python3.9/pathlib.py\", line 1038, in _opener\n    return self._accessor.open(self, flags, mode)\nFileNotFoundError: [Errno 2] No such file or directory: '\\\\home\\\\hzeng\\\\project\\\\FAD_REFRESH_20261021/evidence/refresh_20261021/runs/refresh20261021_reference_features/reference_validation.json'\n"
+    },
+    {
+      "stage": "preflight_ICL",
+      "return_code": 1,
+      "log": "reports/spearman_gain_20261109_r1/logs/preflight_ICL.log",
+      "tail": "Traceback (most recent call last):\n  File \"/home/hzeng/envs/FAD_env/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/home/hzeng/envs/FAD_env/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/worker.py\", line 298, in <module>\n    main()\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/worker.py\", line 294, in main\n    run_units(read(CFG/'protocol.json'),read(args.schedule),args.phase,args.family)\n  File \"/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1/scripts/reproduction/spearman_gain_20261109_r1/worker.py\", line 232, in run_units\n    x=np.column_stack((x,extra[feat]))\nKeyError: 'pair118_135_GG'\n"
+    }
+  ],
+  "finished_unix": 1794197526.6124904,
+  "controller_wall_seconds": 17.09630990307778
+}

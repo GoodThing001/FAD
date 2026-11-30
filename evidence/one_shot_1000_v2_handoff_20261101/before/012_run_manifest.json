@@ -1,0 +1,57 @@
+{
+  "run_id": "one_shot_1000_predict_gain_v2_20261031",
+  "created_at": "2026-11-01T05:45:48.489431",
+  "source_config": "/home/hzeng/project/FAD_ONE_SHOT_1000_PREDICT_GAIN_V2_20261031/configs/experiments/one_shot_1000_predict_gain_v2_20261031/candidates.json",
+  "command": [
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "/home/hzeng/project/FAD_ONE_SHOT_1000_PREDICT_GAIN_V2_20261031/scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py",
+    "--stage",
+    "candidates",
+    "--output",
+    "runs/one_shot_1000_predict_gain_v2_20261031/metrics.csv"
+  ],
+  "git_commit": null,
+  "git_dirty": null,
+  "source_manifest": {
+    "files": {
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py": "670f9b5375b26416cf17289377d2427bdc60350970f76479d6a81953daba3867",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/__init__.py": "fb43c9f3cbe9ba95f16ccfa4b2ee812ff14e082f69bc09c34d4a533b8a97e096",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/acquisition.py": "7a1a155e6ef622f88132f9aed13e37bdec6d9d0dab4ec686b8febb6c79bace34",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/common.py": "eb7cc4e7fa12ae050b608bf1507fb454cec5f6269af6ac8755f867750e8ef0dd",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/decisions.py": "8aafd82947be1aeb05b4790ff442e98bc0986fe9d08313ea2d45b8d5e24ab49a",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/delivery.py": "64ba992bcfaf549425f900167ee96691e055e5100ff244b8840d5d8cc518fd7b",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/geometry.py": "69220091d9fb188f947103aaba848704625ee60777323a36181776ba47beff64",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/independent_audit.py": "016d3b75c6de201f324359f61cde66307a3ae7b1a04393f665b27f8d23cb432f",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/model.py": "5c1a4a458350c7cfc9a62428fc9c172ead42ec576ec221f1b8f2abb2d9bd1e7e",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/prepare.py": "39a9ef2efd4048068b9decd3499a1c6f056e33562d453193731769637e3e8396",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/remote.py": "7795e519dfdfccd66272081495f21db62e8a24a395bfbab616bbcca819d02e43",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/replay.py": "67446da5c83a09303dc84cd6d51264beb4d7bd1c05a2327e4c7c8e0914fbd424",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/report.py": "359e97a97537703041288c276b122fabae2d2a77b4405fd26afc6ba0ce6935a8",
+      "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/supervisor.py": "75cfe1e5c648c2e10e19e80211f74f45806e3f08c68473b0ea00328b060d0cf6",
+      "scripts/run_experiment.py": "7494f2009f4463940f5d6c61c40796f314d6e1a97de4b8a48332c0fb2f1661c8"
+    },
+    "n_files": 15
+  },
+  "canonical_data": {
+    "dataset_id": "fad_latest_20261021",
+    "path": "data/latest_20261021/dataset.csv",
+    "size_bytes": 396333,
+    "sha256": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "registry_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+    "registry_match": true
+  },
+  "environment": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "executable": "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "platform": "Linux-6.17.0-41-generic-x86_64-with-glibc2.42",
+    "hostname": "user",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.2.0",
+      "lightgbm": "4.6.0"
+    }
+  }
+}

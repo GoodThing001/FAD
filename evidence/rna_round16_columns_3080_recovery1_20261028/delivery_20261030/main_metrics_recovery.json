@@ -1,0 +1,9 @@
+{
+  "status": "ALL_MAIN_METRICS_RECOVERED",
+  "rows": 299700,
+  "seeds": 60,
+  "source_bytes": 40652911,
+  "source_file": "reports/rna_round16_columns_3080_recovery1_20261028/all_columns_per_seed.csv",
+  "full_SQLite_archive_still_transferring": true,
+  "new_model_calls": 0
+}

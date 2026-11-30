@@ -1,0 +1,16 @@
+{
+  "archive": "/home/hzeng/project/FAD_SPEARMAN_RELATIONS_20261109_R1/delivery.tar.gz",
+  "bytes": 331747133,
+  "run_markers": [
+    "DONE"
+  ],
+  "files_copied": 15813,
+  "identical_existing_files": 6,
+  "different_existing_files_preserved": [],
+  "configuration_conflicts": [],
+  "recovered_path": "D:\\PyCharm_\\FAD_clean\\evidence\\spearman_relations_20261109_r1\\recovered",
+  "wall_seconds": 169.2696284999838,
+  "R_truth_included": false,
+  "S_included": false,
+  "status": "RECOVERED"
+}

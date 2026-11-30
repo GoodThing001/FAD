@@ -1,0 +1,9 @@
+{
+  "registered_before_first_model_call": true,
+  "observed_unix": 1793460692.3528223,
+  "risk_rank01": "(average_rank-min_average_rank)/(max_average_rank-min_average_rank); constant risk => zero",
+  "exact_geometry_arithmetic": "twice-average-rank integer numerators over common max-minus-min rank denominator; costs squared integer Hamming; all marginal ties by ACGU code",
+  "development_order": "mean group L400 final Spearman; exact ties D,G,V,E; eligibility uses paired mean differences to R",
+  "query_dtype": "one-hot float32; native output; risk variance and RF inputs float64",
+  "no_hidden_batch_labels": "all selection batches persisted before the oracle returns any query labels"
+}

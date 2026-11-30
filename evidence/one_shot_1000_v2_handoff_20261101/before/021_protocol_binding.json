@@ -1,0 +1,16 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "run_id": "one_shot_1000_design_v1_20261030",
+  "batch_id": "one_shot_1000_design_v1_20261030",
+  "revision": 0,
+  "protocol_id": "PENDING_PROTOCOL",
+  "approved_protocols": [],
+  "status": "awaiting_protocol",
+  "run_state": "awaiting_labels",
+  "run_marker": "PARKED",
+  "handoff_directory": "protocol_handoffs/revision_0000",
+  "binding_at": "2026-10-31T05:09:25.092963+00:00",
+  "model_calls_added": 0,
+  "measurement_submissions": 0
+}

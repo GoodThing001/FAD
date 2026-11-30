@@ -1,0 +1,19 @@
+{
+  "batch_id": "CPU_FIXTURE_ONLY",
+  "candidate_count": 1000,
+  "R_count": 100,
+  "nonR_count": 900,
+  "layers": {
+    "R": 100,
+    "M": 399,
+    "S": 134,
+    "C": 367
+  },
+  "mechanism_relations": 400,
+  "logical_nominations": 400,
+  "fixture_only": true,
+  "measurement_submission_authorized": false,
+  "protocol_id": "PENDING_PROTOCOL",
+  "status": "CPU_FIXTURE_ONLY",
+  "prediction_source": "SYNTHETIC_CPU_TABLE"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "rna_vns_ils_CPU_20261102",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/rna_vns_ils_20261102/entrypoint.py",
+  "arguments": {"stage": "cpu-tests"},
+  "acceptance": {"expected_rows": 1, "expect_marker": "DONE", "expect_exit_code": 0}
+}

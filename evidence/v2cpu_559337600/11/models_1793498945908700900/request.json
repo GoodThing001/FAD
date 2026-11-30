@@ -1,0 +1,13 @@
+{
+  "batch_id": "one_shot_1000_predict_gain_v2_20261031",
+  "freeze_reason": "CPU_ONLY_NO_MODEL_EXECUTION",
+  "nonR_export": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600\\11\\models_1793498945908700900\\nonR.csv",
+  "old_model": {
+    "model_record": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600\\11\\models_1793498945908700900\\old.json",
+    "R_predictions": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600\\11\\models_1793498945908700900\\old.csv"
+  },
+  "new_model": {
+    "model_record": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600\\11\\models_1793498945908700900\\new.json",
+    "R_predictions": "D:\\PyCharm_\\FAD_clean\\evidence\\v2cpu_559337600\\11\\models_1793498945908700900\\new.csv"
+  }
+}

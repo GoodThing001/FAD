@@ -1,0 +1,154 @@
+{
+  "status": "PASS_INDEPENDENT_V2_HANDOFF_AUDIT",
+  "checks": [
+    {
+      "check": "v1_v2_frozen_candidates_predictions_selection_source_and_configs_unchanged",
+      "passed": true
+    },
+    {
+      "check": "selected_dataset_CSV_exactly_original_v2_main",
+      "passed": true
+    },
+    {
+      "check": "1000_main_900_training_100_R",
+      "passed": true
+    },
+    {
+      "check": "original_v1_R_IDs_and_full_sequences_retained",
+      "passed": true
+    },
+    {
+      "check": "real_protocol_remains_unknown",
+      "passed": true
+    },
+    {
+      "check": "current_revision_preserves_all_candidate_cells",
+      "passed": true
+    },
+    {
+      "check": "return_template_has_failure_reason_and_revision_fields",
+      "passed": true
+    },
+    {
+      "check": "template_ID_sequence_R_and_empty_truth_directly_checked",
+      "passed": true
+    },
+    {
+      "check": "packet_preserves_candidates_1000.fasta",
+      "passed": true
+    },
+    {
+      "check": "packet_preserves_measurement_order.csv",
+      "passed": true
+    },
+    {
+      "check": "packet_preserves_family_annotations.csv",
+      "passed": true
+    },
+    {
+      "check": "packet_preserves_R100_frozen.json",
+      "passed": true
+    },
+    {
+      "check": "manifest_changes_only_protocol_metadata",
+      "passed": true
+    },
+    {
+      "check": "original_generation_state_preserved_run_PARKED",
+      "passed": true
+    },
+    {
+      "check": "original_generation_state_preserved_checkpoint_PARKED",
+      "passed": true
+    },
+    {
+      "check": "original_generation_state_preserved_state.json",
+      "passed": true
+    },
+    {
+      "check": "real_return_state_is_empty",
+      "passed": true
+    },
+    {
+      "check": "no_real_R_reveal_or_model_freeze",
+      "passed": true
+    },
+    {
+      "check": "no_CPU_fixture_outcomes_in_real_stores",
+      "passed": true
+    },
+    {
+      "check": "real_batch_stays_PARKED",
+      "passed": true
+    },
+    {
+      "check": "CPU_interface_preparation_completed_via_standard_runner",
+      "passed": true
+    },
+    {
+      "check": "current_v2_CPU_contracts_passed_without_models",
+      "passed": true
+    },
+    {
+      "check": "all_CPU_cases_have_separate_roots",
+      "passed": true
+    },
+    {
+      "check": "fixture_R_split_independently_matches_original_R_list",
+      "passed": true
+    },
+    {
+      "check": "fixture_training_export_excludes_R",
+      "passed": true
+    },
+    {
+      "check": "fixture_public_files_do_not_disclose_R_truth",
+      "passed": true
+    },
+    {
+      "check": "invalid_mixed_batch_has_no_partial_commit",
+      "passed": true
+    },
+    {
+      "check": "failure_identity_and_revision_history_retained",
+      "passed": true
+    },
+    {
+      "check": "fixture_model_training_contains_D0_and_only_nonR",
+      "passed": true
+    },
+    {
+      "check": "both_model_records_require_common_R_only_query",
+      "passed": true
+    },
+    {
+      "check": "controlled_reveal_export_is_exact_R100_in_fixture",
+      "passed": true
+    },
+    {
+      "check": "freeze_and_training_export_succeed_without_opening_R_store",
+      "passed": true
+    },
+    {
+      "check": "protocol_revision_0000_retained_after_fixture_rebinding",
+      "passed": true
+    },
+    {
+      "check": "v1_runner_regression_passed",
+      "passed": true
+    }
+  ],
+  "unchanged_baseline_files": 57,
+  "main_rows": 1000,
+  "R_count": 100,
+  "CPU_tests": 20,
+  "v1_regression_tests": 13,
+  "new_model_calls": 0,
+  "real_measurement_submissions": 0,
+  "real_label_ingest": 0,
+  "real_R_reveal": 0,
+  "protocol_id": "PENDING_PROTOCOL",
+  "run_marker": "PARKED",
+  "wall_seconds": 0.14986395835876465,
+  "CPU_seconds": 0.140625
+}

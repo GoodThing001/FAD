@@ -1,0 +1,11 @@
+{
+  "status": "PASS_COMPLETE_EPISODE",
+  "stage": "main",
+  "seed": 191026,
+  "contexts": 14,
+  "predicts": 24,
+  "batch_returns": 200,
+  "native_holdout_points": 12,
+  "final_2x2_cells": 4,
+  "additional_model_calls": 0
+}

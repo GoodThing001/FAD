@@ -1,0 +1,270 @@
+{
+  "task": "tabpfn35_native_recovery2_20261028",
+  "status": "FROZEN_VALIDATED_RECORDING_RECOVERY",
+  "dataset_id": "fad_latest_20261021",
+  "data_path": "data/latest_20261021/dataset.csv",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "target": "gbsa",
+  "direction": "minimize",
+  "representations": {
+    "T": "P12 48 ACGU one-hot",
+    "P": "P12 48 ACGU one-hot; empty categorical index; MIN_UNIQUE_FOR_NUMERICAL_FEATURES0",
+    "C": "C12 12 ACGU strings; all12 explicit categories; train-only dictionaries"
+  },
+  "flows": [
+    "T",
+    "P",
+    "C"
+  ],
+  "TabICL": {
+    "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+    "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+    "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+    "inference_kwargs": {
+      "use_amp": false,
+      "use_fa3": false,
+      "kv_cache": false,
+      "batch_size": 1,
+      "offload_mode": false,
+      "n_jobs": 1,
+      "inference_config": {
+        "COL_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ROW_CONFIG": {
+          "safety_factor": 0.25
+        },
+        "ICL_CONFIG": {
+          "safety_factor": 0.25
+        }
+      }
+    },
+    "numeric_environment": {
+      "torch": "2.9.1+cu130",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "einops": "0.8.1"
+    }
+  },
+  "TabPFN": {
+    "package_version": "9.0.0",
+    "software_commit": "c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "model_repository": "Prior-Labs/tabpfn_3_5",
+    "model_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+    "weight_filename": "tabpfn-v3.5-20260909.safetensors",
+    "factory": "TabPFNRegressor.create_default_for_version(ModelVersion.V3_5, ...)",
+    "n_estimators": 8,
+    "inference_precision": "torch.float32",
+    "fit_mode": "fit_preprocessors",
+    "tuning_config": null,
+    "output": "original-scale regression mean",
+    "other_parameters": "native V3_5 defaults; save expanded configuration; no V2 InferenceConfig reuse",
+    "source_path": "external/tabpfn35_native_20261028/TabPFN-c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "weight_path": "external/tabpfn35_native_20261028/tabpfn-v3.5-20260909.safetensors",
+    "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+  },
+  "random_seeds": [
+    181001,
+    181002,
+    181003,
+    181004,
+    181005,
+    181006,
+    181007,
+    181008,
+    181009,
+    181010,
+    181011,
+    181012,
+    181013,
+    181014,
+    181015,
+    181016,
+    181017,
+    181018,
+    181019,
+    181020,
+    181021,
+    181022,
+    181023,
+    181024,
+    181025,
+    181026,
+    181027,
+    181028,
+    181029,
+    181030
+  ],
+  "group_seeds": [
+    183001,
+    183002,
+    183003,
+    183004,
+    183005,
+    183006,
+    183007,
+    183008,
+    183009,
+    183010,
+    183011,
+    183012,
+    183013,
+    183014,
+    183015,
+    183016,
+    183017,
+    183018,
+    183019,
+    183020,
+    183021,
+    183022,
+    183023,
+    183024,
+    183025,
+    183026,
+    183027,
+    183028,
+    183029,
+    183030
+  ],
+  "seed_derivation": {
+    "algorithm": "SeedSequence([202610281800, outer_seed, stream]).generate_state(1,dtype=uint32)[0]",
+    "split_stream": 1,
+    "model_stream": 2
+  },
+  "repeats": [
+    181001,
+    181015,
+    181030,
+    183001,
+    183015,
+    183030
+  ],
+  "cold_timing_seeds": [
+    181001,
+    181015,
+    181030
+  ],
+  "cold_query_sizes": [
+    1,
+    401
+  ],
+  "synthetic_seeds": {
+    "inputs": 202610281801,
+    "labels": 202610281802
+  },
+  "synthetic_order": "rows0:1603train;1603:2004query; original401, fixed query0, all401 first-site next ACGU base",
+  "bootstrap": {
+    "replicates": 10000,
+    "logical_seed": 202610281803,
+    "confidence": 0.975,
+    "resampling_unit": "paired outer seed; random/group separately"
+  },
+  "main_comparisons": [
+    "P-T",
+    "C-T"
+  ],
+  "diagnostic_comparison": "P-C",
+  "gates": {
+    "random_mean_delta_min": 0.005,
+    "random_CI_lower_above": 0,
+    "random_win_rate_min": 0.6,
+    "random_top10_delta_min": -0.01,
+    "random_regret_increase_max": 0.5,
+    "group_mean_delta_min": -0.01,
+    "group_top10_delta_min": -0.02,
+    "group_regret_increase_max": 1,
+    "cold_cost_ratio_median_max": 50,
+    "cold_single_and401_seconds_max": 60,
+    "confirmation_request_random_mean_min": 0.6
+  },
+  "budgets": {
+    "synthetic": {
+      "contexts": 3,
+      "predicts": 9,
+      "views": 72
+    },
+    "main": {
+      "contexts": 180,
+      "predicts": 180,
+      "views": 1440
+    },
+    "repeat": {
+      "contexts": 18,
+      "predicts": 18,
+      "views": 144
+    },
+    "cold": {
+      "contexts": 18,
+      "predicts": 18,
+      "views": 144
+    },
+    "total": {
+      "contexts": 221,
+      "predicts": 227,
+      "views": 1816
+    }
+  },
+  "first_main_admission_seeds": [
+    181001,
+    181002,
+    183001,
+    183002
+  ],
+  "budget_projection": "unchanged slower model complete unit costs,25percent margin,all remaining main/repeat/cold plus inherited failed costs; original absolute36h cap",
+  "repeat_tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "cold_cost_scope": "new process -> data+weights read -> encode -> fit -> predict -> save; same physical GPU and environment identity for per-seed ratios; resident costs separately",
+  "no_automatic_confirmation": true,
+  "no_new_monitoring": true,
+  "round12_remains": "CLOSED_FAILED_IMPLEMENTATION",
+  "KB_remains": "COMPLETE_NO_PROMOTION_COST_SCOPE_UNRESOLVED",
+  "executables": {
+    "T": "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "P": "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+    "C": "/home/hzeng/envs/tabpfn35_native_20261028/bin/python"
+  },
+  "physical_GPU_index": 1,
+  "cost_ratio_eligibility_scope": "per-seed P or C / T from30 random main401 new-process complete cold actions; median of30 ratios.18 designated cold actions separately validate1/401 maximum of3 seeds",
+  "native_dependency_pin": {
+    "skrub": "0.10.0",
+    "shared_numeric_parent_read_only": true
+  },
+  "original_task": "tabpfn35_native_20261028",
+  "budget_revision": {
+    "contexts": 221,
+    "predicts": 227,
+    "views": 1816
+  },
+  "inherited_accepted_synthetic_T": "reports/tabpfn35_native_20261028/actions/synthetic_T",
+  "diagnostic_calls": 0,
+  "accepted_scientific_schedule_budget": {
+    "contexts": 219,
+    "predicts": 225,
+    "views": 1800
+  },
+  "inherited_from": "tabpfn35_native_recovery1_20261028",
+  "historical_failed_action_sources": [
+    "reports/tabpfn35_native_20261028/actions/synthetic_P",
+    "reports/tabpfn35_native_recovery1_20261028/actions/synthetic_P"
+  ]
+}

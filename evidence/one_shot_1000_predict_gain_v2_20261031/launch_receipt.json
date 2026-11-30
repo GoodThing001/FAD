@@ -1,0 +1,11 @@
+{
+  "pid": 2785407,
+  "launched_unix": 1793461065.6287174,
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "-B",
+    "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/supervisor.py"
+  ],
+  "deadline_unix": 1793718740.7108634
+}

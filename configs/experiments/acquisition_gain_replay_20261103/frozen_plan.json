@@ -1,0 +1,70 @@
+{
+  "tag": "acquisition_gain_replay_20261103",
+  "created_unix": 1793667241.7028375,
+  "dataset_id": "fad_latest_20261021",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "question": "prediction gain of delivered v2 uniform rule versus finite-pool VNS/ILS batch rule",
+  "initial_labels": 400,
+  "new_labels_per_method": 900,
+  "holdout": "401 random; approximately 20 percent unseen A groups",
+  "phases": {
+    "group": 100,
+    "random": 100
+  },
+  "methods": [
+    "v2_R",
+    "VNS",
+    "greedy"
+  ],
+  "initial_model_per_split": true,
+  "primary": "group paired post-label Spearman(VNS)-Spearman(v2_R)",
+  "secondary": [
+    "random paired difference",
+    "learning increment versus initial model",
+    "MAE",
+    "RMSE",
+    "greedy control"
+  ],
+  "decision": {
+    "recommend_VNS_only_if": "group mean > 0 and paired CI95 low > 0; random CI95 low >= -0.01",
+    "otherwise": "retain delivered v2",
+    "claim_scope": "finite observed-pool predictive gain; no new-space guarantee or full-neighborhood mechanism validation"
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "group_seed": 2026110301,
+    "random_seed": 2026110302,
+    "unit": "paired outer split; overlapping historical observations limit population inference"
+  },
+  "finite_pool_adapter": {
+    "selectable": "U only",
+    "search_domain": "L union U",
+    "preanchors": "32 farthest-first in best L label quartile",
+    "anchor_scores": "fresh L-only predictions of complete hypothetical N1",
+    "supplemental_query": "all 32 preanchors N1/N2; sequence-only virtual keys may coincide with H, H identity/labels are never visible",
+    "mechanism": "original 36+7+7 per anchor; reveal only U intersections; all unavailable slots go to coverage",
+    "search": "original five-arm policy, eight blocks, cap 4096 and transition cap 4096",
+    "nominations": "up to 10 per arm/block; finite-pool shortages explicitly saved and go to coverage",
+    "coverage": "original maximin Hamming and A count tie rule on U, excluding L and selected M/S",
+    "outside_U_labels": "never imputed; predictions never become labels",
+    "real_R100": "preserved and never read as measured outcomes"
+  },
+  "limits": {
+    "model_loads_attempted": 1,
+    "contexts_attempted": 800,
+    "predicts_attempted": 18610,
+    "views_charged": 148880
+  },
+  "model_process_wall_seconds": 21600,
+  "task_calendar_seconds": 86400,
+  "automatic_retry": false,
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "execution": {
+    "max_GPU_model_processes": 1,
+    "CPU_threads": 1,
+    "GPU_limit": "floor0.25(min(0.8*total,free-2)); minimum 2GiB"
+  },
+  "real_measurements": false,
+  "post_measurement_training": false,
+  "replace_existing_candidate_lists": false
+}

@@ -1,0 +1,10 @@
+{
+  "time_unix": 1794213646.356415,
+  "CPU_logical": 8,
+  "CPU_physical": 4,
+  "available_RAM_bytes": 3776532480,
+  "free_disk_bytes": 98572296192,
+  "gpu": null,
+  "gpu_status": "nvidia-smi unavailable; local CPU preparation only",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]"
+}

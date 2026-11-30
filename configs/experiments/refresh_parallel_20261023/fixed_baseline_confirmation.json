@@ -1,0 +1,21 @@
+{
+  "name": "refresh_fixed_baseline_confirmation",
+  "dataset_id": "fad_latest_20261021",
+  "status": "frozen_baseline_precompute",
+  "entrypoint": "scripts/reproduction/refresh_benchmark_20261021.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "features": "data/features/refresh_20261021/nupack.csv",
+    "recipes": "configs/experiments/refresh_parallel_20261023/fixed_baseline_recipes.json",
+    "seeds": 100,
+    "seed-start": 22001,
+    "workers": 2,
+    "phase": "confirmation"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 200
+  }
+}

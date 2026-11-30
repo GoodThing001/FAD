@@ -1,0 +1,4 @@
+{
+  "test": "test_model_training_identity_seed_and_labels_checked",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

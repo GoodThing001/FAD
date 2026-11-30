@@ -1,0 +1,67 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "execution_authorized": false,
+  "executed": false,
+  "input_sequences": "four predetermined synthetic 149nt RNA strings; no true gbsa labels",
+  "encoder_states": [
+    "A_PT",
+    "A_RND",
+    "B_PT",
+    "B_RND"
+  ],
+  "A_per_state": {
+    "initial_sequences": 4,
+    "initial_batch_size": 1,
+    "additional_batch4_sequences": 2,
+    "logical_masked_inputs_max": 468,
+    "backend_batch_calls_max": 352
+  },
+  "B_per_state": {
+    "initial_sequences": 4,
+    "additional_repeat_sequences": 2,
+    "logical_inputs_max": 6,
+    "official_batch_size": 1
+  },
+  "A_all_states_logical_inputs_max": 936,
+  "B_all_states_logical_inputs_max": 12,
+  "candidate_batch_sizes": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "executed_equivalence_pair": [
+    1,
+    4
+  ],
+  "other_batch_sizes": "not executed automatically; use only in a revised approved resource feasibility step",
+  "encoder_checkpoint_loads_max": 2,
+  "random_encoder_initializations_max": 2,
+  "tabicl_checkpoint_loads_max": 2,
+  "tabicl_synthetic_contexts_max": 2,
+  "tabicl_synthetic_input_widths": [
+    48,
+    114
+  ],
+  "tabicl_synthetic_train_rows": 1603,
+  "tabicl_synthetic_query_rows": 401,
+  "tabicl_predict_calls_max": 6,
+  "tabicl_view_calls_max": 48,
+  "acceptance_observations": [
+    "strict checkpoint keys and published architecture",
+    "special-token coordinate equality",
+    "FP32 signed MLI and official raw ERNIE score semantics",
+    "same sequence invariant to batch companions",
+    "unchanged TabICL eight views at 114 columns",
+    "query changes do not refit training statistics",
+    "wall/CPU/CUDA/VRAM/host memory and data transfer measured separately"
+  ],
+  "numerical_comparison_tolerance": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "stop": "any failure preserves records and stops; no checkpoint substitution or precision fallback",
+  "numeric_gpu_wall_memory_caps": "must be approved before this proposed model feasibility step; not authorized by this preparation task",
+  "no_gbsa_precheck_scores": true,
+  "no_scientific_recipe_changes_from_preflight": true
+}

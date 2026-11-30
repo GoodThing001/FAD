@@ -1,0 +1,77 @@
+{
+  "beijing_time": "2026-10-30T21:05:45.703070+08:00",
+  "stage": "RAW_ARCHIVE_RECOVERY",
+  "previous_snapshot": "reports\\fmn_round16_recovery1_monitor_20261028\\delivery_check_20261030_182111_692264.json",
+  "scientific_outputs": 299700,
+  "complete_seeds": 60,
+  "independent_saved_array_review": "PASS",
+  "source_files": 369,
+  "source_bytes": 4149384262,
+  "archive_part": "C:\\Users\\mmc\\.codex\\visualizations\\2026\\10\\21\\01a15c07-d5f9-7d43-aadb-cb836c379edb\\research_archives\\rna_round16_columns_3080_recovery1_20261028\\rna_round16_columns_3080_recovery1_20261028_delivery_20261030.tar.gz.part",
+  "archive_received_bytes": 202375168,
+  "archive_growth_bytes": 132120576,
+  "archive_mtime_unix": 1793363517.2230656,
+  "archive_age_seconds": 2028.4810047149658,
+  "tool_session_id": 3422,
+  "tool_session_status": "UNKNOWN_PROCESS_ID",
+  "writer_check": {
+    "method": "Windows CreateFileW GENERIC_READ FILE_SHARE_READ only",
+    "open_succeeded": true,
+    "meaning": "No conflicting open write handle at check time"
+  },
+  "full_local_raw_recovery_complete": false,
+  "assessment": "TRANSFER_STOPPED_WITH_PARTIAL_ARCHIVE",
+  "root_cause": "UNKNOWN_NO_EXIT_TRACE_AVAILABLE",
+  "evidence": [
+    "No active writer handle",
+    "Part unmodified for over 30 minutes",
+    "Original tool session no longer available",
+    "No formal archive or recovery receipt"
+  ],
+  "cumulative_calls": {
+    "status": "COMPLETE_CUMULATIVE_ACCOUNTING",
+    "counters": {
+      "contexts_attempted": 249133,
+      "contexts_completed": 249133,
+      "predicts_attempted": 249133,
+      "predicts_completed": 249131,
+      "views_charged": 1993064,
+      "views_completed": 1993048,
+      "inherited": 50569,
+      "accepted": 299700
+    },
+    "initial_worker_ledgers": {
+      "0": {
+        "contexts_attempted": 39838,
+        "contexts_completed": 39838,
+        "predicts_attempted": 39838,
+        "predicts_completed": 39837,
+        "views_charged": 318704,
+        "views_completed": 318696,
+        "inherited": 7892,
+        "accepted": 47729
+      },
+      "1": {
+        "contexts_attempted": 39854,
+        "contexts_completed": 39854,
+        "predicts_attempted": 39854,
+        "predicts_completed": 39853,
+        "views_charged": 318832,
+        "views_completed": 318824,
+        "inherited": 7869,
+        "accepted": 47722
+      }
+    },
+    "failed_attempts_retained": true,
+    "deadline_unix": 1793894356.1437025,
+    "technical_calls_separate": {
+      "contexts": 4,
+      "predicts": 4,
+      "views": 32
+    }
+  },
+  "new_model_calls": 0,
+  "original_full_round_complete": false,
+  "action": "PRESERVE_PART_AND_REMOTE_PACKAGE_WAIT_USER_DECISION_NO_RETRY",
+  "notification_decision": "NOTIFY_TRANSFER_FAILURE"
+}

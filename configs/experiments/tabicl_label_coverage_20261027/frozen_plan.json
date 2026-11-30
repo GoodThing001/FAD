@@ -1,0 +1,163 @@
+{
+  "source_path": "external/tabicl_round10_20261025/tabicl-c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "source_commit": "c91f00df184a5097e584cb376f7e699e9f3444c4",
+  "weight_path": "external/tabicl_round10_20261025/tabicl-regressor-v2-20260212.ckpt",
+  "inference_kwargs": {
+    "use_amp": false,
+    "use_fa3": false,
+    "kv_cache": false,
+    "batch_size": 1,
+    "offload_mode": false,
+    "n_jobs": 1,
+    "inference_config": {
+      "COL_CONFIG": {
+        "safety_factor": 0.25
+      },
+      "ROW_CONFIG": {
+        "safety_factor": 0.25
+      },
+      "ICL_CONFIG": {
+        "safety_factor": 0.25
+      }
+    }
+  },
+  "random_seeds": [
+    171001,
+    171002,
+    171003,
+    171004,
+    171005,
+    171006,
+    171007,
+    171008,
+    171009,
+    171010,
+    171011,
+    171012,
+    171013,
+    171014,
+    171015,
+    171016,
+    171017,
+    171018,
+    171019,
+    171020,
+    171021,
+    171022,
+    171023,
+    171024,
+    171025,
+    171026,
+    171027,
+    171028,
+    171029,
+    171030
+  ],
+  "group_seeds": [
+    173001,
+    173002,
+    173003,
+    173004,
+    173005,
+    173006,
+    173007,
+    173008,
+    173009,
+    173010,
+    173011,
+    173012,
+    173013,
+    173014,
+    173015,
+    173016,
+    173017,
+    173018,
+    173019,
+    173020,
+    173021,
+    173022,
+    173023,
+    173024,
+    173025,
+    173026,
+    173027,
+    173028,
+    173029,
+    173030
+  ],
+  "tag": "tabicl_label_coverage_20261027",
+  "status": "FROZEN_AUTHORIZED_EXECUTION",
+  "dataset_id": "fad_latest_20261021",
+  "data_path": "data/latest_20261021/dataset.csv",
+  "feature_cache": "reports/rna_feature_adaptation_round16_20261027/features_canonical.npz",
+  "training_levels": [
+    100,
+    200,
+    400,
+    800,
+    "FULL"
+  ],
+  "execution_level_order": [
+    100,
+    "FULL",
+    200,
+    400,
+    800
+  ],
+  "permutation_logical_base": 202610271700,
+  "permutation_derivation": "SeedSequence([202610271700, outer_seed]); default_rng(seed_sequence).permutation(exact_outer_train); uint32 derived value recorded for legacy interfaces only",
+  "model_random_state": "outer_seed, same for all nested sizes and matched FULL repeat",
+  "bootstrap_replicates": 20000,
+  "bootstrap_logical_seed": 202610271701,
+  "bootstrap_rule": "one shared 20000x30 seed-index array from default_rng(logical_seed), used separately within each task, for adjacent levels and metrics",
+  "primary_purpose": "descriptive learning response; no selection, promotion or extrapolated sample requirement",
+  "repeat_seeds": [
+    171001,
+    171015,
+    171030,
+    173001,
+    173015,
+    173030
+  ],
+  "calls": {
+    "main_contexts": 300,
+    "main_predicts": 300,
+    "repeat_contexts": 6,
+    "repeat_predicts": 6,
+    "total_contexts": 306,
+    "total_predicts": 306,
+    "logical_views": 2448
+  },
+  "full_reuse": {
+    "reused_outputs": 0,
+    "reason": "nested FULL uses the complete label-independent random permutation; original T0 training order differs; allocate all 300 main calls"
+  },
+  "resource_caps": {
+    "gpu_processes": 1,
+    "physical_gpu": 0,
+    "gpu_process_GiB": 28,
+    "host_RSS_GiB": 24,
+    "CPU_auxiliary_workers": 2
+  },
+  "task_started_unix": 1793099058.3974986,
+  "total_wall_cap_seconds": 21600,
+  "main_phase_wall_limit_seconds": 18000,
+  "model_process_wall_cap_seconds": 18000,
+  "last_hour_reserved_for": "six predefined FULL repeats, independent saved-array review and report",
+  "complete_flow_cost": "unit full execution wall with resident pinned weights, plus runtime/model setup separately; assembled standalone component cost labeled, no extra E2E calls",
+  "top_ties": "round prediction and truth to 12 decimals, then canonical index; Spearman rankdata+pearsonr on unrounded arrays",
+  "stratum_minimum_for_spearman": 20,
+  "automatic_confirmation": false,
+  "monitor_created": false,
+  "deadline_unix": 1793120658.3974986,
+  "main_deadline_unix": 1793117058.3974986,
+  "weight_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "numeric_environment": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  }
+}

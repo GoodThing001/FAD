@@ -1,0 +1,20 @@
+{
+  "pid": 2160068,
+  "launch_unix": 1794279113.527597,
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabpfn35_native_20261028/bin/python",
+    "-B",
+    "scripts/run_experiment.py",
+    "configs/experiments/spearman_jenga_20261110_r1/execute.json",
+    "--run-id",
+    "spearman_jenga_20261110_r1"
+  ],
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_JENGA_20261110_R1",
+  "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "original_started_unix": 1794279034.918101,
+  "deadline_unix": 1794307834.918101,
+  "model_stage_seconds": 21600,
+  "gpu_before": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 32095, 0\n",
+  "other_processes": ""
+}

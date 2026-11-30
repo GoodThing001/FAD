@@ -1,0 +1,17 @@
+{
+  "attempts": [
+    {
+      "run_id": "batch_information_gain_20261103_CPU_local",
+      "status": "FAILED",
+      "exit_code": 3228369022,
+      "model_calls": 0,
+      "CPU_seconds": null
+    },
+    {
+      "run_id": "batch_information_gain_20261103_CPU_local_02",
+      "status": "DONE",
+      "model_calls": 0,
+      "receipt": "runs/batch_information_gain_20261103_CPU_local_02/CPU_test_receipt.json"
+    }
+  ]
+}

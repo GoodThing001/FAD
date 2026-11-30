@@ -1,0 +1,71 @@
+{
+  "plan_id": "feature_round3_20261024",
+  "dataset_id": "fad_latest_20261021",
+  "data": "data/latest_20261021/dataset.csv",
+  "reference": "data/latest_20261021/reference.json",
+  "target": "gbsa",
+  "objective": "minimize",
+  "model_parameters": "scripts/reproduction/refresh_benchmark_20261021.py:make_model unchanged",
+  "feature_blocks": {
+    "P": "149-site one-hot, 596 columns",
+    "P12": "12 design-site one-hot, 48 columns",
+    "K": "1-3mer frequencies, 84 columns",
+    "E": "66 design-site pair one-hot groups, 1056 columns",
+    "E1": "10 within-115-119 pair groups of 16 columns each"
+  },
+  "group_selection": {
+    "base": "P12",
+    "candidate_groups": "the 10 unordered position pairs within 115-119, each kept or omitted as one 16-column group",
+    "inner_splits": 2,
+    "inner_test_fraction": 0.2,
+    "inner_split_matches_outer_phase": true,
+    "objective": "mean inner-validation Spearman; deterministic pair-name tie break",
+    "strategies": ["greedy_one_group", "greedy_two_groups"],
+    "preprocessing": "remove constant columns and fit StandardScaler separately on each inner-training portion; refit on full outer train after choosing groups",
+    "model": "XGB",
+    "no_selection_controls": ["XGB+P12", "XGB+P12+all_E1"]
+  },
+  "recipes": [
+    {"id": "B01", "model": "RF", "blocks": ["P"], "question": "frozen RF+P baseline"},
+    {"id": "B02", "model": "XGB", "blocks": ["P12"], "question": "compact implementation of frozen XGB+P baseline"},
+    {"id": "B03", "model": "CatBoost", "blocks": ["P", "E"], "question": "frozen CatBoost+PE baseline"},
+    {"id": "B04", "model": "RF", "blocks": ["P", "K", "E"], "question": "frozen RF+PKE baseline"},
+    {"id": "S00", "model": "XGB", "blocks": ["P12", "E1"], "question": "no-selection E1 comparator"},
+    {"id": "S01", "model": "XGB", "blocks": ["P12", "selected_E1_one"], "question": "one inner-selected interaction group"},
+    {"id": "S02", "model": "XGB", "blocks": ["P12", "selected_E1_two"], "question": "two greedy inner-selected interaction groups"}
+  ],
+  "seeds": {
+    "development_random": {"start": 41001, "count": 30},
+    "development_motif": {"start": 43001, "count": 30},
+    "conditional_confirmation_random": {"start": 42001, "count": 100}
+  },
+  "test_fraction": 0.2,
+  "motif_group": "sequence positions 115-119",
+  "max_training_workers": 7,
+  "primary_group_comparisons": ["S01:B02", "S02:B02"],
+  "secondary_group_comparison": "S02:S00",
+  "ranking_gate": {
+    "mean_paired_spearman_at_least": 0.005,
+    "bootstrap_ci95_lower_above": 0.0,
+    "win_fraction_at_least": 0.6,
+    "random_top10_recall_delta_at_least": -0.01,
+    "random_best10_regret_increase_at_most": 0.5,
+    "motif_spearman_delta_at_least": -0.01,
+    "motif_top10_recall_delta_at_least": -0.02,
+    "motif_best10_regret_increase_at_most": 1.0
+  },
+  "fusion": {
+    "members": ["B02", "B03", "B04"],
+    "equal_weight_control": "F_EQ",
+    "inner_weighted_candidate": "F_W3",
+    "weight_grid": [[0.3333333333333333, 0.3333333333333333, 0.3333333333333333], [0.5, 0.25, 0.25], [0.25, 0.5, 0.25], [0.25, 0.25, 0.5], [0.5, 0.5, 0.0], [0.5, 0.0, 0.5], [0.0, 0.5, 0.5]],
+    "weight_objective": "mean train-internal validation Spearman across two phase-matched splits; fixed grid order tie break",
+    "optional_group_replacement": "F_REPLACE uses equal weights and substitutes the single promoted S01 or S02 for B02; only if that group candidate passes the frozen ranking gate",
+    "score": "mean of within-candidate-set normalized prediction ranks, lower is better; no energy units and no MAE/RMSE"
+  },
+  "promotion": {
+    "group": "at most one of S01 and S02: passing ranking gate with larger mean paired Spearman, ties S01",
+    "fusion": "F_W3 or conditional F_REPLACE must pass the ranking gate against F_EQ; at most one by larger mean paired Spearman, ties F_W3",
+    "confirmation": "new 100 shared random seeds for any promoted group or fusion candidate and its matching frozen controls; if none pass, retain development results without expanding search"
+  }
+}

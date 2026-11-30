@@ -1,0 +1,53 @@
+﻿最小组,规范列数,定义示例
+C_access,72,中心115宽3未配对边际概率mean；非联合概率；中心115宽3未配对边际概率min；非联合概率
+C_pairmass,8,cross配对边概率的max；entropy先归一化，零质量熵0；cross配对边概率的entropy；entropy先归一化，零质量熵0
+C_reference,21,任一端点在full的配对集合gain；每对计一次；任一端点在full的配对集合loss；每对计一次
+C_site,108,位点配对指示；位点所属stem_length，不适用为0
+C_state,18,全长折叠注释中full的stem碱基比例；全长折叠注释中full的hairpin碱基比例
+C_topology,20,stem数量或长度count；茎长度按配对数，环按直接未配对碱基数；stem数量或长度mean；茎长度按配对数，环按直接未配对碱基数
+D_global,5,"参考结构摘要：149−sum_i p_{i,reference_partner(i)}；参考未配对伙伴为自身；参考结构摘要：(149−sum_i p_{i,reference_partner(i)})/149"
+D_site,12,"参考结构摘要：p_{i,reference_partner(i)}，固定参考未配对时取p_ii"
+E1,160,"位点115,116联合碱基独热AA；位点115,116联合碱基独热AC"
+E2,336,"位点133,134联合碱基独热AA；位点133,134联合碱基独热AC"
+Ec,560,"位点115,133联合碱基独热AA；位点115,133联合碱基独热AC"
+G4,256,AAAA在一基区间1–149计数/146；AAAC在一基区间1–149计数/146
+H,21,参考突变描述：当前序列与参考在该设计位置是否不同；参考突变描述：12个设计位点改变指示之和
+K1,4,全长词A出现数/(149-k+1)；全长词C出现数/(149-k+1)
+K2,16,全长词AA出现数/(149-k+1)；全长词AC出现数/(149-k+1)
+K3,64,全长词AAA出现数/(149-k+1)；全长词AAC出现数/(149-k+1)
+L1_k2,16,AA在一基区间106–125计数/19；AC在一基区间106–125计数/19
+L1_k3,64,AAA在一基区间106–125计数/18；AAC在一基区间106–125计数/18
+L1_k4,256,AAAA在一基区间106–125计数/17；AAAC在一基区间106–125计数/17
+L2_k2,16,AA在一基区间124–149计数/25；AC在一基区间124–149计数/25
+L2_k3,64,AAA在一基区间124–149计数/24；AAC在一基区间124–149计数/24
+L2_k4,256,AAAA在一基区间124–149计数/23；AAAC在一基区间124–149计数/23
+MC2_gain,16,触及设计位点且词改变的起点：gain(AA)计数；触及设计位点且词改变的起点：gain(AC)计数
+MC2_loss,16,触及设计位点且词改变的起点：loss(AA)计数；触及设计位点且词改变的起点：loss(AC)计数
+MC3_gain,64,触及设计位点且词改变的起点：gain(AAA)计数；触及设计位点且词改变的起点：gain(AAC)计数
+MC3_loss,64,触及设计位点且词改变的起点：loss(AAA)计数；触及设计位点且词改变的起点：loss(AAC)计数
+MC4_gain,256,触及设计位点且词改变的起点：gain(AAAA)计数；触及设计位点且词改变的起点：gain(AAAC)计数
+MC4_loss,256,触及设计位点且词改变的起点：loss(AAAA)计数；触及设计位点且词改变的起点：loss(AAAC)计数
+MS_L1_accessibility,80,L1词AA：accessibility加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L1词AC：accessibility加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L1_boundary,80,L1词AA：boundary加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L1词AC：boundary加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L1_stem,80,L1词AA：stem加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L1词AC：stem加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L1_unpaired,80,L1词AA：unpaired加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L1词AC：unpaired加权出现数/19；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L2_accessibility,80,L2词AA：accessibility加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L2词AC：accessibility加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L2_boundary,80,L2词AA：boundary加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L2词AC：boundary加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L2_stem,80,L2词AA：stem加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L2词AC：stem加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_L2_unpaired,80,L2词AA：unpaired加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；L2词AC：unpaired加权出现数/25；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_full_accessibility,80,full词AA：accessibility加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；full词AC：accessibility加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_full_boundary,80,full词AA：boundary加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；full词AC：boundary加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_full_stem,80,full词AA：stem加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；full词AC：stem加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+MS_full_unpaired,80,full词AA：unpaired加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary；full词AC：unpaired加权出现数/148；stem同一连续茎，unpaired同一环或外部连续段，否则boundary
+N_design_pair,66,NUPACK结构摘要：指定两个设计位点的NUPACK配对概率p_ij
+N_distance,149,"NUPACK结构摘要：sum_{j≠i}p_ij |i−j| / max(1−p_ii,1e−10)"
+N_entropy,149,"NUPACK结构摘要：−sum_j p_ij ln(max(p_ij,1e−30))，含未配对对角"
+N_global,6,NUPACK结构摘要：全长149nt的第一条最小自由能结构能量；NUPACK结构摘要：mean_i(1−p_ii)
+N_local_mfe,2,NUPACK结构摘要：指定截断窗口独立NUPACK MFE能量；不同于全长折叠局部注释
+N_unpaired,149,NUPACK结构摘要：p_ii：该位置未配对边际概率
+S,28,近似堆叠描述：固定近似STACK表查值(当前序列[114:115])；近似堆叠描述：固定近似STACK表查值(当前序列[115:116])
+TRI1,10,三个指定位置相对当前参考改变指示的乘积
+TRI2,35,三个指定位置相对当前参考改变指示的乘积
+TRIc,175,三个指定位置相对当前参考改变指示的乘积
+W1,80,"二核苷酸起点[109,119]零基闭区间频率，分母11；二核苷酸起点[110,120]零基闭区间频率，分母11"
+W2,112,"二核苷酸起点[127,137]零基闭区间频率，分母11；二核苷酸起点[128,138]零基闭区间频率，分母11"

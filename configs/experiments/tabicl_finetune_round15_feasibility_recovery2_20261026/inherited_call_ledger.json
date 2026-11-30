@@ -1,0 +1,27 @@
+{
+  "status": "STOPPED_NO_RETRY",
+  "attempts": {
+    "native_finetunes": 1,
+    "optimizer_updates": 0,
+    "internal_contexts": 0,
+    "internal_predicts": 0,
+    "wrapper_F_contexts": 0,
+    "D_contexts": 0,
+    "external_predicts": 0,
+    "logical_prediction_views": 0
+  },
+  "completed": {
+    "native_finetunes": 0,
+    "optimizer_updates": 0,
+    "internal_contexts": 0,
+    "internal_predicts": 0,
+    "wrapper_F_contexts": 0,
+    "D_contexts": 0,
+    "external_predicts": 0,
+    "logical_prediction_views": 0
+  },
+  "GPU_stage_wall_seconds": 2.852603559149429,
+  "actions": [
+    "native_fit1"
+  ]
+}

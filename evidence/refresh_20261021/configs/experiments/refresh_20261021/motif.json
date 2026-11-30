@@ -1,0 +1,22 @@
+{
+  "name": "refresh_motif",
+  "dataset_id": "fad_latest_20261021",
+  "status": "development",
+  "entrypoint": "scripts/reproduction/refresh_benchmark_precomputed_20261023.py",
+  "supports_log_dir": true,
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "seeds": 30,
+    "seed-start": 23001,
+    "workers": 4,
+    "phase": "motif",
+    "features": "data/features/refresh_20261021/nupack.csv",
+    "recipes": "reports/frozen_recipes.json",
+    "precompute-source": "runs/refresh20261023_fixed_baseline_motif"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 120
+  }
+}

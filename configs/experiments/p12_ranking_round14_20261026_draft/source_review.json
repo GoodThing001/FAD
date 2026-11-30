@@ -1,0 +1,102 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "review_date": "2026-10-26",
+  "literature": [
+    {
+      "source": "Microsoft RankNet original paper, ICML 2005, section3 equations1-3",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/icml_ranking.pdf",
+      "verified": "scalar score difference, logistic posterior and cross-entropy; original higher-is-better; ties can use target probability0.5",
+      "adaptation": "utility=-score; exact equal training labels excluded; temperature1; mean over valid unordered batch pairs"
+    },
+    {
+      "source": "Official TensorFlow Ranking PairwiseLogisticLoss documentation",
+      "url": "https://www.tensorflow.org/ranking/api_docs/python/tfr/keras/losses/PairwiseLogisticLoss",
+      "verified": "strict pair preference logistic loss; default temperature1; lambda weights optional",
+      "scope": "mathematical reference only; no TensorFlow dependency or inherited reduction/padding assumptions"
+    },
+    {
+      "source": "Official TensorFlow Ranking v0.5.3 source linked by API documentation",
+      "url": "https://github.com/tensorflow/ranking/blob/v0.5.3/tensorflow_ranking/python/keras/losses.py",
+      "implementation_url": "https://raw.githubusercontent.com/tensorflow/ranking/v0.5.3/tensorflow_ranking/python/losses_impl.py",
+      "verified": "PairwiseLogisticLoss wrapper and official implementation source readable"
+    },
+    {
+      "source": "Official PyTorch stable softplus API documentation",
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.softplus.html",
+      "scope": "numerical formula reference; local runtime not imported or upgraded"
+    }
+  ],
+  "local_reuse": [
+    {
+      "path": "scripts/reproduction/refresh_gpu_20261021.py",
+      "item": "single scalar MLP graph, line28",
+      "reuse": "48->128->64->1, GELU, Dropout0.1; no loader or ensemble"
+    },
+    {
+      "path": "scripts/reproduction/tabicl_round10_20261025/common.py",
+      "item": "P12 and existing current-data utilities"
+    },
+    {
+      "path": "scripts/reproduction/rnafm_round9_20261025/common.py",
+      "item": "outer/inner split and metrics conventions",
+      "required_guard": "constant truth is undefined, not zero-filled"
+    },
+    {
+      "path": "scripts/reproduction/tabicl_round10_20261025/model.py",
+      "item": "fixed Runtime, Recorder and fitted_state",
+      "model_loaded_now": false
+    },
+    {
+      "path": "scripts/reproduction/refresh_benchmark_20261021.py",
+      "item": "fixed tree factory"
+    },
+    {
+      "path": "scripts/reproduction/refresh_features_20261021.py",
+      "item": "original PE/PKE tree inputs only"
+    }
+  ],
+  "historical_reference_only": [
+    {
+      "path": "scripts/reproduction/rank_objective.py",
+      "reason": "retired data/old features/target clipping or rank transformations"
+    },
+    {
+      "path": "scripts/reproduction/eval_rank_objectives2.py",
+      "reason": "retired data/old features/target clipping and relevance quantization"
+    }
+  ],
+  "preserved_terminal_states": {
+    "round12": "CLOSED_FAILED_IMPLEMENTATION",
+    "round13_B_recovery1": "COMPLETE_NO_PROMOTION"
+  },
+  "current_model_execution": {
+    "model_or_weight_loads": 0,
+    "network_constructions": 0,
+    "forwards": 0,
+    "fits": 0,
+    "timing_experiments": 0,
+    "remote_probes": 0,
+    "real_splits_generated": 0
+  },
+  "static_review": {
+    "python_AST_files": [
+      "model.py",
+      "objectives.py",
+      "spec.py",
+      "synthetic_formula_checks.py",
+      "training_draft.py",
+      "__init__.py"
+    ],
+    "formula_check_count": 13,
+    "all_formula_assertions_true": true,
+    "machine_budget_matches_spec": true,
+    "torch_imported_in_check_process": false
+  },
+  "remaining_acceptance": [
+    "torch loss/autograd",
+    "actual parameter and paired random-stream checks",
+    "training-only inner orchestration",
+    "state restore and independent replay",
+    "runtime/memory and complete deployment costs"
+  ]
+}

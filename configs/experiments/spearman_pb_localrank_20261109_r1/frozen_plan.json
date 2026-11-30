@@ -1,0 +1,270 @@
+{
+  "task": "spearman_pb_localrank_20261109_r1",
+  "dataset_id": "fad_latest_20261021",
+  "inputs": {
+    "D0": "data/latest_20261021/dataset.csv",
+    "N": "data/experiments/real_label_gain_20261109/N.csv",
+    "R": "data/experiments/real_label_gain_20261109/R_identities.csv"
+  },
+  "input_sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "sources": {
+    "D0": 2004,
+    "N": 900,
+    "R_identity_only": 100
+  },
+  "reference": {
+    "reference_sequence": "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+    "length": 149,
+    "source_document": "data/latest_20261021/FMN核糖开关突变信息.docx",
+    "source_sha256": "ef778aadff1321d72414dcc8b7e1923be744387c693211bb23812af9c2577958",
+    "source_label": "原始序列",
+    "mutation_positions_1based": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "mutation_position_count": 12,
+    "matches_candidate_id": "new20261021_0001",
+    "all_sequences_match_reference_outside_design_positions": true,
+    "target": "gbsa",
+    "target_source_column": "MMGBSA",
+    "target_document_description": "结合自由能",
+    "nupack_celsius": null,
+    "nupack_temperature_status": "Document does not specify temperature; existing 30C calculations remain provisional",
+    "theoretical_count_document": 16777316,
+    "theoretical_count_four_bases_independent_including_reference": 16777216,
+    "count_difference_document_minus_calculated": 100,
+    "count_note": "4^12 assumes every site independently allows A/C/G/U; retain document unchanged and confirm actual design restrictions before defining a candidate universe."
+  },
+  "positions_1based": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "TabPFN": {
+    "package_version": "9.0.0",
+    "software_commit": "c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "model_repository": "Prior-Labs/tabpfn_3_5",
+    "model_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+    "weight_filename": "tabpfn-v3.5-20260909.safetensors",
+    "factory": "TabPFNRegressor.create_default_for_version(ModelVersion.V3_5, ...)",
+    "n_estimators": 8,
+    "inference_precision": "torch.float32",
+    "fit_mode": "fit_preprocessors",
+    "tuning_config": null,
+    "output": "original-scale regression mean",
+    "other_parameters": "native V3_5 defaults; save expanded configuration; no V2 InferenceConfig reuse",
+    "source_path": "external/tabpfn35_native_20261028/TabPFN-c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "weight_path": "external/tabpfn35_native_20261028/tabpfn-v3.5-20260909.safetensors",
+    "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+  },
+  "arms": [
+    "P_B",
+    "P_B_B2",
+    "P_B_RANK"
+  ],
+  "baselines": [
+    "P_B"
+  ],
+  "candidates": [
+    "P_B_B2",
+    "P_B_RANK"
+  ],
+  "primary_baseline": "P_B",
+  "candidate_configs": {
+    "P_B": {
+      "representation": "C12",
+      "categorical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "target": "original gbsa"
+    },
+    "P_B_B2": {
+      "representation": "C12_plus_six_adjacent_B_pairs",
+      "categorical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "pair_positions_1based": [
+        [
+          133,
+          134
+        ],
+        [
+          134,
+          135
+        ],
+        [
+          135,
+          136
+        ],
+        [
+          136,
+          137
+        ],
+        [
+          137,
+          138
+        ],
+        [
+          138,
+          139
+        ]
+      ],
+      "target": "original gbsa"
+    },
+    "P_B_RANK": {
+      "representation": "C12",
+      "categorical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "target": "(training_average_rank_minus_0.5)/training_count",
+      "ranking_score": "native mean in percentile-target space; lower is better",
+      "original_unit_errors": "linear inverse interpolation at unique training midrank/gbsa knots; endpoint clipping"
+    }
+  },
+  "final_seed": 20261030,
+  "split_seed_starts": {
+    "OLD": 51109001,
+    "NEW": 51209001,
+    "A_GROUP": 51309001
+  },
+  "outer_splits_per_task": 30,
+  "hyperparameter_search": false,
+  "feature_selection": false,
+  "inner_fits": 0,
+  "final_model_fit_authorized": false,
+  "confirmation_authorized": false,
+  "limits": {
+    "contexts_attempted": 273,
+    "predicts_attempted": 279,
+    "views_charged": 2232
+  },
+  "caps": {
+    "contexts": 273,
+    "predictions": 279,
+    "views": 2232
+  },
+  "automatic_retries": 0,
+  "call_allocation": {
+    "synthetic": {
+      "contexts": 3,
+      "predicts": 9,
+      "views": 72
+    },
+    "development": {
+      "outer_splits": 90,
+      "arms": 3,
+      "contexts": 270,
+      "predicts": 270,
+      "views": 2160
+    }
+  },
+  "synthetic": {
+    "training_rows": 2503,
+    "query_rows": 668,
+    "queries": [
+      "original",
+      "fixed_single",
+      "changed_valid"
+    ],
+    "seed": 2026110911,
+    "labels": "synthetic only",
+    "unknown_categories": "legal categories withheld from training"
+  },
+  "model_stage_seconds": 86400,
+  "finalization_model_seconds": 86400,
+  "active_wall_seconds": 129600,
+  "started_unix": 1794213837.7728977,
+  "deadline_unix": 1794343437.7728977,
+  "gpu_processes": 1,
+  "cpu_auxiliary_max": 2,
+  "gpu_allocator_GiB": 25,
+  "gpu_process_GiB": 28,
+  "process_tree_rss_GiB": 24,
+  "blas_threads": 1,
+  "pilot": {
+    "splits_per_task": 2,
+    "included_in_main_matrix": true,
+    "safety_multiplier": 1.25,
+    "delivery_reserve_seconds": 1800
+  },
+  "bootstrap_draws": 20000,
+  "statistical_seed": 2026110912,
+  "development_statistical_seed": 2026110912,
+  "development_tail": 0.0125,
+  "protection_tail": 0.025,
+  "min_old_delta": 0.005,
+  "protect_delta": -0.01,
+  "primary_rule": "OLD candidate minus P_B mean >= 0.005 and paired 97.5% interval lower > 0",
+  "protection_rule": "NEW and A_GROUP paired 95% interval lower >= -0.01",
+  "decision_rule": "report eligibility of both candidates; no automatic confirmation or deployment",
+  "rank_metrics": "Spearman, top10 recall and best10 regret use native raw ranking scores",
+  "error_metrics": "MAE and RMSE use original-unit predictions; rank-target arm uses frozen training-only inverse",
+  "R_labels_read": false,
+  "S_labels_read": false,
+  "training_order": "D0 source order followed by N candidate_id order",
+  "cost_rule": "physical attempt ledger and independent per-arm costs; no addition of nested and parent timings; missing cold time remains null",
+  "fixed_label_scope": "2904 existing labels; repeated internal splits, not an independent external test"
+}

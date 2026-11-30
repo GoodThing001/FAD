@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "input_sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "sources": {
+    "D0": 2004,
+    "N": 900,
+    "R_identity_only": 100
+  },
+  "R_truth_read": false,
+  "S_truth_read": false
+}

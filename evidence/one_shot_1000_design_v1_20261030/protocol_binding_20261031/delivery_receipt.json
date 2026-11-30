@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE_PROTOCOL_BINDING_INTERFACE",
+  "batch_id": "one_shot_1000_design_v1_20261030",
+  "protocol_id": "PENDING_PROTOCOL",
+  "run_marker": "PARKED",
+  "run_state": "awaiting_labels",
+  "handoff_revision": 0,
+  "candidate_rows": 1000,
+  "R_external_holdout": 100,
+  "CPU_tests_passed": 13,
+  "scientific_checks_passed": 478,
+  "metadata_checks_passed": 40,
+  "model_calls_added": 0,
+  "measurement_submissions": 0,
+  "entry_exit_code": 3,
+  "independent_audit": "PASS_INDEPENDENT_PROTOCOL_AND_DELIVERY_AUDIT",
+  "current_handoff": "D:\\PyCharm_\\FAD_clean\\runs\\one_shot_1000_design_v1_20261030\\checkpoints\\protocol_handoffs\\revision_0000"
+}

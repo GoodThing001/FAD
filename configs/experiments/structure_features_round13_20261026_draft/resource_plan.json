@@ -1,0 +1,120 @@
+{
+  "status": "DRAFT_FOR_REVIEW_NO_RUN",
+  "kind": "STATIC_COUNTS_NOT_A_BENCHMARK",
+  "unique_sequences": 2004,
+  "feature_caches": {
+    "P12_bytes": 384768,
+    "one_66_column_block_bytes": 529056,
+    "five_pair_blocks_plus_shared_P12_bytes": 3030048,
+    "one_joint_114_column_matrix_bytes": 913824,
+    "two_MLI_certificates_plus_two_ERNIE_12x12_certificates_bytes": 4617216
+  },
+  "initial_extraction": {
+    "A_PT_logical_inputs": 156312,
+    "A_RND_logical_inputs": 156312,
+    "B_PT_logical_inputs": 2004,
+    "B_RND_logical_inputs": 2004,
+    "raw_prior_neural_inputs": 0,
+    "A_batch_calls_per_state_by_per_sequence_batch": {
+      "1": 156312,
+      "2": 78156,
+      "4": 40080,
+      "8": 20040
+    },
+    "B_batch_calls_per_state_official_batch1": 2004,
+    "pretrained_encoder_weight_loads": 2,
+    "random_encoder_initializations": 2,
+    "weight_loads_are_not_per_mask_or_per_sequence": true
+  },
+  "development_core": {
+    "tabicl_control_contexts": 60,
+    "tabicl_primary_candidate_contexts": 120,
+    "tabicl_mechanism_contexts": 180,
+    "tabicl_total_contexts": 360,
+    "tabicl_context_views": 2880,
+    "tree_fits": 180,
+    "tree_main_predict_calls": 180,
+    "original_fusion_derived_outputs": 60,
+    "prediction_outputs": 600,
+    "main_test_tabicl_predict_calls": 360,
+    "main_test_tabicl_view_calls": 2880
+  },
+  "end_to_end_timing_proposal": {
+    "random_seeds": [
+      141001,
+      141015,
+      141030
+    ],
+    "tabicl_flows": 6,
+    "raw_query_sizes": [
+      1,
+      401
+    ],
+    "extra_tabicl_predict_calls": 36,
+    "extra_tabicl_view_calls": 288,
+    "A_PT_plus_RND_extra_encoder_inputs": 188136,
+    "B_PT_plus_RND_extra_encoder_inputs": 2412,
+    "reference_tree_extra_predict_calls": 18,
+    "reference_fusion_extra_rank_combinations": 6,
+    "additional_pretrained_encoder_loads": 2,
+    "additional_random_initializations": 2,
+    "baseline_and_prior_have_no_encoder_forwards": true,
+    "timing_runs_executed": 0
+  },
+  "independent_audit_proposal": {
+    "saved_tabicl_context_rebuild_seeds": [
+      141001,
+      141015,
+      141030,
+      143001,
+      143015,
+      143030
+    ],
+    "tabicl_flows": 6,
+    "extra_tabicl_contexts": 36,
+    "extra_tabicl_predict_calls": 36,
+    "extra_tabicl_view_calls": 288,
+    "fixed_encoder_reextract_candidate_indices": [
+      0,
+      1001,
+      2003
+    ],
+    "A_PT_plus_RND_logical_inputs": 468,
+    "B_PT_plus_RND_logical_inputs": 6,
+    "extra_pretrained_encoder_loads": 2,
+    "extra_random_initializations": 2,
+    "saved_tree_model_prediction_replays": 180,
+    "new_tree_fits": 0,
+    "all_saved_prediction_rows_recomputed": true,
+    "actual_audits_executed": 0
+  },
+  "totals_excluding_bounded_feasibility": {
+    "tabicl_contexts": 396,
+    "tabicl_predict_calls": 432,
+    "tabicl_view_calls": 3456,
+    "A_encoder_logical_inputs": 501228,
+    "B_encoder_logical_inputs": 6426,
+    "pretrained_encoder_loads": 6,
+    "random_initializations": 6
+  },
+  "transient_array_sizes": {
+    "one_NB_full_logits_78x151x25_fp32_bytes": 1177800,
+    "one_ERNIE_selected_151x151_fp32_bytes": 91204,
+    "one_ERNIE_all156maps_fp32_bytes": 14227824,
+    "not_gpu_peak_estimates": true,
+    "no_all_sequences_full_attention_cache": true
+  },
+  "measured_gpu_seconds": null,
+  "peak_gpu_memory_gib": null,
+  "peak_host_memory_gib": null,
+  "wall_clock_budget_seconds": null,
+  "cost_ratio_cap": null,
+  "status_of_numeric_resource_estimates": "待可行性测量",
+  "training_workers_max": 7,
+  "active_gpu_forward_jobs_max": 1,
+  "cross_environment_warm_path": "if two resident GPU processes are needed, both count as workers; CPU workers <=5; combined residency must be measured",
+  "feature_extraction_environment": "isolated from frozen TabICL environment; compatibility untested",
+  "per_fit_tabicl_model_loads": "396 fit calls invoke the existing _load_model path; planned checkpoint deserializations 396, actual events must be recorded",
+  "tree_predict_calls_total_excluding_feasibility": 378,
+  "cpu_gpu_timing_is_not_inferred_from_model_size": true
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-09",
+  "dataset_id": "facs_supplement_20261109",
+  "status": "STAGED_AWAITING_EXPERIMENT_APPROVAL",
+  "source_path": "D:\\xwechat_files\\wxid_oc640zlokypg22_2d51\\msg\\file\\2026-11\\facs-gbsa.xlsx",
+  "source_headers": [
+    "源文件夹",
+    "r_psp_MMGBSA_dG_Bind",
+    "1-149",
+    "len"
+  ],
+  "user_described_rows": 383,
+  "actual_nonempty_rows": 384,
+  "unique_sequences_in_source": 380,
+  "extra_duplicate_rows_within_source": 4,
+  "duplicate_D0_rows": 1,
+  "duplicate_v2_rows": 0,
+  "duplicate_R_rows": 0,
+  "new_unique_rows": 379,
+  "excluded_rows": 5,
+  "conflicting_duplicate_labels": 0,
+  "dedup_rule": "Full sequence identity; retain first identical supplementary record; retain original D0 label for D0 overlap. Preserve every source record.",
+  "numeric_identity_scaffold_check": "PASS",
+  "sequence_length": 149,
+  "field_mapping": {
+    "r_psp_MMGBSA_dG_Bind": "gbsa",
+    "1-149": "Sequence",
+    "len": "length"
+  },
+  "dock": "Not supplied; empty, never zero-filled.",
+  "compatibility": {
+    "status": "USER_CONFIRMED_SAME_AS_FAD_LATEST_20261021",
+    "confirmation": "是，完全沿用",
+    "date": "2026-11-09",
+    "scope": "Same MMGBSA calculation workflow, units and aggregation as original 2004 rows."
+  },
+  "measurement_QC_document": null,
+  "selection_provenance": "User supplied supplementary set; selection mechanism not provided.",
+  "formal_intake_completed": false,
+  "training_allowed_now": false,
+  "active_dataset_changed": false,
+  "R_labels_read": false,
+  "model_calls_added": 0
+}

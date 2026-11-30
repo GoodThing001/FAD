@@ -1,0 +1,14 @@
+﻿id,features,head,lambda_candidates,promotable,question
+H_P12,P12,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,head-matched sequence baseline
+PT_ORDERED,pretrained_ORDERED,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,pretrained context without P12
+PT_POOL,pretrained_FRAGMENT_POOL,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,pretrained pooled context without P12
+P12_PT_ORDERED,P12+pretrained_ORDERED,training-inner-selected Ridge,0.001|0.01|0.1|1.0,True,conditional gain of ordered pretrained context
+P12_PT_POOL,P12+pretrained_FRAGMENT_POOL,training-inner-selected Ridge,0.001|0.01|0.1|1.0,True,conditional gain of pooled pretrained context
+RND_ORDERED,random_ORDERED,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,same-architecture random ordered control
+RND_POOL,random_FRAGMENT_POOL,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,same-architecture random pooled control
+P12_RND_ORDERED,P12+random_ORDERED,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,head-matched conditional random ordered control
+P12_RND_POOL,P12+random_FRAGMENT_POOL,training-inner-selected Ridge,0.001|0.01|0.1|1.0,False,head-matched conditional random pooled control
+B_XGB,fixed XGB+P12 raw squared-error; previous frozen make_model parameters,fixed mainline,none,False,paired mainline control
+B_CAT,fixed CatBoost+PE raw,fixed mainline,none,False,paired mainline control
+B_RF,fixed RF+PKE raw,fixed mainline,none,False,paired mainline control
+B_FUSION,"within-test normalized prediction ranks from B_XGB/B_CAT/B_RF, equal arithmetic mean; sorting score only",fixed mainline,none,False,paired mainline control

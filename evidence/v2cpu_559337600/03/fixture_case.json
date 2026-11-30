@@ -1,0 +1,4 @@
+{
+  "test": "test_controlled_reveal_only_in_isolated_copy",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

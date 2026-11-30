@@ -1,0 +1,11 @@
+{
+  "observed_unix": 1793471091.788913,
+  "protocol_id": "PENDING_PROTOCOL",
+  "approved_protocols": [],
+  "binding_measurement_submissions": 0,
+  "state_measurement_submissions": 0,
+  "state_new_labels": 0,
+  "received_total": 0,
+  "R_reveal_record_exists": false,
+  "new_model_calls": 0
+}

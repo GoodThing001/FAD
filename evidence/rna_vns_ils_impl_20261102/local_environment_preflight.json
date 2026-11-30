@@ -1,0 +1,38 @@
+{
+  "status": "ENVIRONMENT_OR_ASSETS_NOT_READY",
+  "data_sha256": "8B9A6A5E7753E43CBB2670446C6CBF64674D713AC792F070F58E67CD525E3634",
+  "environment_mismatches": {
+    "torch": {
+      "expected": "2.9.1+cu130",
+      "installed": null
+    },
+    "numpy": {
+      "expected": "2.2.6",
+      "installed": "1.26.4"
+    },
+    "pandas": {
+      "expected": "2.3.3",
+      "installed": "2.2.2"
+    },
+    "scipy": {
+      "expected": "1.15.3",
+      "installed": "1.13.1"
+    },
+    "scikit-learn": {
+      "expected": "1.7.2",
+      "installed": "1.5.1"
+    },
+    "einops": {
+      "expected": "0.8.1",
+      "installed": null
+    }
+  },
+  "missing_assets": [],
+  "changed_assets": [],
+  "identity_root": "D:\\PyCharm_\\FAD_clean",
+  "python": "D:\\AA_Py\\A_Anaconda\\python.exe",
+  "model_calls_added": 0,
+  "weights_deserialized": false,
+  "GPU_runtime_checked": false,
+  "GPU_runtime_gate": "device headroom and CUDA are checked only inside the explicitly launched model worker"
+}

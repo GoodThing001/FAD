@@ -1,0 +1,17 @@
+{
+  "status": "DELIVERY_REVIEW_NOT_ACCEPTED_COST_INCOMPLETE",
+  "model_prediction_and_independent_replay_audits_passed": true,
+  "original_completion_gate_preserved": true,
+  "reporter_complete_flag_not_sufficient_for_independent_acceptance": true,
+  "TF_inner_search_not_in_reported_cold_cost": true,
+  "TF_missing_inner_units_per_seed": 106,
+  "median_omitted_context_predict_seconds": 184.90426240838133,
+  "reported_median_ratio": 24.178525285477086,
+  "lower_bound_median_ratio_with_saved_search_cost": 91.82638173818597,
+  "TF_already_fails_performance_and401_query_endpoint_gate": true,
+  "full_FSEL_feature_generation_cost_also_requires_accounting": true,
+  "new_model_calls": 0,
+  "scientific_thresholds_unchanged": true,
+  "automatic_recording_repair_executed": false,
+  "confirmation_started": false
+}

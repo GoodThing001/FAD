@@ -1,0 +1,11 @@
+{
+  "status": "PASS_CPU_PROTOCOL_TESTS",
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "test_body_wall_seconds": 5.176840305328369,
+  "test_body_CPU_seconds": 4.640625,
+  "fixture_root": "D:\\PyCharm_\\FAD_clean\\evidence\\protocol_cpu_7853100400",
+  "model_modules_loaded": [],
+  "model_calls_added": 0,
+  "measurement_submissions": 0
+}

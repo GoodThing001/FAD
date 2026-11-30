@@ -1,0 +1,13 @@
+{
+  "name": "one_shot_1000_predict_gain_v2_20261031",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/one_shot_1000_predict_gain_v2_20261031/entrypoint.py",
+  "arguments": {
+    "stage": "candidates",
+    "output": "runs/one_shot_1000_predict_gain_v2_20261031/metrics.csv"
+  },
+  "acceptance": {
+    "expect_marker": "PARKED",
+    "expect_exit_code": 3
+  }
+}

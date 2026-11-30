@@ -29,3 +29,24 @@ __pycache__/
 
 
 data/candidates/
+
+# Local tooling caches
+node_modules/
+.venv/
+venv/
+site-packages/
+
+# Large artefacts stay local: evidence delivery archives, model weights, external checkouts
+external/
+*.tar.gz
+*.tgz
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+
+# Dataset reset: preserve locally, never commit raw data or retired batches.
+data/archive/
+data/latest_20261021/*.xlsx
+data/latest_20261021/*.csv
+data/latest_20261021/*.docx

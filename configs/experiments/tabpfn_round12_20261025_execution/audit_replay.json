@@ -1,0 +1,14 @@
+{
+  "name": "tabpfn_round12_20261025_audit_replay",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/tabpfn_round12_20261025/replay.py",
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv"
+  },
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 18
+  }
+}

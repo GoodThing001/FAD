@@ -1,0 +1,12 @@
+{
+  "hostname": "user",
+  "CPU_count": 96,
+  "load": [
+    0.24169921875,
+    0.234375,
+    0.3037109375
+  ],
+  "RAM_free_GiB": 222.34590530395508,
+  "disk_free_GiB": 42.65567398071289,
+  "GPU": "0, GPU-923b857e-1d9c-df7c-6ce1-1f4518cbcf84, NVIDIA GeForce RTX 5090, 32607, 32046, 0\n1, GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2, NVIDIA GeForce RTX 5090, 32607, 32095, 0\n"
+}

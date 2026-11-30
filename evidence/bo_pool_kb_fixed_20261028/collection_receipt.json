@@ -1,0 +1,11 @@
+{
+  "status": "RECOVERED_TERMINAL_SAVED_RECORDS",
+  "remote_archive": "/home/hzeng/project/FAD_REFRESH_20261021/reports/bo_pool_kb_fixed_20261028_saved_records.tar.gz",
+  "archive_bytes": 1212087590,
+  "files": 60471,
+  "expanded_bytes": 1383758007,
+  "transfer_wall_seconds": 69.94470882415771,
+  "complete_recovery_wall_seconds": 357.17407417297363,
+  "additional_model_calls": 0,
+  "destination": "D:\\PyCharm_\\FAD_clean\\evidence\\bo_pool_kb_fixed_20261028\\remote_archive_delivery_20261028"
+}

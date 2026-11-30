@@ -1,0 +1,14 @@
+{
+  "name": "one_shot_1000_design_v1_20261030",
+  "dataset_id": "fad_latest_20261021",
+  "entrypoint": "scripts/reproduction/one_shot_1000_design_v1_20261030/entrypoint.py",
+  "arguments": {
+    "protocol-id": "PENDING_PROTOCOL"
+  },
+  "supports_log_dir": true,
+  "acceptance": {
+    "expect_marker": "PARKED",
+    "expect_exit_code": 3,
+    "expected_rows": 1
+  }
+}

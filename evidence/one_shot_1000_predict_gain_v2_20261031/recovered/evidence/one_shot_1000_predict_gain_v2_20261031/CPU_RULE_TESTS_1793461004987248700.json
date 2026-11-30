@@ -1,0 +1,9 @@
+{
+  "status": "PASS_CPU_RULES",
+  "tests": 17,
+  "failures": 0,
+  "errors": 0,
+  "wall_seconds": 4.681099488865584,
+  "CPU_seconds": 4.673382366,
+  "model_imports": []
+}

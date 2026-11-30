@@ -1,0 +1,139 @@
+{
+  "batch_id": "group5_20261123",
+  "date": "2026-11-23",
+  "status": "STAGED_PENDING_COMPATIBILITY_CONFIRMATION",
+  "source_path": "D:\\PyCharm_\\FAD_clean\\data\\_incoming_review_20261123\\group5-gbsa.xlsx",
+  "source_sha256": "ba6bc0288752ad716610b947a32c4cdc354ebce24e1e999d7cce7923b4172659",
+  "source_headers": [
+    "源文件夹",
+    "源文件",
+    "MMGBSA",
+    "Seqence",
+    "len"
+  ],
+  "rows": 2361,
+  "unique_sequences": 2361,
+  "duplicate_sequences_in_source": 0,
+  "sequence_length": 149,
+  "alphabet": [
+    "A",
+    "C",
+    "G",
+    "U"
+  ],
+  "scaffold_check": "PASS",
+  "scaffold_definition": "equal to the frozen 149 nt reference outside 115-119 and 133-139",
+  "length_column": "=LEN(D<n>) formula with cached value 149 on every row",
+  "overlap": {
+    "D0": 0,
+    "N": 0,
+    "S": 0,
+    "R": 0,
+    "B_2904": 0,
+    "C_3283": 0,
+    "union_labelled_3383": 0
+  },
+  "label": {
+    "column": "MMGBSA",
+    "mapping": "MMGBSA -> gbsa",
+    "finite": 2361,
+    "mean": -53.12804116969914,
+    "std": 5.977028554680881,
+    "min": -74.3930032707103,
+    "median": -53.6270453026882,
+    "max": -29.6233437186202
+  },
+  "prior_label_reference": {
+    "D0": {
+      "n": 2004,
+      "mean": -52.25911626960731,
+      "std": 6.034164094151449
+    },
+    "N": {
+      "n": 900,
+      "mean": -52.552588460766934,
+      "std": 6.068241770339353
+    },
+    "S": {
+      "n": 379,
+      "mean": -52.584062024236154,
+      "std": 6.295078717940341
+    }
+  },
+  "site_hamming": {
+    "changed_positions": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "n_sites_changed_min": 4,
+    "n_sites_changed_max": 12
+  },
+  "fragment_coverage": {
+    "group5": {
+      "A_families": 26,
+      "B_families": 2224
+    },
+    "baseline_D0N": {
+      "A_families": 614,
+      "B_families": 2668
+    },
+    "new_A_families": [
+      "AAACU",
+      "AAAGC",
+      "AAAGU",
+      "AAAUU",
+      "ACGAC",
+      "UUUAA",
+      "UUUCA",
+      "UUUCU"
+    ],
+    "new_A_family_count": 8,
+    "new_B_family_count": 1871
+  },
+  "label_consistency": {
+    "note": "Site-Hamming distance 1 means exactly one of the 12 design sites differs. Cross-batch pairs test whether group5 labels sit on the same scale as D0/N/S.",
+    "within_group5": {
+      "n": 165,
+      "mean": 5.648043402979816,
+      "median": 4.3788113168630005,
+      "q90": 13.067955705244103,
+      "max": 28.024905265825502
+    },
+    "within_D0": {
+      "n": 134,
+      "mean": 5.094321297016015,
+      "median": 3.392451092930049,
+      "q90": 13.030684267948507,
+      "max": 18.440076124046698
+    },
+    "group5_vs_prior": {
+      "n": 34,
+      "mean": 4.757070853080012,
+      "median": 3.5778829334395006,
+      "q90": 10.203120611126002,
+      "max": 22.6382076038753
+    }
+  },
+  "dock": "not supplied; column left empty and never zero-filled",
+  "measurement_QC_document": null,
+  "selection_provenance": "User supplied workbook group5-gbsa.xlsx; row selection mechanism and relation to any other group1-4 workbook were not provided.",
+  "compatibility": {
+    "status": "PENDING_USER_CONFIRMATION",
+    "question": "Same MMGBSA calculation workflow, units and aggregation as the original 2004 rows (protocol FAD_D0_MMGBSA_COMPATIBLE_20261109)?",
+    "evidence": "Quantitative only: identical 149 nt scaffold and design sites, overlapping label distribution, cross-batch distance-1 label differences of the same size as within-D0 differences. This is not a substitute for user confirmation."
+  },
+  "training_allowed_now": false,
+  "active_dataset_changed": false,
+  "R_labels_read": false,
+  "model_calls_added": 0
+}

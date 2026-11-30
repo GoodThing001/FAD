@@ -1,0 +1,4 @@
+﻿model,random,group
+MLP：MSE,0.441619,0.375858
+MLP：RankNet,0.455765,0.38838
+TabICL,0.510586,0.44144

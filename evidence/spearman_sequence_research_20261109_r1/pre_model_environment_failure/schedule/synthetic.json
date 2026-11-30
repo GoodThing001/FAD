@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "P_B",
+    "K_SHARED",
+    "K_SITE",
+    "S_FROZEN",
+    "S_TUNE",
+    "S_RANK",
+    "S_RANDOM"
+  ],
+  "splits": [],
+  "account": "preflight",
+  "deadline": 1794307654.1355336
+}

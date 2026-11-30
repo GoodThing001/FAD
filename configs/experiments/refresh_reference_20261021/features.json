@@ -1,0 +1,19 @@
+{
+  "dataset_id": "fad_latest_20261021",
+  "status": "supplement_development",
+  "supports_log_dir": true,
+  "acceptance": {
+    "expect_marker": "DONE",
+    "expect_exit_code": 0,
+    "expected_rows": 2004
+  },
+  "name": "reference_features",
+  "entrypoint": "scripts/reproduction/refresh_reference_features_20261021.py",
+  "arguments": {
+    "data": "data/latest_20261021/dataset.csv",
+    "reference": "data/latest_20261021/reference.json",
+    "base-features": "data/features/refresh_20261021/nupack.csv",
+    "celsius": 30,
+    "workers": 2
+  }
+}

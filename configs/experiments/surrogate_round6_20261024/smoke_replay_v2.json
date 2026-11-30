@@ -1,0 +1,9 @@
+{
+  "name": "surrogate_round6_smoke_replay_v2",
+  "dataset_id": "fad_latest_20261021",
+  "status": "smoke",
+  "entrypoint": "scripts/reproduction/surrogate_round6_replay_20261024_v2.py",
+  "supports_log_dir": true,
+  "arguments": {"plan": "configs/experiments/surrogate_round6_20261024/frozen_plan.json", "data": "data/latest_20261021/dataset.csv", "mode": "replay", "seed-start": 79999, "seeds": 1, "workers": 1, "smoke": true},
+  "acceptance": {"expect_marker": "DONE", "expect_exit_code": 0, "expected_rows": 3}
+}

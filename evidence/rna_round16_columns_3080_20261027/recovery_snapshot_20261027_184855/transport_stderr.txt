@@ -1,0 +1,11 @@
+����λ�� ��:1 �ַ�: 80
++ ... \FMN_R16_COLUMNS_20261027\.venv_tabicl\Scripts\python.exe" -X utf8 -B ...
++                                                                ~~
+����ʽ������а�������ı�ǡ�-X����
+����λ�� ��:1 �ַ�: 83
++ ... R16_COLUMNS_20261027\.venv_tabicl\Scripts\python.exe" -X utf8 -B -c " ...
++                                                              ~~~~
+����ʽ������а�������ı�ǡ�utf8����
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 

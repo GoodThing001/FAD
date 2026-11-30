@@ -1,0 +1,4 @@
+{
+  "test": "test_final_main_identity_and_v1_R_retained",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

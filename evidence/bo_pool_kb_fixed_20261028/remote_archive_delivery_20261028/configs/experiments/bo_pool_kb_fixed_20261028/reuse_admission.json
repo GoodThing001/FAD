@@ -1,0 +1,19 @@
+{
+  "status": "PASS_UNCHANGED_ARM_AND_INITIAL_REUSE",
+  "reused_arms": 120,
+  "reused_shared_initial_states": 30,
+  "identical_splits": 30,
+  "current_data_identity_verified": true,
+  "model_calls": 0,
+  "source_audit_reused": true,
+  "old_K_not_reused": true,
+  "source_numeric_environment": {
+    "torch": "2.9.1+cu130",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.1"
+  },
+  "source_Model_stage_cost_seconds": 6917.57195520401
+}

@@ -1,0 +1,10 @@
+{
+  "name": "round16_canonical_width",
+  "dataset_id": "fad_latest_20261021",
+  "supports_log_dir": true,
+  "entrypoint": "scripts/reproduction/rna_feature_adaptation_round16_20261027/canonical_width_driver.py",
+  "arguments": {},
+  "acceptance": {
+    "expected_rows": 1
+  }
+}

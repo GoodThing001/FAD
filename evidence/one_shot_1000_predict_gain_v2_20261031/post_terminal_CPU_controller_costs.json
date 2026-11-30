@@ -1,0 +1,6 @@
+{
+  "wall_seconds": 123.64791965484619,
+  "local_CPU_seconds": 0.109375,
+  "scope": "local SSH controller; remote audit CPU is separately metered",
+  "new_model_calls": 0
+}

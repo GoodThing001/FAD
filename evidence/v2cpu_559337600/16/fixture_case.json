@@ -1,0 +1,4 @@
+{
+  "test": "test_pending_protocol_blocks_returns",
+  "isolation": "CPU_ONLY_NO_REAL_BATCH_MUTATION"
+}

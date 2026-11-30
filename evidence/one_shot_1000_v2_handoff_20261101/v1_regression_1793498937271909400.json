@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "tests": 13,
+  "failures": 0,
+  "errors": 0,
+  "fixture_root": "D:\\PyCharm_\\FAD_clean\\evidence\\protocol_cpu_1018542300",
+  "process_wall_seconds": 6.901137113571167,
+  "process_CPU_seconds": 5.984375,
+  "new_model_calls": 0,
+  "v1_real_batch_modified": false,
+  "model_modules_loaded": []
+}

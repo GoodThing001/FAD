@@ -1,0 +1,6 @@
+{
+  "recipes": [
+    {"model": "RF", "features": "P", "selector": "all", "target": "raw"},
+    {"model": "XGB", "features": "P", "selector": "all", "target": "raw"}
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "task": "spearman_jenga_20261110_r1",
+  "dataset_id": "fad_latest_20261021",
+  "inputs": {
+    "D0": "data/latest_20261021/dataset.csv",
+    "N": "data/experiments/real_label_gain_20261109/N.csv",
+    "R": "data/experiments/real_label_gain_20261109/R_identities.csv"
+  },
+  "input_sha256": {
+    "D0": "8b9a6a5e7753e43cbb2670446c6cbf64674d713ac792f070f58e67cd525e3634",
+    "N": "d254c866581551cb17350da07556e72823a463b0bef5a12b842a0b3006add7eb",
+    "R": "3df6f50a0da714dcdd67c2c6e12d2f91904d678879520f285e87e21e83dc6899"
+  },
+  "sources": {
+    "D0": 2004,
+    "N": 900,
+    "R_identity_only": 100
+  },
+  "reference": {
+    "reference_sequence": "GCUUAUUCUCAGGGCGGGGCGAAAUUCCCCACCGGCGGUAAAUCAACUCAGUUGAAAGCCCGCGAGCGCUUUGGGUGCGAACUCAAAGGACAGCAGAUCCGGUGUAAUUCCGGGGCCGACGGUUAGAGUCCGGAUGGGAGAGAGUAACG",
+    "length": 149,
+    "source_document": "data/latest_20261021/FMN核糖开关突变信息.docx",
+    "source_sha256": "ef778aadff1321d72414dcc8b7e1923be744387c693211bb23812af9c2577958",
+    "source_label": "原始序列",
+    "mutation_positions_1based": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "mutation_position_count": 12,
+    "matches_candidate_id": "new20261021_0001",
+    "all_sequences_match_reference_outside_design_positions": true,
+    "target": "gbsa",
+    "target_source_column": "MMGBSA",
+    "target_document_description": "结合自由能",
+    "nupack_celsius": null,
+    "nupack_temperature_status": "Document does not specify temperature; existing 30C calculations remain provisional",
+    "theoretical_count_document": 16777316,
+    "theoretical_count_four_bases_independent_including_reference": 16777216,
+    "count_difference_document_minus_calculated": 100,
+    "count_note": "4^12 assumes every site independently allows A/C/G/U; retain document unchanged and confirm actual design restrictions before defining a candidate universe."
+  },
+  "positions": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "model_seed": 20261030,
+  "TabPFN": {
+    "package_version": "9.0.0",
+    "software_commit": "c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "model_repository": "Prior-Labs/tabpfn_3_5",
+    "model_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+    "weight_filename": "tabpfn-v3.5-20260909.safetensors",
+    "factory": "TabPFNRegressor.create_default_for_version(ModelVersion.V3_5, ...)",
+    "n_estimators": 8,
+    "inference_precision": "torch.float32",
+    "fit_mode": "fit_preprocessors",
+    "tuning_config": null,
+    "output": "original-scale regression mean",
+    "other_parameters": "native V3_5 defaults; save expanded configuration; no V2 InferenceConfig reuse",
+    "source_path": "external/tabpfn35_native_20261028/TabPFN-c70b6ef0488858d32244c52222abfc0c5be207d6",
+    "weight_path": "external/tabpfn35_native_20261028/tabpfn-v3.5-20260909.safetensors",
+    "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+  },
+  "identity_root": "/home/hzeng/project/FAD_REFRESH_20261021",
+  "epik_revision": "08b5755779b27f307a0ed5ee5c2a1e9c4beb71ad",
+  "arms": [
+    "P_B",
+    "K_SITE",
+    "K_JENGA"
+  ],
+  "candidates": [
+    "K_JENGA"
+  ],
+  "seed_starts": [
+    71110001,
+    71210001,
+    71310001
+  ],
+  "caps": {
+    "pfn_context": 94,
+    "pfn_predict": 98,
+    "pfn_view": 784,
+    "kernel_fit": 188,
+    "kernel_step": 37240,
+    "outer_predict": 294
+  },
+  "contexts_total": 282,
+  "predictions_total": 294,
+  "allocation": {
+    "synthetic": {
+      "contexts": 3,
+      "predictions": 15
+    },
+    "development": {
+      "contexts": 270,
+      "predictions": 270
+    },
+    "cold_repeat": {
+      "contexts": 9,
+      "predictions": 9
+    }
+  },
+  "kernel": {
+    "alphabet": "ACGU",
+    "positions": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "dtype": "float64",
+    "initial_q": 0.8254041852680184,
+    "initial_variance": 1.0,
+    "initial_noise": 0.1,
+    "initial_Jenga_allele_probabilities": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "jitter": 1e-06,
+    "optimizer": "Adam",
+    "learning_rate": 0.05,
+    "steps": 200,
+    "delivery": "last_step",
+    "target_transform": "training_mean_and_population_std"
+  },
+  "kernel_steps": 200,
+  "synthetic_kernel_steps": 20,
+  "query_sizes": [
+    401,
+    535,
+    668
+  ],
+  "synthetic_training_rows": 2724,
+  "synthetic_seed": 2026111011,
+  "model_stage_seconds": 21600,
+  "active_wall_seconds": 28800,
+  "started_unix": 1794279034.918101,
+  "deadline_unix": 1794307834.918101,
+  "reserve_seconds": 1800,
+  "safety_multiplier": 1.25,
+  "gpu_processes": 1,
+  "cpu_auxiliary_max": 2,
+  "gpu_process_GiB": 28,
+  "process_tree_rss_GiB": 24,
+  "blas_threads": 1,
+  "bootstrap_draws": 20000,
+  "cluster_draws": 2000,
+  "bootstrap_seed": 2026111012,
+  "min_old_delta": 0.01,
+  "old_win_fraction": 0.6,
+  "protection_sp": -0.01,
+  "protection_recall": -0.01,
+  "protection_regret": 0.5,
+  "primary_comparison": "K_JENGA minus P_B",
+  "mechanism_comparison": "K_JENGA minus K_SITE",
+  "primary_interval": 0.95,
+  "confirmation_authorized": false,
+  "automatic_retries": 0,
+  "R_labels_read": false,
+  "S_labels_read": false,
+  "new_measurements": false,
+  "promotion": "Only a proposal for separately authorized confirmation after all gates pass"
+}

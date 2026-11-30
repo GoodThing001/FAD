@@ -1,0 +1,6 @@
+id,features,role,promotable
+T_TABICL_P12,P12,only new candidate,True
+B_XGB,P12,fixed current squared-error XGB comparator,False
+B_CAT,PE,frozen fusion member,False
+B_RF,PKE,frozen fusion member,False
+B_FUSION,B_XGB/B_CAT/B_RF predictions,original equal normalized-rank fusion,False

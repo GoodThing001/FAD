@@ -1,0 +1,18 @@
+{
+  "pid": 2096001,
+  "launch_unix": 1794197505.2853658,
+  "GPU": "GPU-2e4908ce-34eb-30fe-81e0-225de72fe8f2",
+  "workspace": "/home/hzeng/project/FAD_SPEARMAN_GAIN_20261109_R1",
+  "command": [
+    "nohup",
+    "/home/hzeng/envs/tabicl_round15_feasibility_20261026/bin/python",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/run_experiment.py",
+    "--resume-run",
+    "spearman_gain_20261109_r1"
+  ],
+  "reason": "add_existing_recording_dependency",
+  "prior_model_attempts": 0
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_id": "fad_5265_d0n_g5_20261123_prepared",
+  "status": "INACTIVE_PENDING_EVALUATION",
+  "rows": 5265,
+  "columns": [
+    "candidate_id",
+    "Sequence",
+    "gbsa",
+    "dock",
+    "length"
+  ],
+  "base_rows": 2004,
+  "v2_nonR_rows": 900,
+  "group5_rows": 2361,
+  "parent_dataset": "data/prepared/fad_2904_v2_20261109/dataset.csv",
+  "supplement": "data/measurement_returns/group5_20261123/new_unique_2361.csv",
+  "R_excluded": 100,
+  "target": "gbsa",
+  "dock": "empty for group5 rows",
+  "training_allowed_now": false
+}

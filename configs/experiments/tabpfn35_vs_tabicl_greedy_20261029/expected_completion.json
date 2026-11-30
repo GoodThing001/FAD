@@ -1,0 +1,38 @@
+{
+  "effective": {
+    "contexts": 466,
+    "predicts": 802,
+    "views": 6416
+  },
+  "stages": {
+    "synthetic": {
+      "contexts": 4,
+      "predicts": 10,
+      "views": 80
+    },
+    "main": {
+      "contexts": 420,
+      "predicts": 720,
+      "views": 5760
+    },
+    "repeat": {
+      "contexts": 42,
+      "predicts": 72,
+      "views": 576
+    }
+  },
+  "technical_replacement_reserve": {
+    "contexts": 2,
+    "predicts": 8,
+    "views": 64
+  },
+  "attempt_caps": {
+    "contexts": 468,
+    "predicts": 810,
+    "views": 6480
+  },
+  "main_batch_outputs": 300,
+  "main_final_arm_outputs": 60,
+  "main_native_holdout_rows": 360,
+  "final_2x2_cells": 120
+}

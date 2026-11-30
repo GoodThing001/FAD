@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE_AUDITED_3080_COLUMN_SUBSET_DELIVERED",
+  "report": "D:\\PyCharm_\\FAD_clean\\docs\\汇报\\第十六轮3080逐列子集完整审计与成本报告_20261030.md",
+  "full_local_raw_recovery_complete": true,
+  "independent_review": "PASS",
+  "final_delivery_review": "PASS",
+  "new_model_calls": 0,
+  "original_full_round_complete": false
+}

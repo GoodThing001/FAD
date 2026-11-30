@@ -1,0 +1,44 @@
+{
+  "task": "spearman_jenga_20261110_r1",
+  "authorized_arms": [
+    "P_B",
+    "K_SITE",
+    "K_JENGA"
+  ],
+  "main_outputs": 270,
+  "cold_repeat_outputs": 9,
+  "synthetic_queries": 15,
+  "model_call_caps": {
+    "pfn_context": 94,
+    "pfn_predict": 98,
+    "pfn_view": 784,
+    "kernel_fit": 188,
+    "kernel_step": 37240,
+    "outer_predict": 294
+  },
+  "R_truth_read": false,
+  "additional_measurements": 0,
+  "conditional_100_split_confirmation": false,
+  "budget_admission": {
+    "stage": "development",
+    "estimated_remaining_model_seconds": 5943.375423560501,
+    "remaining_model_seconds": 21264.238729953766,
+    "remaining_active_seconds": 28383.94766974449,
+    "reserve_seconds": 1800,
+    "per_task_arm_seconds": {
+      "OLD/P_B": 10.225047070998698,
+      "OLD/K_SITE": 26.222174981143326,
+      "OLD/K_JENGA": 18.47824320010841,
+      "NEW/P_B": 11.307742951903492,
+      "NEW/K_SITE": 24.999758745077997,
+      "NEW/K_JENGA": 25.24323902092874,
+      "A_GROUP/P_B": 6.751742146909237,
+      "A_GROUP/K_SITE": 19.168809312861413,
+      "A_GROUP/K_JENGA": 19.22602630406618
+    },
+    "measured_pilot_process_overhead_seconds": 6.7639610562473536,
+    "remaining_processes": 10,
+    "PASS": true
+  },
+  "active_remote_workspace": "/home/hzeng/project/FAD_SPEARMAN_JENGA_20261110_R1"
+}

@@ -50,3 +50,6 @@ data/archive/
 data/latest_20261021/*.xlsx
 data/latest_20261021/*.csv
 data/latest_20261021/*.docx
+
+# Office lock files
+~$*

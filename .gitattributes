@@ -24,3 +24,7 @@ evidence/sigma_calibration_30seed/** -text
 evidence/supplement_20261006/** -text
 environments/** -text
 experiments/**/metrics*.csv -text
+
+# Large split manifests are byte-frozen evidence; never rewrite line endings.
+configs/experiments/**/*splits*.json -text
+evidence/**/*splits*.json -text
